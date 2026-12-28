@@ -29,12 +29,36 @@
     "./strata-preservation-grade": {
       "types": "./controls/strata-preservation-grade/index.d.ts",
       "default": "./controls/strata-preservation-grade/index.js"
+    },
+    "./strata-register-stamp": {
+      "types": "./controls/strata-register-stamp/index.d.ts",
+      "default": "./controls/strata-register-stamp/index.js"
+    },
+    "./strata-cast-rotation": {
+      "types": "./controls/strata-cast-rotation/index.d.ts",
+      "default": "./controls/strata-cast-rotation/index.js"
+    },
+    "./strata-tray-allocation": {
+      "types": "./controls/strata-tray-allocation/index.d.ts",
+      "default": "./controls/strata-tray-allocation/index.js"
+    },
+    "./strata-specimen-ledger": {
+      "types": "./controls/strata-specimen-ledger/index.d.ts",
+      "default": "./controls/strata-specimen-ledger/index.js"
+    },
+    "./strata-folio-sequence": {
+      "types": "./controls/strata-folio-sequence/index.d.ts",
+      "default": "./controls/strata-folio-sequence/index.js"
+    },
+    "./strata-proof-compare": {
+      "types": "./controls/strata-proof-compare/index.d.ts",
+      "default": "./controls/strata-proof-compare/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check.mjs",
-    "test": "node tests/browser.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig.json"
+    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-integrated.mjs",
+    "test": "node tests/browser.mjs && node tests/browser-b.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
