@@ -1,0 +1,75 @@
+name: Strata native browser gate and Pages
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: strata-pages-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: '24'
+      - run: node tests/check.mjs
+      - run: npm install --ignore-scripts --package-lock=false --no-audit --no-fund
+      - run: npm run typecheck
+  browser:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [930, 390, 320]
+        motion: [no-preference, reduce]
+    env:
+      STRATA_WIDTH: ${{ matrix.width }}
+      STRATA_MOTION: ${{ matrix.motion }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
+        with:
+          node-version: '24'
+      - run: npm install --ignore-scripts --package-lock=false --no-audit --no-fund
+      - name: Verify with existing hosted Chrome (no browser installer)
+        run: |
+          set -euo pipefail
+          browser="$(command -v google-chrome || command -v chromium || true)"
+          test -x "$browser"
+          "$browser" --version
+          CHROMIUM_PATH="$browser" npm test
+  pages:
+    needs: [static, browser]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: |
+          mkdir _site
+          cp index.html gallery.css gallery.js catalog.js demo.js 404.html sitemap.xml robots.txt _site/
+          cp -R controls assets demos _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: _site
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+        id: deployment
