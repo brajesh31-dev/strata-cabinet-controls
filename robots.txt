@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /strata-cabinet-controls/
+Sitemap: https://brajesh31-dev.github.io/strata-cabinet-controls/sitemap.xml
