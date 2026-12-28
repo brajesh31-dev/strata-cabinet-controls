@@ -24,3 +24,7 @@ The new original platen, rotor, leaf and knob move with actual state, complement
 ## Third folio
 
 New original relief wipe, elapsed needle, independent pocket markers, editable blank paper tags, set-result trays and CSS swatch use real distinct local models. The actual comparison crop boundary, countdown and color state drive their physical overlays. See [Folio C design](docs/FOLIO-C.md). All earlier original art is unchanged.
+
+## Fourth folio
+
+Actual fraction drums, separated weighted beam/pan layers, UTC date wheels, local proof rewinder, true CSS label grid and counted glass columns add six distinct local models. [Folio D design and API](docs/FOLIO-D.md) explains exact motion and form state. All earlier three folios’ original art is unchanged. Fresh visual review pending.
