@@ -53,17 +53,15 @@ jobs:
           test -x "$browser"
           "$browser" --version
           CHROMIUM_PATH="$browser" npm test
-  pages:
+  pages_artifact:
     needs: [static, browser]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-24.04
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      artifact_name: ${{ steps.identity.outputs.name }}
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
@@ -73,8 +71,100 @@ jobs:
           cp index.html gallery.css gallery.js catalog.js catalog-a.js catalog-b.js catalog-c.js catalog-d.js catalog-e.js catalog-f.js catalog-g.js catalog-h.js catalog-i.js catalog-j.js demo.js demo-b.js demo-c.js demo-d.js demo-e.js demo-f.js demo-g.js demo-h.js demo-i.js demo-j.js 404.html sitemap.xml robots.txt _site/
           cp -R controls assets demos _site/
           touch _site/.nojekyll
+      # A workflow run ID is unchanged across retries; each upload attempt gets
+      # a distinct name, and downstream retries consume the actual upload output.
+      - name: Identify this upload attempt
+        id: identity
+        run: printf 'name=strata-pages-%s-%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        id: upload
         with:
+          name: ${{ steps.identity.outputs.name }}
           path: _site
+  pages:
+    needs: [static, browser, pages_artifact]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # Check only the exact upload from this workflow run. The official
+      # deployment action still performs its own run-scoped artifact validation.
+      - name: Wait for the exact Pages artifact to be visible
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_ARTIFACT_NAME: ${{ needs.pages_artifact.outputs.artifact_name }}
+          EXPECTED_ARTIFACT_ID: ${{ needs.pages_artifact.outputs.artifact_id }}
+        run: |
+          python3 - <<'PYTHON'
+          import json
+          import os
+          import time
+          from urllib.parse import urlencode
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError, URLError
+
+          run_id = os.environ["GITHUB_RUN_ID"]
+          expected_name = os.environ["EXPECTED_ARTIFACT_NAME"]
+          expected_id = os.environ["EXPECTED_ARTIFACT_ID"]
+          prefix = f"strata-pages-{run_id}-"
+          if not run_id.isdecimal() or not expected_id.isdecimal():
+              raise SystemExit("Missing or invalid upload artifact identity.")
+          if not expected_name.startswith(prefix) or not expected_name[len(prefix):].isdecimal():
+              raise SystemExit("Upload artifact name does not belong to this workflow run.")
+          url = (f'{os.environ["GITHUB_API_URL"]}/repos/{os.environ["GITHUB_REPOSITORY"]}'
+                 f'/actions/runs/{run_id}/artifacts?' +
+                 urlencode({"name": expected_name, "per_page": 100}))
+          request = Request(url, headers={
+              "Accept": "application/vnd.github+json",
+              "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+              "X-GitHub-Api-Version": "2026-03-10",
+          })
+          consecutive = 0
+          for attempt in range(12):
+              try:
+                  with urlopen(request, timeout=10) as response:
+                      payload = json.load(response)
+              except HTTPError as error:
+                  raise SystemExit(f"Artifact visibility check failed with HTTP {error.code}.") from None
+              except URLError:
+                  raise SystemExit("Artifact visibility check could not reach GitHub.") from None
+              total = payload.get("total_count")
+              artifacts = payload.get("artifacts")
+              if not isinstance(total, int) or not isinstance(artifacts, list):
+                  raise SystemExit("Unexpected artifact metadata response.")
+              if total == 0 and not artifacts:
+                  consecutive = 0
+              elif total == 1 and len(artifacts) == 1:
+                  artifact = artifacts[0]
+                  if (artifact.get("name") != expected_name
+                      or str(artifact.get("id")) != expected_id
+                      or artifact.get("expired") is not False):
+                      raise SystemExit("Artifact identity mismatch or artifact expired.")
+                  workflow_run = artifact.get("workflow_run") or {}
+                  if (workflow_run and
+                      (str(workflow_run.get("id")) != run_id
+                       or workflow_run.get("head_sha") != os.environ["GITHUB_SHA"])):
+                      raise SystemExit("Artifact workflow run or commit mismatch.")
+                  consecutive += 1
+                  if consecutive == 2:
+                      print(f"Exact Pages artifact {expected_id} visible on two consecutive reads.")
+                      break
+              else:
+                  raise SystemExit("Unexpected duplicate or mismatched Pages artifacts.")
+              if attempt < 11:
+                  time.sleep(5)
+          else:
+              raise SystemExit("Exact Pages artifact was not consistently visible within the bounded check.")
+          PYTHON
       - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
         id: deployment
+        with:
+          artifact_name: ${{ needs.pages_artifact.outputs.artifact_name }}
