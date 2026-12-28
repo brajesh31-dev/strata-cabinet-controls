@@ -53,4 +53,12 @@ At the preceding Folio G checkpoint the verified live count was forty-two.
 - All eight native/strict TypeScript suites, six actual Chrome width/motion jobs, CodeQL and Pages passed at exact source `555bf7744ccb0bc5afbba24ca92fc87660f3aadf`. All 100 expected public resources matched exact bytes, including 49 canonical routes. Actual gradient grip and accessible tabbed content interactions verified. See [Folio H](docs/FOLIO-H.md).
 - No release, licence or registry submission.
 
-Fixed target: 76. Current verified live count: forty-eight.
+At the preceding Folio H checkpoint the verified live count was forty-eight.
+
+## Folio I verified source preview (unreleased)
+
+- Six original real controls: Scroll Folio, Brush Mosaic Slate, Direction Proof Board, Edit Distance Reel, Cell Span Cabinet and Glyph Selection Rail. Twelve exact original RGBA art crops.
+- All nine native/strict TypeScript suites, six actual Chrome width/motion jobs, CodeQL and Pages passed at exact source `ba02ab51ac785e507e6ff9199e03b924e40fb346`. All 112 expected public resources matched exact bytes, including 55 canonical routes. Actual Scroll Folio reading motion and form state, colored mosaic cells and Undo reviewed live. See [Folio I](docs/FOLIO-I.md).
+- No release, licence or registry submission.
+
+Fixed target: 76. Current verified live count: fifty-four.
