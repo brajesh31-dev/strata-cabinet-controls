@@ -12,3 +12,7 @@ A physical illustration has empty alternative text when decorative; named button
 | Preservation Grade | Grade buttons, arrows choose; clear | Pan buttons |
 
 The label output is text, not color alone. Reduced-motion CSS removes transitions while state, focus and form data remain. Disabled fieldsets should prevent interactive input and omit associated values. Test at 930, 390 and 320 px with both motion settings, visible focus and no horizontal scroll. Verify independent instances and late reset reads. These are intended and prepared assertions, not a claim of completed hosted accessibility certification.
+
+## Folio B follow-through
+
+The second folio adds native text fields, direct rotating mount/press buttons, bounded allocation and prerequisite buttons, a search field/select with real pagination, and literal proof match validity. Use [Folio B state contracts](FOLIO-B.md) and [native matrix](../tests/browser-b.mjs) for focused keyboard, touch, visible state and actual validity checks. These additional controls await fresh hosted verification.
