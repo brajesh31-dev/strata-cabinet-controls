@@ -1,0 +1,321 @@
+{
+  "tool": "built-in ImageGen",
+  "source": "provenance/folio-d/atlas.png",
+  "sourceSha256": "ef342033be9bf24ec6df345b257e5da3814b96df1aaa23af8950285ee4b2bcd4",
+  "sourceSize": [
+    1536,
+    1024
+  ],
+  "actualAlphaExtrema": [
+    0,
+    254
+  ],
+  "fullyTransparentPixels": 599565,
+  "processing": "Exact rectangular lossless WebP crops; source alpha preserved, no background reconstruction or outside/prior artwork. Six distinct stage silhouettes and genuine moving original regions.",
+  "assets": [
+    {
+      "asset": "assets/strata-d-fraction-lathe.webp",
+      "source_crop": [
+        0,
+        38,
+        512,
+        498
+      ],
+      "size": [
+        512,
+        460
+      ],
+      "sha256": "85145295605bae9b7aa0bd9a6ef71c60d174a7e5df967c934df264c14abd812b",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 69375
+    },
+    {
+      "asset": "assets/strata-d-balance-beam.webp",
+      "source_crop": [
+        520,
+        0,
+        1020,
+        497
+      ],
+      "size": [
+        500,
+        497
+      ],
+      "sha256": "3a6c1704a9294614d5928179923d4c4b56a747a199cce57074c884f8524da146",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 146291
+    },
+    {
+      "asset": "assets/strata-d-calendar-wheel.webp",
+      "source_crop": [
+        1030,
+        85,
+        1536,
+        482
+      ],
+      "size": [
+        506,
+        397
+      ],
+      "sha256": "18eec8afb9c312a90abbf0757ebba4cfac149341352daa8858b2b30f5c3a8d32",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 49781
+    },
+    {
+      "asset": "assets/strata-d-proof-rewind.webp",
+      "source_crop": [
+        0,
+        575,
+        530,
+        984
+      ],
+      "size": [
+        530,
+        409
+      ],
+      "sha256": "669d861bd4e0a0db9a76352d3229406c490b5b12d3e31c4594abd252118b1158",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 62804
+    },
+    {
+      "asset": "assets/strata-d-label-grid.webp",
+      "source_crop": [
+        530,
+        515,
+        1025,
+        985
+      ],
+      "size": [
+        495,
+        470
+      ],
+      "sha256": "36740f7a33a19da78aea51319b42cb6e8e32f488913235092a426775e4ecc27c",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 34805
+    },
+    {
+      "asset": "assets/strata-d-sample-histogram.webp",
+      "source_crop": [
+        1030,
+        510,
+        1536,
+        1024
+      ],
+      "size": [
+        506,
+        514
+      ],
+      "sha256": "23da69dd5438c903b9c5653f8700c46d516e1c2e2bca839809d82b6a00d37ca7",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 59151
+    },
+    {
+      "asset": "assets/strata-d-fraction-drum-left.webp",
+      "source_crop": [
+        145,
+        155,
+        266,
+        314
+      ],
+      "size": [
+        121,
+        159
+      ],
+      "sha256": "0ef4462d2e6f2b7e25045b3b3832e9e148ab692650b1bcc2a5fc9e70898a7e55",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 2
+    },
+    {
+      "asset": "assets/strata-d-fraction-drum-right.webp",
+      "source_crop": [
+        278,
+        155,
+        398,
+        314
+      ],
+      "size": [
+        120,
+        159
+      ],
+      "sha256": "dde21bb557a3357f5a3201e6b6e562aad396c2af73c90572e247031b4b0f05da",
+      "alpha_extrema": [
+        1,
+        253
+      ],
+      "fully_transparent_pixels": 0
+    },
+    {
+      "asset": "assets/strata-d-balance-plinth.webp",
+      "source_crop": [
+        565,
+        345,
+        974,
+        486
+      ],
+      "size": [
+        409,
+        141
+      ],
+      "sha256": "bf18200f8d31921fb3dfac5801e1fb311e822a1d5ea8d1de9b75a75be375d2d2",
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "fully_transparent_pixels": 10354
+    },
+    {
+      "asset": "assets/strata-d-balance-stem.webp",
+      "source_crop": [
+        742,
+        16,
+        798,
+        381
+      ],
+      "size": [
+        56,
+        365
+      ],
+      "sha256": "70ac0b7204ec5233129e37827be7644d51b265906ddaa1990e46c6a77101888b",
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "fully_transparent_pixels": 5535
+    },
+    {
+      "asset": "assets/strata-d-balance-arm.webp",
+      "source_crop": [
+        585,
+        83,
+        951,
+        129
+      ],
+      "size": [
+        366,
+        46
+      ],
+      "sha256": "688b2016910d5d7a7b54ff11b953f0cb9934dc12889b6723485e2cb77b5efecb",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 2953
+    },
+    {
+      "asset": "assets/strata-d-balance-pan-left.webp",
+      "source_crop": [
+        526,
+        121,
+        692,
+        328
+      ],
+      "size": [
+        166,
+        207
+      ],
+      "sha256": "dfd27590cfa69257659de75f247bd38e079e376f92beda32d20a3c1c86ade9de",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 19207
+    },
+    {
+      "asset": "assets/strata-d-balance-pan-right.webp",
+      "source_crop": [
+        849,
+        121,
+        1013,
+        328
+      ],
+      "size": [
+        164,
+        207
+      ],
+      "sha256": "345d10851f894f804a8f478d490a028064ddf402fdb10eb95cd293904eb97f6f",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 18870
+    },
+    {
+      "asset": "assets/strata-d-rewind-left-crank.webp",
+      "source_crop": [
+        4,
+        781,
+        89,
+        849
+      ],
+      "size": [
+        85,
+        68
+      ],
+      "sha256": "d5fbef6bd80608a704014bcf43e45cc016aa0c9178ed40203dc19f33cce65550",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 2357
+    },
+    {
+      "asset": "assets/strata-d-rewind-right-crank.webp",
+      "source_crop": [
+        465,
+        779,
+        525,
+        849
+      ],
+      "size": [
+        60,
+        70
+      ],
+      "sha256": "894b577ac51be454c5fdb8c6e6770b7296e082dd0869df89000981bb2c164520",
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "fully_transparent_pixels": 1586
+    },
+    {
+      "asset": "assets/strata-d-label-divider.webp",
+      "source_crop": [
+        675,
+        586,
+        704,
+        921
+      ],
+      "size": [
+        29,
+        335
+      ],
+      "sha256": "461c0543cd604c65d524dbc4258ca14436b5cebbcc32daccbde3258aa5db9854",
+      "alpha_extrema": [
+        252,
+        253
+      ],
+      "fully_transparent_pixels": 0
+    }
+  ]
+}
