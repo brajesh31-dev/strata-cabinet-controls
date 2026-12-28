@@ -3,7 +3,7 @@ import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 import {resolve,relative,extname} from 'node:path';
 import {createRequire} from 'node:module';
-import {ITEMS} from '../catalog.js';
+import {ITEMS} from '../catalog-a.js';
 const {chromium}=createRequire(import.meta.url)('playwright');
 const root=resolve('.'),types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.webp':'image/webp'};
 const server=createServer(async(req,res)=>{try{const raw=new URL(req.url,'http://localhost').pathname;const p=resolve(root,'.'+raw+(raw.endsWith('/')?'index.html':''));if(relative(root,p).startsWith('..')){res.writeHead(403);res.end();return}const bytes=await readFile(p);res.writeHead(200,{'Content-Type':types[extname(p)]||'application/octet-stream'});res.end(bytes)}catch{res.writeHead(404);res.end()}});
@@ -18,7 +18,7 @@ try{
  browser=await chromium.launch({headless:true,executablePath});
  const context=await browser.newContext({viewport:{width,height:900},reducedMotion:motion,hasTouch:width<=390});
  const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
- await page.goto(url+'/');await page.waitForFunction(()=>document.querySelector('#count').textContent==='6 / 6 controls');await page.locator('#search').fill('loupe');await page.waitForFunction(()=>document.querySelector('#count').textContent==='1 / 6 controls');await page.locator('#search').fill('');await page.waitForFunction(()=>document.querySelector('#count').textContent==='6 / 6 controls');
+ await page.goto(url+'/');await page.waitForFunction(()=>document.querySelector('#count').textContent==='12 / 12 controls');await page.locator('#search').fill('loupe');await page.waitForFunction(()=>document.querySelector('#count').textContent==='1 / 12 controls');await page.locator('#search').fill('');await page.waitForFunction(()=>document.querySelector('#count').textContent==='12 / 12 controls');
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
  for(const item of ITEMS){
   await page.goto(url+'/demos/'+item.slug+'/');const el=page.locator(item.slug);await el.waitFor();
