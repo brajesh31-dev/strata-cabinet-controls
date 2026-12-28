@@ -2,8 +2,8 @@
 
 ## Completed locally
 
-`npm run check` runs the three source gates and integrated metadata/preservation gate:
-- The fixed target of 76 versus actual integrated count 24 (24 verified live).
+`npm run check` runs eleven folio source gates, six supplemental model gates and the integrated metadata/preservation gate:
+- The fixed target of 76 versus actual integrated candidate count 66 (60 previously verified live).
 - Exact atlas and generated lossless asset hashes.
 - Every standalone JS syntax and matching registered tag; one source per control.
 - Actual decoded embedded WebP bytes equal each declared local asset.
@@ -11,7 +11,7 @@
 - No runtime imports, external URL, or relevant network/audio/clipboard/storage APIs.
 - Private manifest and unlicensed status.
 
-All four browser scripts and all four strict consumer fixtures parsed locally. No usable browser executable or TypeScript compiler was found in the selected environment; no installation was attempted. Folios A/B and C strict compilation and browser gates passed on the exact hosted source revision below.
+All eleven browser scripts and all eleven strict consumer fixtures have syntax checks; actual new Folio K compilation/browser execution remains hosted. No usable browser executable or TypeScript compiler was found in the selected environment; no installation was attempted. Folios A/B and C strict compilation and browser gates passed on the exact hosted source revision below.
 
 ## Historical folio A hosted matrix
 
@@ -50,3 +50,8 @@ At exact source commit `ba02ab51ac785e507e6ff9199e03b924e40fb346`, [Pages and na
 ## Integrated Folio J hosted verification
 
 At exact source commit `d6ed28bc47fad851e8ea38043b6e71d0f3dbeccf`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52326599910) passed static verification, all ten strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 60 controls), and Pages deployment. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52326599983) passed. Direct public verification matched all 124 exact resources: 61 canonical pages, 60 standalone modules, sitemap, robots and custom 404. An unknown route returned genuine HTTP 404. Live Split Pane Folio initially displayed 45/55; Equal panes moved the divider to 50/50 with valid native form sample `50`, then keyboard End moved it to 80/20 with valid native form sample `80`. The real right slotted pane physically narrowed and the brass divider moved. Layer Stack Tray initially displayed front rings and selected fern; Bring to front changed the exact native JSON order to [spiral,shell,rings,fern], selected fern. The actual original fern raster visibly overlapped rings, and Bring to front became disabled at the real boundary. All four open security alert lists were empty at this checkpoint; one main branch, no open PRs or issues, sixteen topics and Discussions available. All 60 controls are verified live; target76 remains planned, not completed. No reuse license, release or registry submission is asserted.
+
+
+## Folio J final workflow verification and Folio K boundary
+
+The exact final Folio J source revision `aacc211e199ed90823344f61c4e3a5752c26fdab` passed [native/Pages verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52332403567) and [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52332403627); 124 direct resource bytes matched, and the unknown route returned HTTP 404. The repaired Pages workflow separates upload from deployment, passes the actual run-attempt-specific artifact identity, and checks exact visibility before deployment. Folio K retains this workflow and every prior native gate, adding only its catalogue and demo module to the site build and six independent native tests. The local Folio K candidate count is 66, not a claim of 66 already live.
