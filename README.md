@@ -1,12 +1,12 @@
 # Strata Cabinet Controls
 
-**Fresh Folio E candidate:** 30 implemented controls; 24 previously verified live. Six new independent reconstructed controls are pending hosted verification. Previous E candidate bytes were lost. See [Folio E](docs/FOLIO-E.md).
+**Verified Folio E source preview:** 30 implemented and live controls. Six independent reconstructed controls passed hosted verification; previous E candidate bytes were lost. See [Folio E](docs/FOLIO-E.md).
 
-**Twenty-four instruments for an imagined cabinet.** Original worn slate, brass fittings and oak cabinetry form the interface: a flag brackets a specimen interval, a pair of samples measures difference, a drawer physically opens. The fictional collection is not scientific analysis or a real preservation system.
+**Thirty instruments for an imagined cabinet.** Original worn slate, brass fittings and oak cabinetry form the interface: a flag brackets a specimen interval, a pair of samples measures difference, a drawer physically opens. The fictional collection is not scientific analysis or a real preservation system.
 
 ![Original layered cabinet illustration](assets/cabinet-index.webp)
 
-**Current state:** 30 implemented native ES-module controls across five original folios; 24 previously verified live and 6 new reconstructed controls awaiting hosted verification. Folio D passed hosted browser, strict TypeScript, visual, CodeQL and Pages verification. 76 is the fixed target, not a completed count. The [existing live gallery](https://brajesh31-dev.github.io/strata-cabinet-controls/) is a source preview. No public npm package, release, or license grant is asserted. All four original ImageGen atlases and exact crop lineages are preserved: [folio A](provenance/art-lineage.json), [folio B](provenance/folio-b/lineage.json), [folio C](provenance/folio-c/lineage.json), [folio D](provenance/folio-d/lineage.json). No third-party art, music or sound.
+**Current state:** 30 implemented native ES-module controls across five original folios; 30 verified live, including six newly reconstructed controls. Folio E passed hosted browser, strict TypeScript, CodeQL and intact Pages verification; the moving jaw and both unobstructed open slate leaves were visually checked on the live site. 76 is the fixed target, not a completed count. The [existing live gallery](https://brajesh31-dev.github.io/strata-cabinet-controls/) is a source preview. No public npm package, release, or license grant is asserted. All four original ImageGen atlases and exact crop lineages are preserved: [folio A](provenance/art-lineage.json), [folio B](provenance/folio-b/lineage.json), [folio C](provenance/folio-c/lineage.json), [folio D](provenance/folio-d/lineage.json). No third-party art, music or sound.
 
 ## Contents
 
@@ -45,7 +45,7 @@
 | [Label Grid](controls/strata-label-grid/README.md) | Actual CSS column/gap layout | [Demo](demos/strata-label-grid/index.html) | [JS](controls/strata-label-grid/index.js) |
 | [Sample Histogram](controls/strata-sample-histogram/README.md) | Real bounded sample and three-bin distribution | [Demo](demos/strata-sample-histogram/index.html) | [JS](controls/strata-sample-histogram/index.js) |
 
-The [interactive gallery](index.html) imports all 30 standalone modules from the validated combined catalogue and supports search/category filtering. Folios A, B, C and D retain separate metadata and art provenance; 24 previously verified live; new Folio E pending. No placeholder cards count toward the target.
+The [interactive gallery](index.html) imports all 30 standalone modules from the validated combined catalogue and supports search/category filtering. Folios A, B, C and D retain separate metadata and art provenance; 30 verified live including Folio E. No placeholder cards count toward the target.
 
 ## Use a single component
 
