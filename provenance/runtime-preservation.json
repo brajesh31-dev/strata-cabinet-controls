@@ -1,0 +1,23 @@
+{
+  "runtime": {
+    "strata-span": "da8b0535e685aff56b037125b40a9d2e230bd2127abf3c53d44f6588158639c1",
+    "strata-cast-comparator": "5e683796fc921a87a858475b3668040d763a3d68098f4b77e76e839492770944",
+    "strata-specimen-drawers": "1ae9e7e290fc46dc6fe1067099f61201f4e99baf3ed2112153fbdf9808ac68d9",
+    "strata-inspection-loupe": "a959e506ef793da79b131e75ba402d80847cb78e6ead3b283be787143e3efe91",
+    "strata-cabinet-index": "967b6cfb23f37e5e7b11926ca7fff6c10b38a71538bc6105000c40e33df0f087",
+    "strata-preservation-grade": "0f992e5a965b7562fde6c9ea50ac60ed5cbbd3fc0edced730e0002ce9d242d97"
+  },
+  "art": {
+    "assets/cabinet-index.webp": "50fa1806def67adc8a3264396a50bec33c3456c2a827f610b696aaa631a59c92",
+    "assets/cast-comparator.webp": "d4118704cc37ac86cfa806ae438e5ab3cfe7b5dac312acb0b5a18ef930527584",
+    "assets/cast-medal.webp": "e33a135853a023b9a21e9b2bb9718feac5061a0b416745fde57e26681b872b3b",
+    "assets/cast-slate.webp": "e09848aa442b1f058aff1a0f1e2bc3ab91881db970aa34ce97541a8a21a61f0b",
+    "assets/cast-spiral.webp": "46d6cb6d8c2a5aa3ce26725acc42314e276354dc56690b240ad93587fa872116",
+    "assets/drawer-front.webp": "c1edad97d773adf5d4eeb0972445c68fd6530c86be1163cd37bcfd635e25d97d",
+    "assets/inspection-loupe.webp": "065abcac2cd778fcc8cf7ed65f2577f701fb8755921c9fc42f3e0970dbc9b51e",
+    "assets/preservation-grade.webp": "fe2a66cd04821130046387618e8c39f51c0364a6dc7a184fa07160c91e7bfdce",
+    "assets/specimen-drawers.webp": "3b209622b47151a102ddc3656e7dfb68ccc695ede1d3c9e6792f25c73ec62fae",
+    "assets/strata-span.webp": "af97e73aaeff9ea7ee173ed1635d2015546a79eb434199961235d13c4ca9aaf6"
+  },
+  "atlas": "51c9eb90e66847273a7dc07f3c5c475951af039ab1c06c1f5c7a64e343d0717c"
+}
