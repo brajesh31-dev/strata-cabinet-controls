@@ -1,0 +1,19 @@
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync,readdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {ITEMS,TARGET} from '../catalog.js';
+import {ITEMS as FOLIO_A} from '../catalog-a.js';
+import {ITEMS_B as FOLIO_B} from '../catalog-b.js';
+const base='https://brajesh31-dev.github.io/strata-cabinet-controls/',sha=x=>createHash('sha256').update(x).digest('hex');
+assert.equal(TARGET,76);assert.equal(FOLIO_A.length,6);assert.equal(FOLIO_B.length,6);assert.deepEqual(ITEMS,[...FOLIO_A,...FOLIO_B]);assert.equal(new Set(ITEMS.map(x=>x.slug)).size,12);
+const expected=[base,...ITEMS.map(i=>base+'demos/'+i.slug+'/')];
+const sitemap=[...readFileSync('sitemap.xml','utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);assert.deepEqual(sitemap,expected);assert.equal(new Set(sitemap).size,13);
+for(const [path,url] of [['index.html',base],...ITEMS.map(i=>['demos/'+i.slug+'/index.html',base+'demos/'+i.slug+'/'])]){
+ const s=readFileSync(path,'utf8');assert.equal([...s.matchAll(/rel="canonical"/g)].length,1);assert.ok(s.includes('rel="canonical" href="'+url+'"')&&s.includes('property="og:url" content="'+url+'"')&&s.includes('name="twitter:card"'));const img=/property="og:image" content="([^"]+)"/.exec(s)?.[1];assert.ok(img?.startsWith(base)&&existsSync(img.slice(base.length)),path);
+}
+assert.ok(readFileSync('robots.txt','utf8').includes('Sitemap: '+base+'sitemap.xml'));
+assert.ok(readFileSync('404.html','utf8').includes('noindex, follow'));
+const p=JSON.parse(readFileSync('provenance/folio-a-preservation.json','utf8'));assert.equal(p.files.length,40);for(const file of p.files){const raw=readFileSync(file.path);assert.equal(sha(raw),file.sha256);assert.equal(raw.length,file.bytes)}
+const workflow=readFileSync('.github/workflows/pages.yml','utf8');assert.ok(workflow.includes('npm run check')&&workflow.includes('npm run typecheck')&&workflow.includes('CHROMIUM_PATH="$browser" npm test')&&workflow.includes('catalog-a.js catalog-b.js'));assert.ok(!workflow.includes('playwright install'));
+const manifest=JSON.parse(readFileSync('package.json','utf8'));assert.equal(manifest.private,true);assert.ok(manifest.scripts.test.includes('tests/browser.mjs')&&manifest.scripts.test.includes('tests/browser-b.mjs')&&manifest.scripts.typecheck.includes('tests/tsconfig-b.json'));
+console.log('Integrated static gate: 12 unique controls, 13 canonical metadata routes, 40 prior protected paths exact; both native/type gates prepared.');
