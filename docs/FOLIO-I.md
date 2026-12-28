@@ -1,6 +1,6 @@
 # Folio I — Six original instrument contracts
 
-Forty-eight previously verified live controls remain exact; six new independent modules bring the local candidate to54 of fixed target76. Hosted checks pending.
+Forty-eight previously verified live controls remain exact; six independent original modules bring the verified live source preview to 54 of fixed target 76. Hosted checks passed.
 
 ## [Scroll Folio](../controls/strata-scroll-folio/README.md)
 
@@ -44,4 +44,8 @@ Use native text input with ordinary selection/caret controls, or two labeled ran
 
 ## Supplemental local source-model evidence
 
-1,187 actual independent class source-state combinations passed with inert DOM nodes, covering bounded scroll percentage/form state, multi-tone mosaic counts and direct model keyboard stroke/undo, logical direction marker locations, independent two-dimensional edit distance oracle, all bounded merged-region geometry and native-selection code-unit state. This is not a browser paint, native form association or accessibility verification. Fresh hosted compiler and actual browser gates remain pending.
+1,187 actual independent class source-state combinations passed with inert DOM nodes, covering bounded scroll percentage/form state, multi-tone mosaic counts and direct model keyboard stroke/undo, logical direction marker locations, independent two-dimensional edit distance oracle, all bounded merged-region geometry and native-selection code-unit state. This is not a browser paint, native form association or accessibility verification. Separate fresh hosted compiler and actual browser gates passed as recorded below.
+
+## Verified hosted and public live evidence
+
+At exact source commit `ba02ab51ac785e507e6ff9199e03b924e40fb346`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52315491670) passed static verification, all nine strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 54 controls), and Pages deployment. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52315491806) passed. Direct public verification matched all 112 exact resources: 55 canonical pages, 54 standalone modules, sitemap, robots and custom 404. An unknown route returned genuine HTTP 404. Live Scroll Folio Bottom moved both sliders to 100, displayed 100% scrolled, moved the actual reading paper to Final leaf and the brass carriage to the bottom, and submitted valid native form sample `100`; Top returned both sliders and native form sample to `0`. Live Brush Mosaic Slate keyboard Space on row1/column1 applied copper ochre (1/16 painted, first cell1, brush1); selecting Sea green and Space on row1/column2 painted the second cell (2/16, first two values [1,2], remaining fourteen0, brush2). Both colors were visible on real cells. Undo restored 1/16 with first cell1, all other cells0, while retaining brush2. All 54 controls are verified live; target76 remains planned, not completed. No reuse license, release or registry submission is asserted.
