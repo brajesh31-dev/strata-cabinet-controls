@@ -14,7 +14,7 @@ try{
  browser=await chromium.launch({headless:true,executablePath});
  const context=await browser.newContext({viewport:{width,height:900},reducedMotion:motion,hasTouch:width<=390}),page=await context.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await page.goto(url+'/');await page.waitForFunction(()=>document.querySelector('#count').textContent==='36 / 36 controls');await page.locator('#search').fill('fraction');await page.waitForFunction(()=>document.querySelector('#count').textContent==='1 / 36 controls');await page.locator('#search').fill('');await page.waitForFunction(()=>document.querySelector('#count').textContent==='36 / 36 controls');assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+ await page.goto(url+'/');await page.waitForFunction(()=>document.querySelector('#count').textContent==='42 / 42 controls');await page.locator('#search').fill('fraction');await page.waitForFunction(()=>document.querySelector('#count').textContent==='1 / 42 controls');await page.locator('#search').fill('');await page.waitForFunction(()=>document.querySelector('#count').textContent==='42 / 42 controls');assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
  for(const item of ITEMS_D){
   await page.goto(url+'/demos/'+item.slug+'/');const e=page.locator(item.slug);await e.waitFor();
   const val=()=>e.evaluate(x=>x.value),form=()=>page.locator('form').evaluate(f=>new FormData(f).get('sample')),valid=()=>page.locator('form').evaluate(f=>f.checkValidity()),set=v=>e.evaluate((x,v)=>{x.value=v},v),expect=async v=>assert.deepEqual(await val(),v);
