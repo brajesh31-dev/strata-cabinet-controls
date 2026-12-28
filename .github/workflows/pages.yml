@@ -24,6 +24,7 @@ jobs:
       - run: |
           node --check tests/types.ts
           node --check tests/types-b.ts
+          node --check tests/types-c.ts
       - run: npm install --ignore-scripts --package-lock=false --no-audit --no-fund
       - run: npm run typecheck
   browser:
@@ -68,7 +69,7 @@ jobs:
           persist-credentials: false
       - run: |
           mkdir _site
-          cp index.html gallery.css gallery.js catalog.js catalog-a.js catalog-b.js demo.js demo-b.js 404.html sitemap.xml robots.txt _site/
+          cp index.html gallery.css gallery.js catalog.js catalog-a.js catalog-b.js catalog-c.js demo.js demo-b.js demo-c.js 404.html sitemap.xml robots.txt _site/
           cp -R controls assets demos _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
