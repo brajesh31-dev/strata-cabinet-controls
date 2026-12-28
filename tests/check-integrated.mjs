@@ -6,10 +6,11 @@ import {ITEMS as FOLIO_A} from '../catalog-a.js';
 import {ITEMS_B as FOLIO_B} from '../catalog-b.js';
 import {ITEMS_C as FOLIO_C} from '../catalog-c.js';
 import {ITEMS_D as FOLIO_D} from '../catalog-d.js';
+import {ITEMS_E as FOLIO_E} from '../catalog-e.js';
 const base='https://brajesh31-dev.github.io/strata-cabinet-controls/',sha=x=>createHash('sha256').update(x).digest('hex');
-assert.equal(TARGET,76);assert.equal(FOLIO_A.length,6);assert.equal(FOLIO_B.length,6);assert.equal(FOLIO_C.length,6);assert.equal(FOLIO_D.length,6);assert.deepEqual(ITEMS,[...FOLIO_A,...FOLIO_B,...FOLIO_C,...FOLIO_D]);assert.equal(new Set(ITEMS.map(x=>x.slug)).size,24);
+assert.equal(TARGET,76);assert.equal(FOLIO_A.length,6);assert.equal(FOLIO_B.length,6);assert.equal(FOLIO_C.length,6);assert.equal(FOLIO_D.length,6);assert.equal(FOLIO_E.length,6);assert.deepEqual(ITEMS,[...FOLIO_A,...FOLIO_B,...FOLIO_C,...FOLIO_D,...FOLIO_E]);assert.equal(new Set(ITEMS.map(x=>x.slug)).size,30);
 const expected=[base,...ITEMS.map(i=>base+'demos/'+i.slug+'/')];
-const sitemap=[...readFileSync('sitemap.xml','utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);assert.deepEqual(sitemap,expected);assert.equal(new Set(sitemap).size,25);
+const sitemap=[...readFileSync('sitemap.xml','utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);assert.deepEqual(sitemap,expected);assert.equal(new Set(sitemap).size,31);
 for(const [path,url] of [['index.html',base],...ITEMS.map(i=>['demos/'+i.slug+'/index.html',base+'demos/'+i.slug+'/'])]){
  const s=readFileSync(path,'utf8');assert.equal([...s.matchAll(/rel="canonical"/g)].length,1);assert.ok(s.includes('rel="canonical" href="'+url+'"')&&s.includes('property="og:url" content="'+url+'"')&&s.includes('name="twitter:card"'));const img=/property="og:image" content="([^"]+)"/.exec(s)?.[1];assert.ok(img?.startsWith(base)&&existsSync(img.slice(base.length)),path);
 }
@@ -21,4 +22,4 @@ const r=JSON.parse(readFileSync('provenance/folio-abc-preservation.json','utf8')
 const ledger=readFileSync('controls/strata-specimen-ledger/index.js','utf8');assert.ok(ledger.includes('get matchingRecords()')&&!ledger.includes('get matches()'));
 const workflow=readFileSync('.github/workflows/pages.yml','utf8');assert.ok(workflow.includes('npm run check')&&workflow.includes('npm run typecheck')&&workflow.includes('CHROMIUM_PATH="$browser" npm test')&&workflow.includes('catalog-a.js catalog-b.js catalog-c.js catalog-d.js'));assert.ok(!workflow.includes('playwright install'));
 const manifest=JSON.parse(readFileSync('package.json','utf8'));assert.equal(manifest.private,true);assert.ok(manifest.scripts.test.includes('tests/browser.mjs')&&manifest.scripts.test.includes('tests/browser-b.mjs')&&manifest.scripts.typecheck.includes('tests/tsconfig-b.json')&&manifest.scripts.test.includes('tests/browser-c.mjs')&&manifest.scripts.typecheck.includes('tests/tsconfig-c.json')&&manifest.scripts.test.includes('tests/browser-d.mjs')&&manifest.scripts.typecheck.includes('tests/tsconfig-d.json'));
-console.log('Integrated static gate: 24 unique controls, 25 canonical metadata routes, 126 prior protected paths exact; all four native/type gates prepared.');
+console.log('Integrated static gate: 30 unique controls, 31 canonical metadata routes, 126 prior protected paths exact; all five native/type gates prepared.');
