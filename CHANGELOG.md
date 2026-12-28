@@ -61,4 +61,12 @@ At the preceding Folio H checkpoint the verified live count was forty-eight.
 - All nine native/strict TypeScript suites, six actual Chrome width/motion jobs, CodeQL and Pages passed at exact source `ba02ab51ac785e507e6ff9199e03b924e40fb346`. All 112 expected public resources matched exact bytes, including 55 canonical routes. Actual Scroll Folio reading motion and form state, colored mosaic cells and Undo reviewed live. See [Folio I](docs/FOLIO-I.md).
 - No release, licence or registry submission.
 
-Fixed target: 76. Current verified live count: fifty-four.
+At the preceding Folio I checkpoint the verified live count was fifty-four.
+
+## Folio J verified source preview (unreleased)
+
+- Six original real controls: Split Pane Folio, Layer Stack Tray, Pivot Ledger, Find Mark Press, Detent Step Rail and Frame Register. Fourteen exact original RGBA art crops.
+- All ten native/strict TypeScript suites, six actual Chrome width/motion jobs, CodeQL and Pages passed at exact source `d6ed28bc47fad851e8ea38043b6e71d0f3dbeccf`. All 124 expected public resources matched exact bytes, including 61 canonical routes. Actual split divider motion and genuine original plate overlap/front-order native form state reviewed live. See [Folio J](docs/FOLIO-J.md).
+- All four open security alert lists empty, one main branch, no open PRs or issues at this checkpoint. No release, licence or registry submission.
+
+Fixed target: 76. Current verified live count: sixty.
