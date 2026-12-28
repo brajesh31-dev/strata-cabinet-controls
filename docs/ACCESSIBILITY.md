@@ -16,3 +16,7 @@ The label output is text, not color alone. Reduced-motion CSS removes transition
 ## Folio B follow-through
 
 The second folio adds native text fields, direct rotating mount/press buttons, bounded allocation and prerequisite buttons, a search field/select with real pagination, and literal proof match validity. Use [Folio B state contracts](FOLIO-B.md) and [native matrix](../tests/browser-b.mjs) for focused keyboard, touch, visible state and actual validity checks. These additional controls await fresh hosted verification.
+
+## Folio C
+
+The third folio adds native direct/alternate wipe ranges, physical countdown button, nine roving-focus independent pockets, tag entry/removal/undo, set inputs and selector, and a direct hue dial with keyboard activation/arrows and native ranges. [Folio C contract](FOLIO-C.md) and [native fixture](../tests/browser-c.mjs) cover real state, elapsed pause/expiry, keyboard/touch, invalid form exclusion and reduced motion. Fresh hosted results pending.
