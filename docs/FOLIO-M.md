@@ -1,6 +1,6 @@
 # Folio M — Four final original instrument contracts
 
-Seventy-two prior verified live controls remain exact; four independent final original native controls bring the local candidate to76 of fixed target76. Hosted checks pending.
+Seventy-two prior verified live controls remain exact; four independent final original native controls bring the verified live source to76 of fixed target76. The target is complete.
 
 ## [Bisection Root Folio](../controls/strata-bisection-root-folio/README.md)
 
@@ -29,3 +29,8 @@ Native word input and append action set full length; range replays earlier state
 ## Verification
 
 [Actual native browser fixtures](../tests/browser-m.mjs) check real layout/pointer/keyboard/touch, exact data/text/geometry and actual root interval, trie branches, merge state and rotary trace, native form, independent instances and disabled/disconnected lifecycle. [Source model tests](../tests/model-m.mjs) independently test class domain behavior with inert DOM only. [Original generation record](../provenance/folio-m/GENERATION.md) retains separate art. No public license, release or registry claim.
+
+
+## Actual hosted and live verification
+
+At the exact source commit `7ac808ce5c135a21be135e20313d0010992dbd22`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52363623204) passed static verification, all thirteen strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 76 controls), and deployment with the repaired artifact identity/visibility gate. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52363623197) passed. Direct public checks matched all 157 exact resources: 77 canonical pages, 76 standalone modules and four shared resources; the unknown route returned genuine exact custom HTTP 404. Live Bisection Root Folio target30, Refine once step1 displayed 5.000–10.000; keyboard End step12 displayed 5.476–5.479 with actual native form sample `{target:30,step:12}`; Step back11 displayed 5.474–5.479. Live Stable Merge Splice keyboard End step8 produced the exact ordered values 1, 2, 3, 3, 3, 6, 8, 8 and native form step8; Undo step7 restored 1, 2, 3, 3, 3, 6, 8. All four actual open security alert lists were empty; main only, no open PRs or issues, 16 topics and Discussions. Exactly 76 controls are implemented and verified live across thirteen original folios. The fixed 76-control target is complete; no extra controls or placeholders. This is a verified source preview, not a reuse license, release or public registry submission.
