@@ -14,7 +14,7 @@ try{
  browser=await chromium.launch({headless:true,executablePath});
  const context=await browser.newContext({viewport:{width,height:900},reducedMotion:motion,hasTouch:width<=390}),page=await context.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
- await page.goto(url+'/');await page.waitForFunction(()=>document.querySelector('#count').textContent==='54 / 54 controls');await page.locator('#search').fill('timer');await page.waitForFunction(()=>document.querySelector('#count').textContent==='1 / 54 controls');await page.locator('#search').fill('');await page.waitForFunction(()=>document.querySelector('#count').textContent==='54 / 54 controls');
+ await page.goto(url+'/');await page.waitForFunction(()=>document.querySelector('#count').textContent==='60 / 60 controls');await page.locator('#search').fill('timer');await page.waitForFunction(()=>document.querySelector('#count').textContent==='1 / 60 controls');await page.locator('#search').fill('');await page.waitForFunction(()=>document.querySelector('#count').textContent==='60 / 60 controls');
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
  for(const item of ITEMS_C){
   await page.goto(url+'/demos/'+item.slug+'/');const e=page.locator(item.slug);await e.waitFor();
