@@ -1,6 +1,6 @@
 # Folio L — Six original instrument contracts
 
-Sixty-six prior verified live controls remain exact; six independent new original native controls bring the local candidate to72 of fixed target76. Hosted checks pending.
+Sixty-six prior verified live controls remain exact; six independent new original native controls bring the verified live source to72 of fixed target76.
 
 ## [Prefix Sum Strip](../controls/strata-prefix-sum-strip/README.md)
 
@@ -41,3 +41,8 @@ Four native number inputs update actual displayed triangular staircase and separ
 ## Verification
 
 [Actual native browser fixtures](../tests/browser-l.mjs) check real layout/pointer/keyboard/touch, exact data/text/geometry and actual flex placement, queue and mathematical state, native form, independent instances and disabled/disconnected lifecycle. [Source model tests](../tests/model-l.mjs) independently test class domain behavior with inert DOM only. [Original generation record](../provenance/folio-l/GENERATION.md) retains separate art. No public license, release or registry claim.
+
+
+## Actual hosted and live verification
+
+At exact source commit `f7ba02eb86c99627e7e7794f2f255873e558e465`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52354254594) passed static verification, all twelve strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 72 controls), and deployment with the repaired artifact identity/visibility gate. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52354254547) passed. Direct checks matched 149 exact resources (73 canonical pages, 72 standalone modules, four shared resources), plus the unknown route returned genuine exact custom HTTP 404. Live Bracket Balance Folio began Balanced; entering the literal text `[(])` produced mismatch at2 and visibly highlighted the unmatched closing bracket. Native form JSON retained that literal text and remained valid; the proof result does not invalidate the stored text. Balanced example restored Balanced and valid form. Live Justification Board began center; Between set valid native JSON `{mode:'space-between'}` and three actual original raster plates visibly spread. End set valid native JSON `{mode:'flex-end'}` and shifted the plates to the right. Four actual open security alert lists were empty; main only, no open PRs or issues, 16 topics, Discussions, website and auto-delete setting verified. Repository About displayed72/76. All 72 controls are verified live; 76 is the fixed target, not a completed count. No reuse license, release or registry submission is asserted.
