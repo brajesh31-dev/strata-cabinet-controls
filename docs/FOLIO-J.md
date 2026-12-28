@@ -1,6 +1,6 @@
 # Folio J — Six original instrument contracts
 
-Fifty-four prior verified live controls remain exact; six independent new original native controls bring the local candidate to60 of fixed target76. Hosted checks pending.
+Fifty-four prior verified live controls remain exact; six independent original controls bring the verified live source preview to 60 of fixed target 76. Hosted checks passed.
 
 ## [Split Pane Folio](../controls/strata-split-pane-folio/README.md)
 
@@ -44,4 +44,8 @@ Native seek range, rate selector, loop checkbox and Play/Pause/Reset provide act
 
 ## Supplemental local source-model evidence
 
-821 actual standalone source-state combinations passed with inert DOM nodes and manually driven fake timer queue: bounded pane shares, all 24 stack permutations with each selected layer, actual pivot sums/counts against separate record aggregation oracle, literal nonoverlapping offsets, all101 requested values at four detent steps, and visual frame start/tick/pause/loop logic for all six frames, all three rates and both loop settings. No elapsed timing or browser paint is inferred from fake timers. Real browser/strict compiler gates remain pending.
+821 actual standalone source-state combinations passed with inert DOM nodes and manually driven fake timer queue: bounded pane shares, all 24 stack permutations with each selected layer, actual pivot sums/counts against separate record aggregation oracle, literal nonoverlapping offsets, all101 requested values at four detent steps, and visual frame start/tick/pause/loop logic for all six frames, all three rates and both loop settings. No elapsed timing or browser paint is inferred from fake timers. Separate real browser and strict compiler gates passed as documented below.
+
+## Verified hosted and public live evidence
+
+At exact source commit `d6ed28bc47fad851e8ea38043b6e71d0f3dbeccf`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52326599910) passed static verification, all ten strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 60 controls), and Pages deployment. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52326599983) passed. Direct public verification matched all 124 exact resources: 61 canonical pages, 60 standalone modules, sitemap, robots and custom 404. An unknown route returned genuine HTTP 404. Live Split Pane Folio initially displayed 45/55; Equal panes moved the divider to 50/50 with valid native form sample `50`, then keyboard End moved it to 80/20 with valid native form sample `80`. The real right slotted pane physically narrowed and the brass divider moved. Layer Stack Tray initially displayed front rings and selected fern; Bring to front changed the exact native JSON order to [spiral,shell,rings,fern], selected fern. The actual original fern raster visibly overlapped rings, and Bring to front became disabled at the real boundary. All four open security alert lists were empty at this checkpoint; one main branch, no open PRs or issues, sixteen topics and Discussions available. All 60 controls are verified live; target76 remains planned, not completed. No reuse license, release or registry submission is asserted.
