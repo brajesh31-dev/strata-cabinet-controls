@@ -1,0 +1,59 @@
+from pathlib import Path
+import json,subprocess,hashlib,re
+ROOT=Path(__file__).resolve().parents[2]
+import os
+os.chdir(ROOT)
+subprocess.run(['python','provenance/folio-f/crop.py'],check=True)
+subprocess.run(['python','provenance/folio-f/build.py'],check=True)
+entries=json.loads(Path('catalog-f.js').read_text().split('export const ITEMS_F=')[1].rstrip(';\n'))
+types=['{x:number;y:number}','[number,number][]','{a:string;b:string}','{integer:number;base:2|8|10|16}','{milli:number;precision:number;mode:"half-away"|"floor"|"ceil"}','{flags:[boolean,boolean,boolean];mode:"all"|"any"|"odd"}']
+extra=['readonly error:number;','readonly merged:[number,number][]; readonly coveredLength:number;','readonly ratio:number;','readonly representation:string;','readonly roundedText:string;','readonly truth:boolean;']
+details=[
+('The canonical offset pair is integer x/y −40 through +40. The computed error uses hypot(x,y); default −12/8. Programmatic finite coordinates clamp and round. The detached original brass ring moves 0.8 CSS percentage point per unit, ensuring full raster bounds remain inside the plate. Fixed dashed target remains untouched at center.','Drag on the plate itself, or focus its native button and press arrows; Home centers. Two ranges are independent keyboard alternatives. Pointer capture follows one primary pointer, cancels on lost capture and stops on disable. Center is a user commit; native reset restores default −12/8.'),
+('Each of up to three entered intervals is an ordered tuple of integer endpoints 0–100. Input order remains intact in value; merged is a sorted, deep-copied union, merging overlap and touching endpoints. Covered length uses endpoint differences, not inclusive integer count. Invalid objects or reversed endpoints are rejected.','The actual lanes show each entered interval with separate brass tab at its end. Edit two draft numbers then Add interval (or Enter), remove last, clear. Draft changes do not emit committed form state. Invalid/reversed draft or full rack disables Add. Native reset restores [10,35] and [30,60], draft [65,85].'),
+('Two exact six-digit hexadecimal sRGB colors normalized to lowercase. Convert each channel to linear sRGB (threshold .04045), weighted luminance .2126/.7152/.0722, ratio (bright+.05)/(dark+.05). Black/white ratio 21, identical 1. Do not infer actual accessibility compliance or surface lighting.','Both color wells paint their actual current CSS color values. Use standard native color input or Swap, reset. The reported ratio is symmetric and exposed as a number, rounded only by the textual readout. Programmatic invalid hex ignored.'),
+('A finite integer clamped to 0–255 and a radix constrained to 2,8,10,16. Representation is the native exact uppercase radix string without padding; 255 in base16 is FF. Invalid mode leaves both state fields unchanged.','The separate brass cylinder rotates when actual base changes. The exact digit readout remains legible above the cylinder. Use native number or range to select integer and select element for base. Native reset restores 42 in base16.'),
+('Canonical milli is an integer thousandths value −99999 through 99999; precision integer 0–3. Rounding uses integer quotient/remainder at factor 10^(3−precision). Half-away handles exact ties of either sign; floor/ceiling are mathematical direction, and fixed trailing digits preserved. Negative zero formats as zero.','The original brass dial rotates to four precision detents. Use direct native slider, labeled alternative precision range, bounded integer thousandths input, and native rule select. Default 1255 at precision2 half-away yields 1.26. Fictional arithmetic only, not financial/safety advice.'),
+('A three-boolean tuple and mode all/any/odd. Count true flags; all means exactly three, any means one or more, odd means odd parity (one or three). All 24 state combinations are meaningfully testable; invalid tuples and unsupported rules are ignored.','Three native image-backed lever buttons physically shift with each flag. Associated native checkboxes offer explicit accessible alternatives. The truth lamp changes actual rendered state/text with the predicate. Native reset restores [true,false,true], odd, false. No real machinery or security control.')
+]
+template=Path('demos/strata-inlay-unit-rail/index.html').read_text();old=json.loads(Path('catalog-e.js').read_text().split('export const ITEMS_E=')[1].rstrip(';\n'))[0]
+pkg=json.loads(Path('package.json').read_text());fixtures=[];root='https://brajesh31-dev.github.io/strata-cabinet-controls/'
+for i,e in enumerate(entries):
+ slug=e['slug'];d=Path('controls')/slug;cname='Strata'+''.join(a.title() for a in slug[7:].split('-'))+'Element'
+ (d/'index.d.ts').write_text(f'// Type-only native element contract. JS registers this exact tag.\nexport interface {cname} extends HTMLElement {{ value:{types[i]}; {extra[i]} }}\ndeclare global {{interface HTMLElementTagNameMap {{"{slug}":{cname}}}}}\n')
+ (d/'README.md').write_text(f'# {e["title"]}\n\n{e["description"]}\n\n![Original {e["title"]} instrument](../../{e["asset"]})\n\n## Native contract\n\n{details[i][0]}\n\n`value`: `{types[i]}`. Read-only derived state: `{extra[i]}`. Getters return independent snapshots, and programmatic setters silently synchronize native form state and painted elements. The custom element emits composed bubbling input/change on user operations as appropriate; no external services, storage, audio, uploads or real actions.\n\n## Interaction and visual architecture\n\n{details[i][1]} Native controls have clear focus and labels; disabling a containing fieldset disables inner native inputs and excludes the form value. Reduced-motion preference removes transitions.\n\n## Use one module\n\nImport [index.js](index.js) as a native ES module and use `<{slug} name="sample"></{slug}>` in an HTML form. Typed consumer contract: [index.d.ts](index.d.ts). The [standalone demo](../../demos/{slug}/index.html) shows the real local serialized form value. Source preview only; no public package or reuse license.\n\n## Verification and provenance\n\n[Hosted native fixture](../../tests/browser-f.mjs) covers real interaction, exact derived state, native form, independent instance, invalid values, motion and raster geometry. Local static/hosted evidence is distinguished in [Folio F](../../docs/FOLIO-F.md). Original [exact source atlas crop lineage](../../provenance/folio-f/lineage.json) identifies each artwork byte.\n')
+ demo=template.replace(old['title'],e['title']).replace(old['description'],e['description']).replace(old['slug'],slug).replace(old['asset'],e['asset']).replace('demo-e.js','demo-f.js').replace('class="folio">'+old['category']+'<','class="folio">'+e['category']+'<')
+ p=Path('demos')/slug;p.mkdir();(p/'index.html').write_text(demo)
+ pkg['exports']['./'+slug]={'types':'./'+str(d/'index.d.ts'),'default':'./'+str(d/'index.js')}
+ fixtures.append(f'import type {{{cname}}} from "../{d}/index.js";\nconst e{i}:{cname}=document.createElement("{slug}");\ne{i}.matches("{slug}");')
+Path('tests/types-f.ts').write_text('\n'.join(fixtures)+'''
+e0.value={x:10,y:-5}; const error:number=e0.error;
+e1.value=[[0,20],[10,30]]; const len:number=e1.coveredLength;
+e2.value={a:"#ffffff",b:"#000000"}; const ratio:number=e2.ratio;
+e3.value={integer:255,base:16}; const radix:string=e3.representation;
+e4.value={milli:-1255,precision:2,mode:"half-away"}; const rounded:string=e4.roundedText;
+e5.value={flags:[true,false,true],mode:"odd"}; const truth:boolean=e5.truth;
+// @ts-expect-error unsupported radix
+e3.value={integer:255,base:3};
+// @ts-expect-error derived result is readonly
+e5.truth=true;
+// @ts-expect-error actual tuple must contain three booleans
+e5.value={flags:[false,true],mode:"all"};
+''')
+Path('tests/tsconfig-f.json').write_text(Path('tests/tsconfig-e.json').read_text().replace('types-e.ts','types-f.ts'))
+for k,val in [('check','node tests/check-f.mjs'),('test','node tests/browser-f.mjs'),('typecheck','tsc --noEmit -p tests/tsconfig-f.json')]:pkg['scripts'][k]+=' && '+val
+Path('package.json').write_text(json.dumps(pkg,indent=2)+'\n')
+p=Path('catalog.js');p.write_text(p.read_text().replace('Five independent','Six independent').replace('if(TARGET_A','import {ITEMS_F,TARGET as TARGET_F} from "./catalog-f.js";\nif(TARGET_A').replace('TARGET_E!==TARGET_A)','TARGET_E!==TARGET_A||TARGET_F!==TARGET_A)').replace('...ITEMS_E]','...ITEMS_E,...ITEMS_F]'))
+Path('demo-f.js').write_text(Path('demo-d.js').read_text().replace('ITEMS_D','ITEMS_F').replace('catalog-d','catalog-f'))
+p=Path('sitemap.xml');p.write_text(p.read_text().replace('</urlset>',''.join(f'<url><loc>{root}demos/{e["slug"]}/</loc></url>\n' for e in entries)+'</urlset>'))
+p=Path('.github/workflows/pages.yml');p.write_text(p.read_text().replace('catalog-e.js demo.js','catalog-e.js catalog-f.js demo.js').replace('demo-e.js 404','demo-e.js demo-f.js 404'))
+for p in Path('tests').glob('check*.mjs'):
+ s=p.read_text().replace('.length,30)', '.length,36)').replace('.size,30)', '.size,36)').replace('.size,31)', '.size,37)')
+ if p.name=='check-integrated.mjs':s=s.replace("const base=", "import {ITEMS_F as FOLIO_F} from '../catalog-f.js';\nconst base=").replace('...FOLIO_E]','...FOLIO_E,...FOLIO_F]').replace('assert.equal(FOLIO_E.length,6);','assert.equal(FOLIO_E.length,6);assert.equal(FOLIO_F.length,6);').replace('30 unique controls, 31 canonical','36 unique controls, 37 canonical').replace('all five native/type','all six native/type')
+ p.write_text(s)
+for p in Path('tests').glob('browser*.mjs'):
+ p.write_text(p.read_text().replace('30 / 30 controls','36 / 36 controls').replace('1 / 30 controls','1 / 36 controls'))
+p=Path('index.html');p.write_text(p.read_text().replace('thirty implemented native controls across five folios','thirty-six implemented native controls across six folios').replace('Thirty verified live controls across five folios.','Thirty-six implemented controls across six folios; 30 previously verified live. Folio F awaits hosted verification.'))
+p=Path('README.md');s=p.read_text().replace('**Thirty instruments','**Thirty-six instruments').replace('**Current state:** 30 implemented native ES-module controls across five original folios; 30 verified live, including six newly reconstructed controls.','**Current state:** 36 implemented native ES-module controls across six original folios; 30 previously verified live. Six original Folio F controls await hosted verification.').replace('imports all 30 standalone modules','imports all 36 standalone modules').replace('## Use a single component','\n'.join(f'| [{e["title"]}](controls/{e["slug"]}/README.md) | {e["description"]} | [Demo](demos/{e["slug"]}/index.html) | [JS](controls/{e["slug"]}/index.js) |' for e in entries)+'\n\n## Use a single component')
+s=s.replace('## Contents','**Folio F candidate:** [six real new control contracts and evidence](docs/FOLIO-F.md). Pending hosted release; prior E live evidence remains historical.\n\n## Contents',1);p.write_text(s)
+Path('docs/FOLIO-F.md').write_text('# Folio F — Six original instrument contracts\n\nThirty verified live controls are preserved; six new modules bring the implemented candidate to 36 of fixed target76. No hosted pass or new public package is asserted.\n\n'+'\n\n'.join(f'## [{e["title"]}](../controls/{e["slug"]}/README.md)\n\n{details[i][0]}\n\n{details[i][1]}' for i,e in enumerate(entries))+'\n\n## Native verification\n\nThe [browser suite](../tests/browser-f.mjs) checks actual local state, form serialization, invalid values, keyboard/pointer/touch, motion, independent instances and painted geometry. The actual original [crop ledger](../provenance/folio-f/lineage.json) and [generation record](../provenance/folio-f/GENERATION.md) preserve exact source images. No licensing, registry or outside functionality.\n')
