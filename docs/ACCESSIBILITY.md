@@ -20,3 +20,7 @@ The second folio adds native text fields, direct rotating mount/press buttons, b
 ## Folio C
 
 The third folio adds native direct/alternate wipe ranges, physical countdown button, nine roving-focus independent pockets, tag entry/removal/undo, set inputs and selector, and a direct hue dial with keyboard activation/arrows and native ranges. [Folio C contract](FOLIO-C.md) and [native fixture](../tests/browser-c.mjs) cover real state, elapsed pause/expiry, keyboard/touch, invalid form exclusion and reduced motion. All six hosted width/motion cells passed; see [Folio C verification](FOLIO-C-TESTING.md).
+
+## Folio D
+
+Direct native number drums, weighted sample ranges, date wheels and native date alternate, actual history crank buttons and editable draft, direct/alternate CSS layout sliders and real histogram inputs/buttons are named keyboard/pointer controls. Native form validity, reset, independent state and reduced motion are prepared in the [Folio D matrix](../tests/browser-d.mjs). Fresh hosted verification pending.
