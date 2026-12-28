@@ -149,12 +149,36 @@
     "./strata-rule-comb": {
       "types": "./controls/strata-rule-comb/index.d.ts",
       "default": "./controls/strata-rule-comb/index.js"
+    },
+    "./strata-crop-aperture": {
+      "types": "./controls/strata-crop-aperture/index.d.ts",
+      "default": "./controls/strata-crop-aperture/index.js"
+    },
+    "./strata-median-bead-rack": {
+      "types": "./controls/strata-median-bead-rack/index.d.ts",
+      "default": "./controls/strata-median-bead-rack/index.js"
+    },
+    "./strata-split-folio": {
+      "types": "./controls/strata-split-folio/index.d.ts",
+      "default": "./controls/strata-split-folio/index.js"
+    },
+    "./strata-pattern-repeat-loom": {
+      "types": "./controls/strata-pattern-repeat-loom/index.d.ts",
+      "default": "./controls/strata-pattern-repeat-loom/index.js"
+    },
+    "./strata-tree-select-cabinet": {
+      "types": "./controls/strata-tree-select-cabinet/index.d.ts",
+      "default": "./controls/strata-tree-select-cabinet/index.js"
+    },
+    "./strata-interpolation-strip": {
+      "types": "./controls/strata-interpolation-strip/index.d.ts",
+      "default": "./controls/strata-interpolation-strip/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-d.mjs && node tests/check-integrated.mjs && node tests/check-e.mjs && node tests/check-f.mjs && node tests/model-f.mjs",
-    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs && node tests/browser-f.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json && tsc --noEmit -p tests/tsconfig-f.json"
+    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-d.mjs && node tests/check-integrated.mjs && node tests/check-e.mjs && node tests/check-f.mjs && node tests/model-f.mjs && node tests/check-g.mjs && node tests/model-g.mjs",
+    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs && node tests/browser-f.mjs && node tests/browser-g.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json && tsc --noEmit -p tests/tsconfig-f.json && tsc --noEmit -p tests/tsconfig-g.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
