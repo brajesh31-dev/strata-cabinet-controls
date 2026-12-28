@@ -1,6 +1,6 @@
 # Folio K — Six original instrument contracts
 
-Sixty prior verified live controls remain exact; six independent new original native controls bring the local candidate to66 of fixed target76. Hosted checks pending.
+Sixty prior verified live controls remain exact; six independent new original native controls bring the verified live source to66 of fixed target76.
 
 ## [Word Wrap Proof](../controls/strata-word-wrap-proof/README.md)
 
@@ -41,3 +41,8 @@ Native number inputs and rule select recalculate actual rank positions and visib
 ## Verification
 
 [Actual native browser fixtures](../tests/browser-k.mjs) check real layout/pointer/keyboard/touch, exact data/text/geometry and actual paper layout and mapped raster positions, native form, independent instances and disabled/disconnected lifecycle. [Source model tests](../tests/model-k.mjs) independently test class domain behavior with inert DOM only. [Original generation record](../provenance/folio-k/GENERATION.md) retains separate art. No public license, release or registry claim.
+
+
+## Actual hosted and live verification
+
+At exact source commit `28331e09bfb11f8974c9eb59f6f990299521ebc3`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52343784830) passed the static gate, all eleven strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 66 controls), and Pages deployment with the repaired artifact identity and visibility gate. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52343784734) passed. Direct public verification matched all 136 exact resources: 67 canonical pages, 66 standalone modules, sitemap, robots and custom 404. An unknown route returned genuine HTTP 404. Live Word Wrap Proof started at width65/normal; keyboard Home changed width to35 and selecting Preserve and wrap committed native JSON width35/mode pre-wrap with the original double/triple spaces intact. The actual narrow paper wrapped visibly. End raised width to76, Preserve without wrap committed width76/mode pre, and the form remained valid. Live Rank Tie Rack initialized scores [7,7,4,1], competition ranks [1,1,3,4]; Dense changed ranks to [1,1,2,3]. Editing C to7 gave [1,1,1,2], valid native JSON scores [7,7,7,1] with dense rule, and the actual rack responded. Four open security alert lists were empty; one main branch, no open PRs or issues. All 66 controls are verified live; target76 remains planned, not completed. No reuse license, release or registry submission is asserted.
