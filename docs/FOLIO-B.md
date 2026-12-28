@@ -7,7 +7,7 @@ Six models are local and distinct from folio A. The original physical objects ar
 | strata-register-stamp | string or null | draft string, explicit stamp commit, edit invalidates | committed string or absent; invalid until stamp |
 | strata-cast-rotation | 0/90/180/270 | numeric setter snaps and normalizes; visual shortest-path motion | orientation string |
 | strata-tray-allocation | three integers summing 12 | pending donor, one atomic transfer | JSON counts |
-| strata-specimen-ledger | query, sort, page | bounded records setter, stable matches getter | JSON filter/sort/page only |
+| strata-specimen-ledger | query, sort, page | bounded records setter, stable matchingRecords getter (native Element.matches preserved) | JSON filter/sort/page only |
 | strata-folio-sequence | 0–4 complete count | next read-only name or null, reopen truncates | count string |
 | strata-proof-compare | left, right, mode | matched read-only boolean, literal or English lower-case equality | JSON value if matched, otherwise absent/invalid |
 
