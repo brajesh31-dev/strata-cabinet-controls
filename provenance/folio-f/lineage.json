@@ -1,0 +1,244 @@
+{
+  "sources": [
+    {
+      "source": "provenance/folio-f/atlas-a.png",
+      "sha256": "aebe44e5c41ba344bb0e57f115bcb88e7f81b749f073169e38a07040f54ed580",
+      "size": [
+        1774,
+        887
+      ],
+      "fullyTransparentPixels": 821582
+    },
+    {
+      "source": "provenance/folio-f/atlas-b.png",
+      "sha256": "c5bfaa8027e5eaeb503a64dd7e185c2ab3c80b3561ea7556092b6a9709596eb6",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 746820
+    }
+  ],
+  "assets": [
+    {
+      "asset": "assets/strata-f-registration-plate.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        12,
+        50,
+        430,
+        468
+      ],
+      "sha256": "01dd097b5cb05e4bf6f9f4a3620dae62d4ba7b800d59caba7c3fd1a89fa78f6d",
+      "size": [
+        418,
+        418
+      ],
+      "fullyTransparentPixels": 23625,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/strata-f-registration-ring.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        450,
+        50,
+        865,
+        477
+      ],
+      "sha256": "aab20abd2b66e6f44fbac6a6da96fa9031721e8093ad4f4fb6ac210d28fff8ac",
+      "size": [
+        415,
+        427
+      ],
+      "fullyTransparentPixels": 126697,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/strata-f-interval-merge-rack.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        860,
+        130,
+        1410,
+        390
+      ],
+      "sha256": "35e9b2ec3d294369ca9b01a3be826fb78aeed6871d65140f8e5aa5e95330ea17",
+      "size": [
+        550,
+        260
+      ],
+      "fullyTransparentPixels": 48175,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/strata-f-interval-tab.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        1410,
+        160,
+        1774,
+        366
+      ],
+      "sha256": "8ce8b80b75b1315d2565416bdd460088ab6903dafa1b9c34b4320dcd648774e8",
+      "size": [
+        364,
+        206
+      ],
+      "fullyTransparentPixels": 35170,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/strata-f-contrast-plaque.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        0,
+        535,
+        490,
+        852
+      ],
+      "sha256": "ea717cc8200888b6f72362a0b3c9ad54f77a54f63c49ee2fa87ff6304e4f5017",
+      "size": [
+        490,
+        317
+      ],
+      "fullyTransparentPixels": 19545,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/strata-f-radix-drum.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        485,
+        525,
+        970,
+        854
+      ],
+      "sha256": "c6ca29aa04fe63e8fa492c95f2769d1f7b43b7620e7b5e8340ec3ec24f8c6b1a",
+      "size": [
+        485,
+        329
+      ],
+      "fullyTransparentPixels": 29377,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/strata-f-radix-cylinder.webp",
+      "source": "provenance/folio-f/atlas-a.png",
+      "box": [
+        970,
+        550,
+        1380,
+        841
+      ],
+      "sha256": "a3e6f7741abd72ef5d6f6cdbbb0ad272bfac0d93959227392e7de1a69e10dc3f",
+      "size": [
+        410,
+        291
+      ],
+      "fullyTransparentPixels": 26624,
+      "alphaExtrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/strata-f-decimal-rounding-wheel.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        208,
+        0,
+        741,
+        504
+      ],
+      "sha256": "7754a9164c12d30e39992e9999613265dbbab23a921ccfb8ba38fd84b7a5b3f1",
+      "size": [
+        533,
+        504
+      ],
+      "fullyTransparentPixels": 64063,
+      "alphaExtrema": [
+        0,
+        254
+      ]
+    },
+    {
+      "asset": "assets/strata-f-rounding-dial.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        900,
+        10,
+        1391,
+        491
+      ],
+      "sha256": "562a1442dd59f16fd155183b79f53be2e9656513133e297951c14bc915c2594e",
+      "size": [
+        491,
+        481
+      ],
+      "fullyTransparentPixels": 72877,
+      "alphaExtrema": [
+        0,
+        254
+      ]
+    },
+    {
+      "asset": "assets/strata-f-rule-comb.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        60,
+        510,
+        951,
+        1018
+      ],
+      "sha256": "61ad69f0a46834e139176dddfdeea1c6acb0660440e60bb6e83b7b9c521101ca",
+      "size": [
+        891,
+        508
+      ],
+      "fullyTransparentPixels": 43495,
+      "alphaExtrema": [
+        0,
+        254
+      ]
+    },
+    {
+      "asset": "assets/strata-f-rule-lever.webp",
+      "source": "provenance/folio-f/atlas-b.png",
+      "box": [
+        1110,
+        482,
+        1295,
+        1024
+      ],
+      "sha256": "757d32dde80c71f79ae4631d9f9fd4485ae9bce5956b8ed1e1795fcd1c23aacb",
+      "size": [
+        185,
+        542
+      ],
+      "fullyTransparentPixels": 51292,
+      "alphaExtrema": [
+        0,
+        254
+      ]
+    }
+  ]
+}
