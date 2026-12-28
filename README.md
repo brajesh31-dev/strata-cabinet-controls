@@ -1,10 +1,10 @@
 # Strata Cabinet Controls
 
-**Six real instruments for an imagined cabinet.** Original worn slate, brass fittings and oak cabinetry form the interface: a flag brackets a specimen interval, a pair of samples measures difference, a drawer physically opens. The fictional collection is not scientific analysis or a real preservation system.
+**Twelve instruments for an imagined cabinet.** Original worn slate, brass fittings and oak cabinetry form the interface: a flag brackets a specimen interval, a pair of samples measures difference, a drawer physically opens. The fictional collection is not scientific analysis or a real preservation system.
 
 ![Original layered cabinet illustration](assets/cabinet-index.webp)
 
-**Current state:** six verified live native ES-module controls; 76 is the fixed collection target, not an implemented count. The [live gallery](https://brajesh31-dev.github.io/strata-cabinet-controls/) is a source preview. No public npm package, release, or license grant is asserted. The original ImageGen atlas and crop lineage are preserved under [provenance](provenance/art-lineage.json). No third-party art, music or sound.
+**Current state:** 12 implemented native ES-module controls across two original folios, six previously verified live. The second folio is an integrated source candidate pending fresh hosted browser, visual, CodeQL and Pages verification. 76 is the fixed target, not a completed count. The [existing live gallery](https://brajesh31-dev.github.io/strata-cabinet-controls/) is a source preview. No public npm package, release, or license grant is asserted. Both original ImageGen atlases and exact crop lineages are preserved: [folio A](provenance/art-lineage.json) and [folio B](provenance/folio-b/lineage.json). No third-party art, music or sound.
 
 ## Contents
 
@@ -24,8 +24,14 @@
 | [Inspection Loupe](controls/strata-inspection-loupe/README.md) | Actual visual magnification and local x/y selection | [Demo](demos/strata-inspection-loupe/index.html) | [JS](controls/strata-inspection-loupe/index.js) |
 | [Cabinet Index](controls/strata-cabinet-index/README.md) | Nullable active drawer with distinct focus navigation | [Demo](demos/strata-cabinet-index/index.html) | [JS](controls/strata-cabinet-index/index.js) |
 | [Preservation Grade](controls/strata-preservation-grade/README.md) | Discrete grade 0–5 and explicit clear | [Demo](demos/strata-preservation-grade/index.html) | [JS](controls/strata-preservation-grade/index.js) |
+| [Register Stamp](controls/strata-register-stamp/README.md) | Draft, deliberate committed stamp and invalidation | [Demo](demos/strata-register-stamp/index.html) | [JS](controls/strata-register-stamp/index.js) |
+| [Cast Rotation](controls/strata-cast-rotation/README.md) | Actual local quarter-turn and continuous visual angle | [Demo](demos/strata-cast-rotation/index.html) | [JS](controls/strata-cast-rotation/index.js) |
+| [Tray Allocation](controls/strata-tray-allocation/README.md) | Three-way conserved 12-unit transfer | [Demo](demos/strata-tray-allocation/index.html) | [JS](controls/strata-tray-allocation/index.js) |
+| [Specimen Ledger](controls/strata-specimen-ledger/README.md) | Stable local filter/sort and three-row pagination | [Demo](demos/strata-specimen-ledger/index.html) | [JS](controls/strata-specimen-ledger/index.js) |
+| [Folio Sequence](controls/strata-folio-sequence/README.md) | Four prerequisite steps with reopen truncation | [Demo](demos/strata-folio-sequence/index.html) | [JS](controls/strata-folio-sequence/index.js) |
+| [Proof Compare](controls/strata-proof-compare/README.md) | Literal or case-insensitive local match and native validity | [Demo](demos/strata-proof-compare/index.html) | [JS](controls/strata-proof-compare/index.js) |
 
-The [interactive gallery](index.html) imports the exact six modules and supports search/category filtering. No placeholder cards count toward the target.
+The [interactive gallery](index.html) imports all 12 standalone modules from the validated combined catalogue and supports search/category filtering. Folio A and B retain separate metadata and art provenance. No placeholder cards count toward the target.
 
 ## Use a single component
 
@@ -59,7 +65,7 @@ No package install command is provided as available. The private local manifest 
 ![Original strata instrument](assets/strata-span.webp)
 ![Original comparison wells](assets/cast-comparator.webp)
 
-The objects have distinct physical silhouettes generated from a new transparent atlas. The atlas is retained exactly; crops are lossless WebP with source region and hashes recorded, including selected original sample detail and a translating drawer-front layer. The rejected opaque second atlas is not used. Brass indicators and interaction geometry use code-native surfaces atop the original imagery. No copied museum imagery is used and no object has a claimed real species or historical identity.
+The two folios use distinct original transparent atlases and lossless WebP crops, retained with exact regions and hashes. Folio A has original cast detail and a moving drawer-front layer. Folio B uses original moving platen, cast rotor, folio leaf, and proof knob crops together with native counted tokens and actual file slips. The selected folio B image alpha is genuine (549,630 pixels fully transparent); hidden backdrop RGB was visible in its inline preview. Rejected alternatives were not used. No copied museum imagery or claimed real species/historical identity. [Folio B native APIs](docs/FOLIO-B.md).
 
 ```mermaid
 flowchart LR
@@ -75,9 +81,9 @@ Motion follows committed state. A pending source specimen selection is not an or
 
 ## Interaction verification
 
-The static checker verifies six control paths, exact decoded embedded WebP bytes against source assets, module syntax, private manifest, matching custom-element tags, and six standalone demos. The browser harness is prepared for 930, 390 and 320 CSS pixels, each with normal and reduced motion, including actual form data, negative inputs, rapid reversal, independent second instances and native keyboard/pointer behavior.
+The combined static checks verify 12 control paths, both original atlas/crop ledgers, exact embedded WebP bytes, module syntax, private typed exports, matching tags and 12 demos. Forty folio A protected files (six runtimes, declarations, control guides, demo pages, original assets/provenance and exact original catalogue namespace) are confirmed unchanged. Both browser suites are prepared for 930, 390 and 320 CSS pixels, each with normal and reduced motion, checking actual forms, negative cases, rapid reversal, independent instances and native keyboard/pointer/touch behavior. Folio B strict type compilation and hosted browser, visual, security and deployment checks are pending.
 
-The browser executable was unavailable locally; no browser installer was attempted. At source commit `aeb2c429e15f2a4f0caca0c738df5bb100103559`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52220554007) passed strict TypeScript consumer compilation, six actual viewport/motion Chrome jobs and deployment. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52220554088) passed JavaScript/TypeScript, Actions and Python. All seven canonical routes plus sitemap, robots and custom 404 returned exact expected bytes; an unknown route returned genuine HTTP 404. An independent live visual inspection verified the material gallery and a real comparator swap changed the signed difference from −20 to +20. All four security alert lists were empty. See [testing](docs/TESTING.md), [discoverability](docs/SEO.md) and [release](docs/RELEASE.md).
+The browser executable was unavailable locally; no browser installer was attempted. At source commit `aeb2c429e15f2a4f0caca0c738df5bb100103559`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52220554007) passed strict TypeScript consumer compilation, six actual viewport/motion Chrome jobs and deployment. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52220554088) passed JavaScript/TypeScript, Actions and Python. For that six-control deployment, all seven canonical routes plus sitemap, robots and custom 404 returned exact expected bytes; an unknown route returned genuine HTTP 404. An independent live visual inspection verified the material gallery and a real comparator swap changed the signed difference from −20 to +20. All four security alert lists were empty at that verification. The integrated candidate has 13 canonical routes; the fresh gate must verify the six added routes and combined gallery before updated live status. See [testing](docs/TESTING.md), [discoverability](docs/SEO.md) and [release](docs/RELEASE.md).
 
 ## Rights and release boundary
 
