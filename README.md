@@ -1,14 +1,14 @@
 # Strata Cabinet Controls
 
-**Verified Folio E source preview:** 30 implemented and live controls. Six independent reconstructed controls passed hosted verification; previous E candidate bytes were lost. See [Folio E](docs/FOLIO-E.md).
+**Historical Folio E source preview:** 30 implemented and live controls. Six independent reconstructed controls passed hosted verification; previous E candidate bytes were lost. See [Folio E](docs/FOLIO-E.md).
 
 **Thirty-six instruments for an imagined cabinet.** Original worn slate, brass fittings and oak cabinetry form the interface: a flag brackets a specimen interval, a pair of samples measures difference, a drawer physically opens. The fictional collection is not scientific analysis or a real preservation system.
 
 ![Original layered cabinet illustration](assets/cabinet-index.webp)
 
-**Current state:** 36 implemented native ES-module controls across six original folios; 30 previously verified live. Six original Folio F controls await hosted verification. Folio E passed hosted browser, strict TypeScript, CodeQL and intact Pages verification; the moving jaw and both unobstructed open slate leaves were visually checked on the live site. 76 is the fixed target, not a completed count. The [existing live gallery](https://brajesh31-dev.github.io/strata-cabinet-controls/) is a source preview. No public npm package, release, or license grant is asserted. All six folios retain original ImageGen artwork and exact crop lineages: [folio A](provenance/art-lineage.json), [folio B](provenance/folio-b/lineage.json), [folio C](provenance/folio-c/lineage.json), [folio D](provenance/folio-d/lineage.json), [folio E](provenance/folio-e/lineage.json), [folio F](provenance/folio-f/lineage.json). No third-party art, music or sound.
+**Current state:** 36 implemented and verified live native ES-module controls across six original folios. Six original Folio F controls passed hosted verification. Folio E passed hosted browser, strict TypeScript, CodeQL and intact Pages verification; the moving jaw and both unobstructed open slate leaves were visually checked on the live site. 76 is the fixed target, not a completed count. The [existing live gallery](https://brajesh31-dev.github.io/strata-cabinet-controls/) is a source preview. No public npm package, release, or license grant is asserted. All six folios retain original ImageGen artwork and exact crop lineages: [folio A](provenance/art-lineage.json), [folio B](provenance/folio-b/lineage.json), [folio C](provenance/folio-c/lineage.json), [folio D](provenance/folio-d/lineage.json), [folio E](provenance/folio-e/lineage.json), [folio F](provenance/folio-f/lineage.json). No third-party art, music or sound.
 
-**Folio F candidate:** [six real new control contracts and evidence](docs/FOLIO-F.md). Pending hosted release; prior E live evidence remains historical.
+**Folio F verified source preview:** [six new control contracts and evidence](docs/FOLIO-F.md). The corrected native/browser and Pages gates passed; prior E evidence remains historical.
 
 ## Contents
 
@@ -53,7 +53,7 @@
 | [Type Sample Rail](controls/strata-type-sample-rail/README.md) | Actual CSS size and line height from independent controls | [Demo](demos/strata-type-sample-rail/index.html) | [JS](controls/strata-type-sample-rail/index.js) |
 | [Specimen Pairing Dock](controls/strata-specimen-pairing-dock/README.md) | One-to-one associations, occupied-destination rejection, unlink | [Demo](demos/strata-specimen-pairing-dock/index.html) | [JS](controls/strata-specimen-pairing-dock/index.js) |
 
-The [interactive gallery](index.html) imports all 36 standalone modules from the validated combined catalogue and supports search/category filtering. Folios A, B, C, D, E and F retain separate metadata and art provenance; 30 previously verified live including Folio E, six new Folio F controls pending hosted checks. No placeholder cards count toward the target.
+The [interactive gallery](index.html) imports all 36 standalone modules from the validated combined catalogue and supports search/category filtering. Folios A, B, C, D, E and F retain separate metadata and art provenance; 36 verified live including six new Folio F controls. No placeholder cards count toward the target.
 
 | [Registration Plate](controls/strata-registration-plate/README.md) | Place a fictional brass inspection ring in two dimensions on an actual fixed registration target; signed displacement and Euclidean error. | [Demo](demos/strata-registration-plate/index.html) | [JS](controls/strata-registration-plate/index.js) |
 | [Interval Merge Rack](controls/strata-interval-merge-rack/README.md) | Up to three bounded local numeric intervals, actual sorted union with covered length; remove last or clear. | [Demo](demos/strata-interval-merge-rack/index.html) | [JS](controls/strata-interval-merge-rack/index.js) |
@@ -119,3 +119,7 @@ The browser executable was unavailable locally; no browser installer was attempt
 ## Rights and release boundary
 
 This repository is an original public source preview, not a registry release or reuse license. Original generated art provenance is documented; no automatic licensing or distribution grant is inferred. No audio, external data, genuine scientific specimen claims, medical/safety guidance or real machinery control is included. [Notice](NOTICE.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Governance](GOVERNANCE.md).
+
+## Folio F verified evidence
+
+[Hosted native browser, strict TypeScript and Pages](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52272174381) and [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52272174416) passed at exact source commit `a2da47bba9d80bd416b2ce7e70decf2de9721c1b`. The initial normal-motion test sampled a deliberately interpolating color; the corrected test requires actual transition start/end and exact settled paint, with reduced motion validated independently. All 76 checked public resources match exactly (37 canonical routes, 36 runtimes, robots, sitemap and custom 404); unknown route returned actual HTTP 404. Live registration ring centered from (−12,8) to (0,0), Euclidean error 14.42→0.00; brass Radix Drum presented 2A→101010 for canonical 42 using keyboard and native form. Contrast Plaque swapped its actual two local colors while 10.74:1 remained unchanged. No registry or release is asserted.
