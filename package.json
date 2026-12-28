@@ -1,0 +1,43 @@
+{
+  "name": "strata-cabinet-controls",
+  "version": "0.0.0-preview",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "description": "Original fictional specimen cabinet standalone UI controls; source preview only",
+  "exports": {
+    "./strata-span": {
+      "types": "./controls/strata-span/index.d.ts",
+      "default": "./controls/strata-span/index.js"
+    },
+    "./strata-cast-comparator": {
+      "types": "./controls/strata-cast-comparator/index.d.ts",
+      "default": "./controls/strata-cast-comparator/index.js"
+    },
+    "./strata-specimen-drawers": {
+      "types": "./controls/strata-specimen-drawers/index.d.ts",
+      "default": "./controls/strata-specimen-drawers/index.js"
+    },
+    "./strata-inspection-loupe": {
+      "types": "./controls/strata-inspection-loupe/index.d.ts",
+      "default": "./controls/strata-inspection-loupe/index.js"
+    },
+    "./strata-cabinet-index": {
+      "types": "./controls/strata-cabinet-index/index.d.ts",
+      "default": "./controls/strata-cabinet-index/index.js"
+    },
+    "./strata-preservation-grade": {
+      "types": "./controls/strata-preservation-grade/index.d.ts",
+      "default": "./controls/strata-preservation-grade/index.js"
+    }
+  },
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig.json"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "typescript": "5.9.3"
+  }
+}
