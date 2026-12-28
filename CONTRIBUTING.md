@@ -1,6 +1,6 @@
 # Contributing (local candidate)
 
-Keep the physical object as the interface. Preserve the six existing controls and fixed 76 target; never count placeholder concepts as implemented work. Add distinct practical models only when explicitly authorized.
+Keep the physical object as the interface. Preserve the twelve implemented controls and fixed 76 target; never count placeholder concepts as implemented work. Add distinct practical models only when explicitly authorized.
 
 Before a change: inspect actual state, keyboard/pointer pathways, form serialization, independent instance lifecycle and existing original art. Add well-scoped tests of real behavior, invalid input, user commit/cancel, reduced motion and reversal. Keep original source atlas and derived crop lineage. Do not introduce external art, music, audio or copied designs.
 
