@@ -45,4 +45,12 @@ At the preceding Folio F checkpoint the verified live count was thirty-six.
 - All seven native/strict TypeScript suites, six actual Chrome width/motion jobs, CodeQL and Pages passed at exact source `78306687bbca9657b8956288ad202c32a3abde42`. All 88 expected public resources matched exact bytes, including 43 canonical routes. Actual crop keyboard and median-bead physical behavior verified. See [Folio G](docs/FOLIO-G.md).
 - No release, licence or registry submission.
 
-Fixed target: 76. Current verified live count: forty-two.
+At the preceding Folio G checkpoint the verified live count was forty-two.
+
+## Folio H verified source preview (unreleased)
+
+- Six original real controls: Aspect Fit Cabinet, Gradient Bridge, Matrix Transpose Tray, Tabbed Folio, Run-Length Spool and Triangle Area Board. Twelve exact original RGBA art crops.
+- All eight native/strict TypeScript suites, six actual Chrome width/motion jobs, CodeQL and Pages passed at exact source `555bf7744ccb0bc5afbba24ca92fc87660f3aadf`. All 100 expected public resources matched exact bytes, including 49 canonical routes. Actual gradient grip and accessible tabbed content interactions verified. See [Folio H](docs/FOLIO-H.md).
+- No release, licence or registry submission.
+
+Fixed target: 76. Current verified live count: forty-eight.
