@@ -25,4 +25,10 @@
 - Integrated 24-entry gallery and 25 canonical routes; four native browser suites and strict consumer fixtures. All prior18 runtime/type/guide/demo/art/provenance paths preserved.
 - All twenty-four verified live; strict TypeScript, hosted native browser, CodeQL, 52 exact public resources and live visual checks passed. No license or registry publication.
 
-Fixed target: 76. Current implemented candidate count: twenty-four.
+## Folio E verified source preview (unreleased)
+
+- Six independently reconstructed controls: Inlay Unit Rail, Proof Text Budget, Layered Fold, Literal Replace Press, Type Sample Rail and Specimen Pairing Dock.
+- Original material layers and true state-driven movement. Corrected the fold hinge angle so open leaves no longer cover the assigned slot text; native form value and accessibility remain independent.
+- Hosted strict TypeScript, browser matrix, CodeQL and Pages passed on the corrected source; live fold text and rail motion reviewed. No release, license grant or registry submission.
+
+Fixed target: 76. Current verified live count: thirty.
