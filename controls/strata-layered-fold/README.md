@@ -15,3 +15,8 @@ The [Folio E browser test](../../tests/browser-e.mjs) verifies the actual state 
 ## Physical rendering
 
 Two separate original slate raster leaves pivot about opposing side hinges. Stage has empty parchment recesses, slot panels paint above the base but under each moving native lid; closed panels are hidden from layout. The alternative buttons remain available even when a leaf is rotated. [Original layer lineage](../../provenance/folio-e/layer-lineage.json).
+
+
+## Clear outward opening
+
+An open leaf rotates beyond edge-on (106°) about its physical outer side hinge. Its projected shape stays outside its own parchment content well instead of still covering text at 80°. The stage clips only the decorative outward excess. Both wells retain the normal z-order, and arbitrary reasonable slotted content wraps and scrolls in each panel. The open lid remains a real separate raster on a native button, and the alternate buttons remain available at every angle. Hosted tests measure both outward projected geometry and real slotted text sample positions, including nested host text.
