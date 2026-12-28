@@ -197,12 +197,36 @@
     "./strata-triangle-area-board": {
       "types": "./controls/strata-triangle-area-board/index.d.ts",
       "default": "./controls/strata-triangle-area-board/index.js"
+    },
+    "./strata-scroll-folio": {
+      "types": "./controls/strata-scroll-folio/index.d.ts",
+      "default": "./controls/strata-scroll-folio/index.js"
+    },
+    "./strata-brush-mosaic-slate": {
+      "types": "./controls/strata-brush-mosaic-slate/index.d.ts",
+      "default": "./controls/strata-brush-mosaic-slate/index.js"
+    },
+    "./strata-direction-proof-board": {
+      "types": "./controls/strata-direction-proof-board/index.d.ts",
+      "default": "./controls/strata-direction-proof-board/index.js"
+    },
+    "./strata-edit-distance-reel": {
+      "types": "./controls/strata-edit-distance-reel/index.d.ts",
+      "default": "./controls/strata-edit-distance-reel/index.js"
+    },
+    "./strata-cell-span-cabinet": {
+      "types": "./controls/strata-cell-span-cabinet/index.d.ts",
+      "default": "./controls/strata-cell-span-cabinet/index.js"
+    },
+    "./strata-glyph-selection-rail": {
+      "types": "./controls/strata-glyph-selection-rail/index.d.ts",
+      "default": "./controls/strata-glyph-selection-rail/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-d.mjs && node tests/check-integrated.mjs && node tests/check-e.mjs && node tests/check-f.mjs && node tests/model-f.mjs && node tests/check-g.mjs && node tests/model-g.mjs && node tests/check-h.mjs && node tests/model-h.mjs",
-    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs && node tests/browser-f.mjs && node tests/browser-g.mjs && node tests/browser-h.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json && tsc --noEmit -p tests/tsconfig-f.json && tsc --noEmit -p tests/tsconfig-g.json && tsc --noEmit -p tests/tsconfig-h.json"
+    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-d.mjs && node tests/check-integrated.mjs && node tests/check-e.mjs && node tests/check-f.mjs && node tests/model-f.mjs && node tests/check-g.mjs && node tests/model-g.mjs && node tests/check-h.mjs && node tests/model-h.mjs && node tests/check-i.mjs && node tests/model-i.mjs",
+    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs && node tests/browser-f.mjs && node tests/browser-g.mjs && node tests/browser-h.mjs && node tests/browser-i.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json && tsc --noEmit -p tests/tsconfig-f.json && tsc --noEmit -p tests/tsconfig-g.json && tsc --noEmit -p tests/tsconfig-h.json && tsc --noEmit -p tests/tsconfig-i.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
