@@ -101,12 +101,36 @@
     "./strata-sample-histogram": {
       "types": "./controls/strata-sample-histogram/index.d.ts",
       "default": "./controls/strata-sample-histogram/index.js"
+    },
+    "./strata-inlay-unit-rail": {
+      "types": "./controls/strata-inlay-unit-rail/index.d.ts",
+      "default": "./controls/strata-inlay-unit-rail/index.js"
+    },
+    "./strata-proof-text-budget": {
+      "types": "./controls/strata-proof-text-budget/index.d.ts",
+      "default": "./controls/strata-proof-text-budget/index.js"
+    },
+    "./strata-layered-fold": {
+      "types": "./controls/strata-layered-fold/index.d.ts",
+      "default": "./controls/strata-layered-fold/index.js"
+    },
+    "./strata-literal-replace-press": {
+      "types": "./controls/strata-literal-replace-press/index.d.ts",
+      "default": "./controls/strata-literal-replace-press/index.js"
+    },
+    "./strata-type-sample-rail": {
+      "types": "./controls/strata-type-sample-rail/index.d.ts",
+      "default": "./controls/strata-type-sample-rail/index.js"
+    },
+    "./strata-specimen-pairing-dock": {
+      "types": "./controls/strata-specimen-pairing-dock/index.d.ts",
+      "default": "./controls/strata-specimen-pairing-dock/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-d.mjs && node tests/check-integrated.mjs",
-    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json"
+    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-d.mjs && node tests/check-integrated.mjs && node tests/check-e.mjs",
+    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
