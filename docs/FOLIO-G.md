@@ -1,6 +1,6 @@
 # Folio G — Six original instrument contracts
 
-Thirty-six verified live controls remain exact; six new modules bring the candidate to42/76. Hosted verification pending.
+Thirty-six prior verified controls remain exact; six original Folio G modules bring the verified live source preview to 42 of the fixed target 76. Hosted verification passed.
 
 ## [Crop Aperture](../controls/strata-crop-aperture/README.md)
 
@@ -44,4 +44,8 @@ Labeled native ranges choose values and query x; direct query slider is above th
 
 ## Supplemental local source-model evidence
 
-The actual generated six standalone classes were exercised with inert DOM nodes in 1,563 local source-state combinations covering bounded crop geometry/area, median sorting and null cases, literal delimiter split/index clamping, tile count, all64 leaf-selection arrays, interpolation endpoints and interior values, and serialized state. This is not actual browser paint, form association, accessibility or hosted compiler verification; those remain pending.
+The actual generated six standalone classes were exercised with inert DOM nodes in 1,563 local source-state combinations covering bounded crop geometry/area, median sorting and null cases, literal delimiter split/index clamping, tile count, all64 leaf-selection arrays, interpolation endpoints and interior values, and serialized state. This local model evidence is not itself actual browser paint, native form association, accessibility or hosted compiler verification. Separate actual hosted and live results follow.
+
+## Verified hosted and public live evidence
+
+At exact source commit `78306687bbca9657b8956288ad202c32a3abde42`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52282415161) passed static verification, all seven strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 42 controls), and Pages deployment. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52282415051) passed. Direct public verification matched all 88 exact resources: 43 canonical pages, 42 standalone modules, sitemap, robots and custom 404. An unknown route returned genuine HTTP 404. Live Crop Aperture keyboard Home on Width changed 60→20 and visible area 36%→12%; the original relief mask narrowed visibly, and native form state was `{x:20,y:20,width:20,height:60}`. Median Bead Rack added the local sample 12 to [14,8,31,20], visibly raised the actual center bead, computed the sorted order 8,12,14,20,31 and median 17→14, and retained native form insertion order [14,8,31,20,12]. All 42 controls are verified live; target76 remains planned, not completed. No reuse license, release or registry submission is asserted.
