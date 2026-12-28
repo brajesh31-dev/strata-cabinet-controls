@@ -3,7 +3,7 @@
 ## Completed locally
 
 `npm run check` runs thirteen folio source gates, eight supplemental model gates and the integrated metadata/preservation gate:
-- The fixed target of 76 versus actual integrated candidate count 76 (72 previously verified live).
+- The fixed target of 76 versus actual integrated verified live count 76, target complete.
 - Exact atlas and generated lossless asset hashes.
 - Every standalone JS syntax and matching registered tag; one source per control.
 - Actual decoded embedded WebP bytes equal each declared local asset.
@@ -11,7 +11,7 @@
 - No runtime imports, external URL, or relevant network/audio/clipboard/storage APIs.
 - Private manifest and unlicensed status.
 
-All thirteen browser scripts and thirteen strict consumer fixtures have syntax checks; actual final Folio M strict compilation/browser execution remains pending hosted verification. No usable browser executable or TypeScript compiler was found in the selected environment; no installation was attempted. Folios A/B and C strict compilation and browser gates passed on the exact hosted source revision below.
+All thirteen browser scripts and thirteen strict consumer fixtures have syntax checks; actual final Folio M strict compilation and browser execution passed at the exact hosted source revision below. No usable browser executable or TypeScript compiler was found in the selected environment; no installation was attempted. Folios A/B and C strict compilation and browser gates passed on the exact hosted source revision below.
 
 ## Historical folio A hosted matrix
 
@@ -74,4 +74,9 @@ At exact source commit `f7ba02eb86c99627e7e7794f2f255873e558e465`, [Pages and na
 
 ## Folio L final verification and final Folio M candidate
 
-Exact final L source revision `4b7140f03a86e841e79f072c980d2761da514769` passed [native/Pages verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52356089498) and [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52356089523); all 149 direct resources matched exact bytes, unknown route returned genuine exact custom404, and actual gallery hero and repository About showed72/76. The final Folio M candidate reaches exactly 76 source implementations, but its four new controls await actual hosted verification. No placeholder or unverified live claim.
+Exact final L source revision `4b7140f03a86e841e79f072c980d2761da514769` passed [native/Pages verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52356089498) and [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52356089523); all 149 direct resources matched exact bytes, unknown route returned genuine exact custom404, and actual gallery hero and repository About showed72/76. The subsequent final Folio M verification is recorded below.
+
+
+## Final Folio M actual hosted verification — target complete
+
+At the exact source commit `7ac808ce5c135a21be135e20313d0010992dbd22`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52363623204) passed static verification, all thirteen strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 76 controls), and deployment with the repaired artifact identity/visibility gate. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52363623197) passed. Direct public checks matched all 157 exact resources: 77 canonical pages, 76 standalone modules and four shared resources; the unknown route returned genuine exact custom HTTP 404. Live Bisection Root Folio target30, Refine once step1 displayed 5.000–10.000; keyboard End step12 displayed 5.476–5.479 with actual native form sample `{target:30,step:12}`; Step back11 displayed 5.474–5.479. Live Stable Merge Splice keyboard End step8 produced the exact ordered values 1, 2, 3, 3, 3, 6, 8, 8 and native form step8; Undo step7 restored 1, 2, 3, 3, 3, 6, 8. All four actual open security alert lists were empty; main only, no open PRs or issues, 16 topics and Discussions. Exactly 76 controls are implemented and verified live across thirteen original folios. The fixed 76-control target is complete; no extra controls or placeholders. This is a verified source preview, not a reuse license, release or public registry submission.
