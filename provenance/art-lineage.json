@@ -1,0 +1,197 @@
+{
+  "tool": "built-in ImageGen",
+  "source": "provenance/base-atlas.png",
+  "sourceSha256": "51c9eb90e66847273a7dc07f3c5c475951af039ab1c06c1f5c7a64e343d0717c",
+  "sourceSize": [
+    1879,
+    837
+  ],
+  "sourceAlphaExtrema": [
+    0,
+    255
+  ],
+  "assets": [
+    {
+      "asset": "assets/strata-span.webp",
+      "atlas_crop": [
+        0,
+        0,
+        626,
+        418
+      ],
+      "sha256": "af97e73aaeff9ea7ee173ed1635d2015546a79eb434199961235d13c4ca9aaf6",
+      "size": [
+        626,
+        418
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/cast-comparator.webp",
+      "atlas_crop": [
+        626,
+        0,
+        1252,
+        418
+      ],
+      "sha256": "d4118704cc37ac86cfa806ae438e5ab3cfe7b5dac312acb0b5a18ef930527584",
+      "size": [
+        626,
+        418
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/specimen-drawers.webp",
+      "atlas_crop": [
+        1252,
+        0,
+        1879,
+        418
+      ],
+      "sha256": "3b209622b47151a102ddc3656e7dfb68ccc695ede1d3c9e6792f25c73ec62fae",
+      "size": [
+        627,
+        418
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/inspection-loupe.webp",
+      "atlas_crop": [
+        0,
+        418,
+        626,
+        837
+      ],
+      "sha256": "065abcac2cd778fcc8cf7ed65f2577f701fb8755921c9fc42f3e0970dbc9b51e",
+      "size": [
+        626,
+        419
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/cabinet-index.webp",
+      "atlas_crop": [
+        626,
+        418,
+        1252,
+        837
+      ],
+      "sha256": "50fa1806def67adc8a3264396a50bec33c3456c2a827f610b696aaa631a59c92",
+      "size": [
+        626,
+        419
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/preservation-grade.webp",
+      "atlas_crop": [
+        1252,
+        418,
+        1879,
+        837
+      ],
+      "sha256": "fe2a66cd04821130046387618e8c39f51c0364a6dc7a184fa07160c91e7bfdce",
+      "size": [
+        627,
+        419
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ]
+    },
+    {
+      "asset": "assets/drawer-front.webp",
+      "atlas_crop": [
+        706,
+        496,
+        1188,
+        557
+      ],
+      "sha256": "c1edad97d773adf5d4eeb0972445c68fd6530c86be1163cd37bcfd635e25d97d",
+      "size": [
+        482,
+        61
+      ],
+      "purpose": "independent translating drawer front, original atlas crop"
+    },
+    {
+      "asset": "assets/cast-spiral.webp",
+      "atlas_crop": [
+        132,
+        472,
+        482,
+        790
+      ],
+      "sha256": "46d6cb6d8c2a5aa3ce26725acc42314e276354dc56690b240ad93587fa872116",
+      "size": [
+        350,
+        318
+      ],
+      "alpha_extrema": [
+        249,
+        254
+      ],
+      "purpose": "Exact derived sample layer from original generated base atlas"
+    },
+    {
+      "asset": "assets/cast-slate.webp",
+      "atlas_crop": [
+        102,
+        162,
+        551,
+        296
+      ],
+      "sha256": "e09848aa442b1f058aff1a0f1e2bc3ab91881db970aa34ce97541a8a21a61f0b",
+      "size": [
+        449,
+        134
+      ],
+      "alpha_extrema": [
+        250,
+        254
+      ],
+      "purpose": "Exact derived sample layer from original generated base atlas"
+    },
+    {
+      "asset": "assets/cast-medal.webp",
+      "atlas_crop": [
+        1450,
+        565,
+        1660,
+        765
+      ],
+      "sha256": "e33a135853a023b9a21e9b2bb9718feac5061a0b416745fde57e26681b872b3b",
+      "size": [
+        210,
+        200
+      ],
+      "alpha_extrema": [
+        250,
+        254
+      ],
+      "purpose": "Exact derived sample layer from original generated base atlas"
+    }
+  ],
+  "rejected": "second proposed moving-part sheet was opaque-looking; not used or transferred",
+  "processing": "Exact rectangular crop into lossless WebP; no alpha reconstruction, no external art."
+}
