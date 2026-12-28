@@ -1,0 +1,207 @@
+{
+  "tool": "built-in ImageGen",
+  "source": "provenance/folio-c/atlas.png",
+  "sourceSha256": "f145597551b3a34418257dfa21dfea955a4673e2433b02a1b2d5b18b4ae6ee03",
+  "sourceSize": [
+    1536,
+    1024
+  ],
+  "actualAlphaExtrema": [
+    0,
+    254
+  ],
+  "fullyTransparentPixels": 475598,
+  "processing": "Exact rectangular lossless WebP crops, actual source alpha preserved. No background reconstruction, no external art or prior folio art reused.",
+  "assets": [
+    {
+      "asset": "assets/strata-c-relief-wipe.webp",
+      "source_crop": [
+        0,
+        64,
+        656,
+        512
+      ],
+      "size": [
+        656,
+        448
+      ],
+      "sha256": "bbf612ae1356b71b456f592ae56438881bc4ad68d38490da07928c314075bff6",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 33057
+    },
+    {
+      "asset": "assets/strata-c-inspection-timer.webp",
+      "source_crop": [
+        664,
+        0,
+        1025,
+        535
+      ],
+      "size": [
+        361,
+        535
+      ],
+      "sha256": "308e086665d091665b1effa07ad66d9728c80aa1769f0cf366e0c9458b67900c",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 92596
+    },
+    {
+      "asset": "assets/strata-c-pocket-matrix.webp",
+      "source_crop": [
+        1056,
+        46,
+        1536,
+        510
+      ],
+      "size": [
+        480,
+        464
+      ],
+      "sha256": "feebee3263a7b6e6c9d08db89ea87653c551b63cb0f8d00022475cf4c5ecf529",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 30403
+    },
+    {
+      "asset": "assets/strata-c-tag-rack.webp",
+      "source_crop": [
+        0,
+        590,
+        580,
+        992
+      ],
+      "size": [
+        580,
+        402
+      ],
+      "sha256": "4c1746912700f930434e42b9f219a0c9b4133551a9db949fb8f58401a2ccc255",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 34860
+    },
+    {
+      "asset": "assets/strata-c-set-tray.webp",
+      "source_crop": [
+        580,
+        598,
+        1100,
+        1000
+      ],
+      "size": [
+        520,
+        402
+      ],
+      "sha256": "65930e6e59f0944a0610f1484b481bb4b436e7149ebc88c9c2a928b9ccde68da",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 30003
+    },
+    {
+      "asset": "assets/strata-c-clay-hue-dial.webp",
+      "source_crop": [
+        1100,
+        528,
+        1536,
+        1024
+      ],
+      "size": [
+        436,
+        496
+      ],
+      "sha256": "bf001e9ca800c2dca083b325ca33b2126f21c60687fe67c65c003039184b3d79",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 50510
+    },
+    {
+      "asset": "assets/strata-c-relief-light.webp",
+      "source_crop": [
+        63,
+        171,
+        304,
+        419
+      ],
+      "size": [
+        241,
+        248
+      ],
+      "sha256": "56127210b20146396451948138ed9d3c9b45e3a5b66086cb9fa4b805365b4a61",
+      "alpha_extrema": [
+        251,
+        254
+      ],
+      "fully_transparent_pixels": 0
+    },
+    {
+      "asset": "assets/strata-c-relief-dark.webp",
+      "source_crop": [
+        355,
+        171,
+        590,
+        419
+      ],
+      "size": [
+        235,
+        248
+      ],
+      "sha256": "fc075463bab054ab26ecc98b4c0efe3d4ba142bd61c2f92f478fe95fa1bafbf7",
+      "alpha_extrema": [
+        250,
+        254
+      ],
+      "fully_transparent_pixels": 0
+    },
+    {
+      "asset": "assets/strata-c-relief-divider.webp",
+      "source_crop": [
+        307,
+        121,
+        351,
+        451
+      ],
+      "size": [
+        44,
+        330
+      ],
+      "sha256": "150d63f4e85500f285f0ef726747171c04e238ae9784b66629b4cd5de620db26",
+      "alpha_extrema": [
+        252,
+        254
+      ],
+      "fully_transparent_pixels": 0
+    },
+    {
+      "asset": "assets/strata-c-paper-tag.webp",
+      "source_crop": [
+        40,
+        751,
+        129,
+        926
+      ],
+      "size": [
+        89,
+        175
+      ],
+      "sha256": "d58bcdfb1e9e6a3cf6b9f0925b41aa3ba7b067a0cf983afae68b74830f78a3ab",
+      "alpha_extrema": [
+        252,
+        254
+      ],
+      "fully_transparent_pixels": 0
+    }
+  ]
+}
