@@ -1,6 +1,6 @@
-# Folio E — reconstructed source candidate
+# Folio E — verified reconstructed source preview
 
-Six newly authored controls extend the exact verified 24-control baseline. This is a fresh reconstruction, not recovered previous bytes. Hosted checks pending.
+Six newly authored controls extend the exact verified 24-control baseline. This is a fresh reconstruction, not recovered previous bytes. Hosted verification passed on source commit `61eaf2da279b9e267afffdc275f5c25d4b73c4e1`.
 
 - [Inlay Unit Rail](../controls/strata-inlay-unit-rail/README.md): Canonical local centimetre value with independently selectable display unit and physical sliding jaw.
 - [Proof Text Budget](../controls/strata-proof-text-budget/README.md): Literal local text and adjustable Unicode codepoint budget; over-budget values remain visible and invalid.
@@ -13,7 +13,7 @@ Original fresh generated artwork is documented in [lineage](../provenance/folio-
 
 ## Independently rendered moving hardware
 
-The rail, cabinet fold and literal press were visually reviewed and revised before public deployment. The empty brass rail slot presents exactly one detached original jaw; direction and displacement follow the real canonical value. In the fold, the native button carries a separate slate door raster and pivots about its matching side hinge. Underlying slotted content is hidden while closed and exposed when open. The press has an empty timber frame and two separately rendered brass heads; the replace head settles in its engaged state only after a successful replace, and undo restores the earlier proof and head position. No state changes the underlying photographic base. See [new original layer provenance](../provenance/folio-e/layer-lineage.json) and the [native state and paint order checks](../tests/browser-e.mjs). Hosted browser and compiler verification pending.
+The rail, cabinet fold and literal press were visually reviewed and revised before public deployment. The empty brass rail slot presents exactly one detached original jaw; direction and displacement follow the real canonical value. In the fold, the native button carries a separate slate door raster and pivots about its matching side hinge. Underlying slotted content is hidden while closed and exposed when open. The press has an empty timber frame and two separately rendered brass heads; the replace head settles in its engaged state only after a successful replace, and undo restores the earlier proof and head position. No state changes the underlying photographic base. See [new original layer provenance](../provenance/folio-e/layer-lineage.json) and the [native state and paint order checks](../tests/browser-e.mjs). Hosted browser and compiler verification passed. Both independently opened lids were checked on the deployed page: both slot labels were fully visible and form data became `[true,true]`. [Pages run](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52256706012) · [CodeQL run](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52256706132).
 
 
 ## Fold paint-order correction
