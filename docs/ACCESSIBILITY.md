@@ -23,4 +23,4 @@ The third folio adds native direct/alternate wipe ranges, physical countdown but
 
 ## Folio D
 
-Direct native number drums, weighted sample ranges, date wheels and native date alternate, actual history crank buttons and editable draft, direct/alternate CSS layout sliders and real histogram inputs/buttons are named keyboard/pointer controls. Native form validity, reset, independent state and reduced motion are prepared in the [Folio D matrix](../tests/browser-d.mjs). Fresh hosted verification pending.
+Direct native number drums, weighted sample ranges, date wheels and native date alternate, actual history crank buttons and editable draft, direct/alternate CSS layout sliders and real histogram inputs/buttons are named keyboard/pointer controls. Native form validity, reset, independent state and reduced motion are prepared in the [Folio D matrix](../tests/browser-d.mjs). All six hosted width/motion jobs passed; see [Folio D verification](FOLIO-D-TESTING.md).
