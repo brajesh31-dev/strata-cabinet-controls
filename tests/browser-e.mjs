@@ -27,7 +27,33 @@ try{
    case 'strata-proof-text-budget':{
     await set({text:'0123456789☺',budget:8});assert.equal(await valid(),false);assert.equal(await form(),null);await e.getByRole('button',{name:'Trim'}).click();await expect({text:'01234567',budget:8});assert.equal(await valid(),true);break}
    case 'strata-layered-fold':{
-    await e.locator('.l0').click();await expect([true,false]);assert.equal(await e.locator('.p0').isVisible(),true);assert.equal(await e.locator('.p1').isVisible(),false);assert.equal(await e.getByText('Slate study · sample A').isVisible(),true);assert.equal(await e.getByText('Cast study · sample B').isVisible(),false);await e.locator('.alt1').press('Enter');await expect([true,true]);await e.locator('.alt0').click();await expect([false,true]);assert.equal(await e.locator('.lid img').count(),2);assert.equal(await e.locator('.lid img').evaluateAll(xs=>xs.every(x=>x.complete&&x.naturalWidth>0)),true);await page.waitForTimeout(450);await e.locator('.p1').scrollIntoViewIfNeeded();assert.equal(await e.locator('.p1').evaluate(x=>{const r=x.getBoundingClientRect(),y=x.getRootNode().elementFromPoint(r.x+r.width*.5,r.y+r.height*.65);return x===y||x.contains(y)||!!y?.assignedSlot&&x.contains(y.assignedSlot)}),true);assert.equal(await e.locator('.l0').evaluate(x=>getComputedStyle(x).zIndex==='3'&&getComputedStyle(x).transform==='none'),true);assert.equal(await e.locator('.l1').evaluate(x=>getComputedStyle(x).transform!=='none'),true);break}
+    const paintSlot=async side=>{
+      const panel=e.locator('.p'+side);await panel.scrollIntoViewIfNeeded();
+      const result=await panel.evaluate((x,k)=>{
+        const root=x.getRootNode(),slot=x.querySelector('slot'),leaf=root.querySelector('.l'+k);
+        const b=x.getBoundingClientRect(),lid=leaf.getBoundingClientRect();
+        const horizontalGap=k===0?b.left-lid.right:lid.left-b.right;
+        const textNodes=[];for(const assigned of slot.assignedNodes({flatten:true})){if(assigned.nodeType===Node.TEXT_NODE)textNodes.push(assigned);else{const walk=document.createTreeWalker(assigned,NodeFilter.SHOW_TEXT);for(let n=walk.nextNode();n;n=walk.nextNode())textNodes.push(n)}}
+        const points=[],failures=[];
+        for(const n of textNodes){for(let offset=0;offset<n.data.length;offset++){const char=n.data[offset];if(/\s/.test(char))continue;const r=document.createRange();r.setStart(n,offset);r.setEnd(n,offset+1);const boxes=[...r.getClientRects()].filter(z=>z.width>0&&z.height>0);if(!boxes.length){failures.push({reason:'No painted rect',char,offset});continue}
+          for(const q of boxes){const py=(q.top+q.bottom)/2;for(const fraction of [.25,.5,.75]){const px=q.left+q.width*fraction;const hit=root.elementFromPoint(px,py);const assigned=slot.assignedElements({flatten:true});const belongs=hit&&(hit===x||x.contains(hit)||assigned.some(a=>a===hit||a.contains(hit)));
+            const inside=px>=b.left&&px<=b.right&&py>=b.top&&py<=b.bottom&&px>=0&&px<innerWidth&&py>=0&&py<innerHeight;
+            points.push({char,offset});if(!inside||!belongs)failures.push({reason:inside?'Occluded':'Clipped',char,offset,hit:hit?.tagName||null})
+          }}
+        }}
+        return {horizontalGap,points:points.length,failures,hasOpen:leaf.getAttribute('aria-expanded')==='true',panelAboveBase:Number(getComputedStyle(x).zIndex)>Number(getComputedStyle(root.querySelector('.base')).zIndex==='auto'?0:getComputedStyle(root.querySelector('.base')).zIndex)};
+      },side);
+      assert.ok(result.horizontalGap>=0,'Open lid projected into its content well: '+JSON.stringify(result));
+      assert.equal(result.hasOpen,true);assert.equal(result.panelAboveBase,true);assert.ok(result.points>=30,'Expected real slotted text character test points');assert.deepEqual(result.failures,[]);
+    };
+    await e.locator('.l0').click();await expect([true,false]);assert.equal(await e.locator('.p0').isVisible(),true);assert.equal(await e.locator('.p1').isVisible(),false);assert.equal(await e.getByText('Slate study · sample A').isVisible(),true);assert.equal(await e.getByText('Cast study · sample B').isVisible(),false);
+    await e.locator('.alt1').press('Enter');await expect([true,true]);await page.waitForTimeout(450);await paintSlot(0);await paintSlot(1);
+    await e.evaluate(x=>{for(const [side,text] of [['left','Nested local proof left'],['right','Nested local proof right']]){const host=x.querySelector('[slot="'+side+'"]'),strong=document.createElement('strong');strong.textContent=text;host.replaceChildren(strong)}});
+    await paintSlot(0);await paintSlot(1);
+    await e.locator('.alt0').click();await expect([false,true]);assert.equal(await e.locator('.p0').isVisible(),false);
+    assert.equal(await e.locator('.lid img').count(),2);assert.equal(await e.locator('.lid img').evaluateAll(xs=>xs.every(x=>x.complete&&x.naturalWidth>0)),true);await page.waitForTimeout(450);await paintSlot(1);
+    assert.equal(await e.locator('.l0').evaluate(x=>getComputedStyle(x).zIndex==='3'&&getComputedStyle(x).transform==='none'),true);assert.equal(await e.locator('.l1').evaluate(x=>getComputedStyle(x).zIndex==='3'&&getComputedStyle(x).transform!=='none'),true);
+    await e.locator('.alt0').press('Enter');await expect([true,true]);await page.waitForTimeout(450);await paintSlot(0);await paintSlot(1);break}
    case 'strata-literal-replace-press':{
     await set({text:'aaaa',find:'aa',replacement:'b'});assert.equal(await e.evaluate(x=>x.matchCount),2);const press=e.locator('.apply');assert.equal(await e.locator('.press img').evaluateAll(xs=>xs.length===2&&xs.every(x=>x.complete&&x.naturalWidth>0)),true);const rest=await press.evaluate(x=>getComputedStyle(x).transform);await press.click();await expect({text:'bb',find:'aa',replacement:'b'});await page.waitForTimeout(350);assert.equal(await press.evaluate(x=>x.hasAttribute('data-engaged')&&getComputedStyle(x).zIndex==='3'),true);assert.notEqual(await press.evaluate(x=>getComputedStyle(x).transform),rest);await e.locator('.undo').click();await page.waitForTimeout(350);assert.equal(await press.evaluate(x=>getComputedStyle(x).transform),rest);await expect({text:'aaaa',find:'aa',replacement:'b'});await set({text:'a'.repeat(120),find:'a',replacement:'bb'});assert.equal(await e.evaluate(x=>x.replaceAll()),false);break}
    case 'strata-type-sample-rail':{
