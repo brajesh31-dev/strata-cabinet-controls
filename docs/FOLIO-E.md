@@ -14,3 +14,8 @@ Original fresh generated artwork is documented in [lineage](../provenance/folio-
 ## Independently rendered moving hardware
 
 The rail, cabinet fold and literal press were visually reviewed and revised before public deployment. The empty brass rail slot presents exactly one detached original jaw; direction and displacement follow the real canonical value. In the fold, the native button carries a separate slate door raster and pivots about its matching side hinge. Underlying slotted content is hidden while closed and exposed when open. The press has an empty timber frame and two separately rendered brass heads; the replace head settles in its engaged state only after a successful replace, and undo restores the earlier proof and head position. No state changes the underlying photographic base. See [new original layer provenance](../provenance/folio-e/layer-lineage.json) and the [native state and paint order checks](../tests/browser-e.mjs). Hosted browser and compiler verification pending.
+
+
+## Fold paint-order correction
+
+Actual live review identified that the initial 80° side-hinge projection still occluded the start/end of the two real slotted sample phrases. The revised 106° outward opening retains the separate original leaf raster and fixed hinge origin; the full projection lies outside its own content well. The browser fixture checks three hit-test positions per visible non-whitespace character of both host-supplied slots, nested host text, actual projected gap, and independent reversible state, rather than relying on a single panel midpoint.
