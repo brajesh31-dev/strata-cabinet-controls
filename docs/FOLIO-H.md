@@ -1,6 +1,6 @@
 # Folio H — Six original instrument contracts
 
-Forty-two previously verified live native controls remain exact; six new modules bring the local candidate to 48 of fixed target76. Hosted gate pending.
+Forty-two previously verified live native controls remain exact; six original Folio H modules bring the verified live source preview to 48 of fixed target 76. Hosted gate passed.
 
 ## [Aspect Fit Cabinet](../controls/strata-aspect-fit-cabinet/README.md)
 
@@ -44,4 +44,8 @@ Choose active vertex using native select, direct primary pointer dragging and ke
 
 ## Supplemental local source-model evidence
 
-951 actual standalone source-state combinations passed with inert DOM nodes: normalized contain/cover fit scale, average RGB middle stop and CSS formula, two-step rectangular transpose invariants, valid and invalid tab indices, literal codepoint run grouping and perfect reconstruction, and independent shoelace area oracle checks for all test point triples. These local checks are not actual browser paint, native form association, accessibility or hosted compiler verification. Separate real hosted checks remain pending.
+951 actual standalone source-state combinations passed with inert DOM nodes: normalized contain/cover fit scale, average RGB middle stop and CSS formula, two-step rectangular transpose invariants, valid and invalid tab indices, literal codepoint run grouping and perfect reconstruction, and independent shoelace area oracle checks for all test point triples. These local checks are not actual browser paint, native form association, accessibility or hosted compiler verification. Separate real hosted checks now passed as documented below.
+
+## Verified hosted and public live evidence
+
+At exact source commit `555bf7744ccb0bc5afbba24ca92fc87660f3aadf`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52294912881) passed static verification, all eight strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 48 controls), and Pages deployment. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52294912849) passed. Direct public verification matched all 100 exact resources: 49 canonical pages, 48 standalone modules, sitemap, robots and custom 404. An unknown route returned genuine HTTP 404. Live Gradient Bridge keyboard End on the stop slider moved the actual brass grip from 50% to 100%, retaining middle color #8e8b64 and committing native form state `{a:'#d9b778',b:'#435f50',middle:100}`. Live Tabbed Folio Right selected Second, displayed Page 2 / 3 and exposed Cast study · page B; by the exact source contract native tab state is the zero-based index (0,1,2), not the displayed one-based page number. All 48 controls are verified live; target76 remains planned, not completed. No reuse license, release or registry submission is asserted.
