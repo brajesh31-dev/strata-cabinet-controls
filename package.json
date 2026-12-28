@@ -125,12 +125,36 @@
     "./strata-specimen-pairing-dock": {
       "types": "./controls/strata-specimen-pairing-dock/index.d.ts",
       "default": "./controls/strata-specimen-pairing-dock/index.js"
+    },
+    "./strata-registration-plate": {
+      "types": "./controls/strata-registration-plate/index.d.ts",
+      "default": "./controls/strata-registration-plate/index.js"
+    },
+    "./strata-interval-merge-rack": {
+      "types": "./controls/strata-interval-merge-rack/index.d.ts",
+      "default": "./controls/strata-interval-merge-rack/index.js"
+    },
+    "./strata-contrast-plaque": {
+      "types": "./controls/strata-contrast-plaque/index.d.ts",
+      "default": "./controls/strata-contrast-plaque/index.js"
+    },
+    "./strata-radix-drum": {
+      "types": "./controls/strata-radix-drum/index.d.ts",
+      "default": "./controls/strata-radix-drum/index.js"
+    },
+    "./strata-decimal-rounding-wheel": {
+      "types": "./controls/strata-decimal-rounding-wheel/index.d.ts",
+      "default": "./controls/strata-decimal-rounding-wheel/index.js"
+    },
+    "./strata-rule-comb": {
+      "types": "./controls/strata-rule-comb/index.d.ts",
+      "default": "./controls/strata-rule-comb/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-d.mjs && node tests/check-integrated.mjs && node tests/check-e.mjs",
-    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json"
+    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-d.mjs && node tests/check-integrated.mjs && node tests/check-e.mjs && node tests/check-f.mjs && node tests/model-f.mjs",
+    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs && node tests/browser-e.mjs && node tests/browser-f.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json && tsc --noEmit -p tests/tsconfig-e.json && tsc --noEmit -p tests/tsconfig-f.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
