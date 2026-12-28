@@ -19,4 +19,10 @@
 - Integrated 18-entry gallery and 19 canonical routes, three native browser suites and strict fixtures. All prior 12 runtime/type/guide/demo/art/provenance bytes retained.
 - All eighteen verified live after strict TypeScript, six hosted browser jobs, CodeQL and Pages deployment. Forty exact public resources and live interaction review passed. No license or registry publication.
 
-Fixed target: 76. Current implemented candidate count: eighteen.
+## Folio D integrated source (pending hosted verification)
+
+- Six distinct new controls: Fraction Lathe, Balance Beam, Calendar Wheel, Proof Rewind, Label Grid and Sample Histogram; 16 exact original new art crops.
+- Integrated 24-entry gallery and 25 canonical routes; four native browser suites and strict consumer fixtures. All prior18 runtime/type/guide/demo/art/provenance paths preserved.
+- Eighteen previously verified live; six new integrated source candidates awaiting fresh hosted and visual verification. No license or registry publication.
+
+Fixed target: 76. Current implemented candidate count: twenty-four.
