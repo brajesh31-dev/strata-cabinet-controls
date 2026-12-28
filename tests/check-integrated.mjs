@@ -11,10 +11,11 @@ import {ITEMS_F as FOLIO_F} from '../catalog-f.js';
 import {ITEMS_G as FOLIO_G} from '../catalog-g.js';
 import {ITEMS_H as FOLIO_H} from '../catalog-h.js';
 import {ITEMS_I as FOLIO_I} from '../catalog-i.js';
+import {ITEMS_J as FOLIO_J} from '../catalog-j.js';
 const base='https://brajesh31-dev.github.io/strata-cabinet-controls/',sha=x=>createHash('sha256').update(x).digest('hex');
-assert.equal(TARGET,76);assert.equal(FOLIO_A.length,6);assert.equal(FOLIO_B.length,6);assert.equal(FOLIO_C.length,6);assert.equal(FOLIO_D.length,6);assert.equal(FOLIO_E.length,6);assert.equal(FOLIO_F.length,6);assert.equal(FOLIO_G.length,6);assert.equal(FOLIO_H.length,6);assert.equal(FOLIO_I.length,6);assert.deepEqual(ITEMS,[...FOLIO_A,...FOLIO_B,...FOLIO_C,...FOLIO_D,...FOLIO_E,...FOLIO_F,...FOLIO_G,...FOLIO_H,...FOLIO_I]);assert.equal(new Set(ITEMS.map(x=>x.slug)).size,54);
+assert.equal(TARGET,76);assert.equal(FOLIO_A.length,6);assert.equal(FOLIO_B.length,6);assert.equal(FOLIO_C.length,6);assert.equal(FOLIO_D.length,6);assert.equal(FOLIO_E.length,6);assert.equal(FOLIO_F.length,6);assert.equal(FOLIO_G.length,6);assert.equal(FOLIO_H.length,6);assert.equal(FOLIO_I.length,6);assert.equal(FOLIO_J.length,6);assert.deepEqual(ITEMS,[...FOLIO_A,...FOLIO_B,...FOLIO_C,...FOLIO_D,...FOLIO_E,...FOLIO_F,...FOLIO_G,...FOLIO_H,...FOLIO_I,...FOLIO_J]);assert.equal(new Set(ITEMS.map(x=>x.slug)).size,60);
 const expected=[base,...ITEMS.map(i=>base+'demos/'+i.slug+'/')];
-const sitemap=[...readFileSync('sitemap.xml','utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);assert.deepEqual(sitemap,expected);assert.equal(new Set(sitemap).size,55);
+const sitemap=[...readFileSync('sitemap.xml','utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);assert.deepEqual(sitemap,expected);assert.equal(new Set(sitemap).size,61);
 for(const [path,url] of [['index.html',base],...ITEMS.map(i=>['demos/'+i.slug+'/index.html',base+'demos/'+i.slug+'/'])]){
  const s=readFileSync(path,'utf8');assert.equal([...s.matchAll(/rel="canonical"/g)].length,1);assert.ok(s.includes('rel="canonical" href="'+url+'"')&&s.includes('property="og:url" content="'+url+'"')&&s.includes('name="twitter:card"'));const img=/property="og:image" content="([^"]+)"/.exec(s)?.[1];assert.ok(img?.startsWith(base)&&existsSync(img.slice(base.length)),path);
 }
@@ -26,7 +27,7 @@ const r=JSON.parse(readFileSync('provenance/folio-abc-preservation.json','utf8')
 const ledger=readFileSync('controls/strata-specimen-ledger/index.js','utf8');assert.ok(ledger.includes('get matchingRecords()')&&!ledger.includes('get matches()'));
 const workflow=readFileSync('.github/workflows/pages.yml','utf8');assert.ok(workflow.includes('npm run check')&&workflow.includes('npm run typecheck')&&workflow.includes('CHROMIUM_PATH="$browser" npm test')&&workflow.includes('catalog-a.js catalog-b.js catalog-c.js catalog-d.js'));assert.ok(!workflow.includes('playwright install'));
 const manifest=JSON.parse(readFileSync('package.json','utf8'));assert.equal(manifest.private,true);assert.ok(manifest.scripts.test.includes('tests/browser.mjs')&&manifest.scripts.test.includes('tests/browser-b.mjs')&&manifest.scripts.typecheck.includes('tests/tsconfig-b.json')&&manifest.scripts.test.includes('tests/browser-c.mjs')&&manifest.scripts.typecheck.includes('tests/tsconfig-c.json')&&manifest.scripts.test.includes('tests/browser-d.mjs')&&manifest.scripts.typecheck.includes('tests/tsconfig-d.json'));
-console.log('Integrated static gate: 54 unique controls, 55 canonical metadata routes, 126 prior protected paths exact; all nine native/type gates prepared.');
+console.log('Integrated static gate: 60 unique controls, 61 canonical metadata routes, 126 prior protected paths exact; all ten native/type gates prepared.');
 
 const f=JSON.parse(readFileSync('provenance/folio-abcde-preservation.json','utf8'));assert.equal(f.files.length,223);for(const file of f.files){const raw=readFileSync(file.path);assert.equal(sha(raw),file.sha256);assert.equal(raw.length,file.bytes)}console.log('223 protected A–E source/art/demos/docs paths exact; prior behavior gates retained.');
 
@@ -35,3 +36,5 @@ const g=JSON.parse(readFileSync('provenance/folio-abcdef-preservation.json','utf
 const h=JSON.parse(readFileSync('provenance/folio-abcdefg-preservation.json','utf8'));assert.equal(h.files.length,321);for(const file of h.files){const raw=readFileSync(file.path);assert.equal(sha(raw),file.sha256);assert.equal(raw.length,file.bytes)}console.log('321 protected A–G source/art/demos/docs paths exact; prior behavior gates retained.');
 
 const i=JSON.parse(readFileSync('provenance/folio-abcdefgh-preservation.json','utf8'));assert.equal(i.files.length,370);for(const file of i.files){const raw=readFileSync(file.path);assert.equal(sha(raw),file.sha256);assert.equal(raw.length,file.bytes)}console.log('370 protected A–H source/art/demos/docs paths exact; prior behavior gates retained.');
+
+const j=JSON.parse(readFileSync('provenance/folio-abcdefghi-preservation.json','utf8'));assert.equal(j.files.length,419);for(const file of j.files){const raw=readFileSync(file.path);assert.equal(sha(raw),file.sha256);assert.equal(raw.length,file.bytes)}console.log('419 protected A–I source/art/demos/docs paths exact; prior behavior gates retained.');
