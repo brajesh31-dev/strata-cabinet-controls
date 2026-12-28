@@ -20,3 +20,7 @@ The [original atlas](provenance/base-atlas.png) depicts six distinct generated o
 ## Second folio
 
 The new original platen, rotor, leaf and knob move with actual state, complemented by physical count-bearing wells and paginated file slips. Their distinct models and visual intent are documented in [Folio B design](docs/FOLIO-B.md). The original first-folio visuals are preserved exactly. Actual integrated material fit needs fresh visual review.
+
+## Third folio
+
+New original relief wipe, elapsed needle, independent pocket markers, editable blank paper tags, set-result trays and CSS swatch use real distinct local models. The actual comparison crop boundary, countdown and color state drive their physical overlays. See [Folio C design](docs/FOLIO-C.md). All earlier original art is unchanged.
