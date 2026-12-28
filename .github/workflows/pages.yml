@@ -70,7 +70,7 @@ jobs:
           persist-credentials: false
       - run: |
           mkdir _site
-          cp index.html gallery.css gallery.js catalog.js catalog-a.js catalog-b.js catalog-c.js catalog-d.js catalog-e.js catalog-f.js catalog-g.js demo.js demo-b.js demo-c.js demo-d.js demo-e.js demo-f.js demo-g.js 404.html sitemap.xml robots.txt _site/
+          cp index.html gallery.css gallery.js catalog.js catalog-a.js catalog-b.js catalog-c.js catalog-d.js catalog-e.js catalog-f.js catalog-g.js catalog-h.js demo.js demo-b.js demo-c.js demo-d.js demo-e.js demo-f.js demo-g.js demo-h.js 404.html sitemap.xml robots.txt _site/
           cp -R controls assets demos _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
