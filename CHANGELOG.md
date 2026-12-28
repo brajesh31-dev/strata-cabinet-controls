@@ -37,4 +37,12 @@
 - Actual hosted normal and reduced-motion, strict TypeScript, CodeQL, 76 exact public responses and physical live review passed. Real swatch transition and settled paint regression corrects the earlier asynchronous assertion.
 - No release, licence or registry submission.
 
-Fixed target: 76. Current verified live count: thirty-six.
+At the preceding Folio F checkpoint the verified live count was thirty-six.
+
+## Folio G verified source preview (unreleased)
+
+- Six original real controls: Crop Aperture, Median Bead Rack, Split Folio, Pattern Repeat Loom, Tree Select Cabinet and Interpolation Strip. Thirteen exact original art crops.
+- All seven native/strict TypeScript suites, six actual Chrome width/motion jobs, CodeQL and Pages passed at exact source `78306687bbca9657b8956288ad202c32a3abde42`. All 88 expected public resources matched exact bytes, including 43 canonical routes. Actual crop keyboard and median-bead physical behavior verified. See [Folio G](docs/FOLIO-G.md).
+- No release, licence or registry submission.
+
+Fixed target: 76. Current verified live count: forty-two.
