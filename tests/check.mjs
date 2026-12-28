@@ -6,7 +6,7 @@ import {ITEMS as ALL,TARGET} from '../catalog.js';
 import {ITEMS} from '../catalog-a.js';
 const pkg=JSON.parse(readFileSync('package.json','utf8')),lineage=JSON.parse(readFileSync('provenance/art-lineage.json','utf8'));
 const sha=b=>createHash('sha256').update(b).digest('hex');
-assert.equal(TARGET,76);assert.equal(ITEMS.length,6);assert.equal(ALL.length,60);assert.equal(new Set(ALL.map(i=>i.slug)).size,60);assert.equal(pkg.private,true);assert.equal(pkg.dependencies,undefined);assert.equal(pkg.license,'UNLICENSED');
+assert.equal(TARGET,76);assert.equal(ITEMS.length,6);assert.equal(ALL.length,66);assert.equal(new Set(ALL.map(i=>i.slug)).size,66);assert.equal(pkg.private,true);assert.equal(pkg.dependencies,undefined);assert.equal(pkg.license,'UNLICENSED');
 assert.equal(sha(readFileSync(lineage.source)),lineage.sourceSha256);
 for(const item of lineage.assets){const b=readFileSync(item.asset);assert.equal(sha(b),item.sha256);assert.equal(b.subarray(0,4).toString(),'RIFF');assert.equal(b.subarray(8,12).toString(),'WEBP')}
 assert.equal(readdirSync('controls').length,ALL.length);assert.equal(Object.keys(pkg.exports).length,ALL.length);
