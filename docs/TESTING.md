@@ -3,7 +3,7 @@
 ## Completed locally
 
 `npm run check` runs eleven folio source gates, six supplemental model gates and the integrated metadata/preservation gate:
-- The fixed target of 76 versus actual integrated candidate count 66 (60 previously verified live).
+- The fixed target of 76 versus actual integrated verified live count 66.
 - Exact atlas and generated lossless asset hashes.
 - Every standalone JS syntax and matching registered tag; one source per control.
 - Actual decoded embedded WebP bytes equal each declared local asset.
@@ -11,7 +11,7 @@
 - No runtime imports, external URL, or relevant network/audio/clipboard/storage APIs.
 - Private manifest and unlicensed status.
 
-All eleven browser scripts and all eleven strict consumer fixtures have syntax checks; actual new Folio K compilation/browser execution remains hosted. No usable browser executable or TypeScript compiler was found in the selected environment; no installation was attempted. Folios A/B and C strict compilation and browser gates passed on the exact hosted source revision below.
+All eleven browser scripts and all eleven strict consumer fixtures have syntax checks; actual Folio K strict compilation and browser execution passed at the exact hosted source revision below. No usable browser executable or TypeScript compiler was found in the selected environment; no installation was attempted. Folios A/B and C strict compilation and browser gates passed on the exact hosted source revision below.
 
 ## Historical folio A hosted matrix
 
@@ -54,4 +54,9 @@ At exact source commit `d6ed28bc47fad851e8ea38043b6e71d0f3dbeccf`, [Pages and na
 
 ## Folio J final workflow verification and Folio K boundary
 
-The exact final Folio J source revision `aacc211e199ed90823344f61c4e3a5752c26fdab` passed [native/Pages verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52332403567) and [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52332403627); 124 direct resource bytes matched, and the unknown route returned HTTP 404. The repaired Pages workflow separates upload from deployment, passes the actual run-attempt-specific artifact identity, and checks exact visibility before deployment. Folio K retains this workflow and every prior native gate, adding only its catalogue and demo module to the site build and six independent native tests. The local Folio K candidate count is 66, not a claim of 66 already live.
+The exact final Folio J source revision `aacc211e199ed90823344f61c4e3a5752c26fdab` passed [native/Pages verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52332403567) and [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52332403627); 124 direct resource bytes matched, and the unknown route returned HTTP 404. The repaired Pages workflow separates upload from deployment, passes the actual run-attempt-specific artifact identity, and checks exact visibility before deployment. Folio K retains this workflow and every prior native gate, adding only its catalogue and demo module to the site build and six independent native tests. The subsequent Folio K source verification is recorded below.
+
+
+## Folio K actual hosted verification
+
+At exact source commit `28331e09bfb11f8974c9eb59f6f990299521ebc3`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52343784830) passed the static gate, all eleven strict TypeScript consumer fixtures, all six actual existing-Chrome viewport/motion jobs (930/390/320 CSS pixels × normal/reduced motion, all 66 controls), and Pages deployment with the repaired artifact identity and visibility gate. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52343784734) passed. Direct public verification matched all 136 exact resources: 67 canonical pages, 66 standalone modules, sitemap, robots and custom 404. An unknown route returned genuine HTTP 404. Live Word Wrap Proof started at width65/normal; keyboard Home changed width to35 and selecting Preserve and wrap committed native JSON width35/mode pre-wrap with the original double/triple spaces intact. The actual narrow paper wrapped visibly. End raised width to76, Preserve without wrap committed width76/mode pre, and the form remained valid. Live Rank Tie Rack initialized scores [7,7,4,1], competition ranks [1,1,3,4]; Dense changed ranks to [1,1,2,3]. Editing C to7 gave [1,1,1,2], valid native JSON scores [7,7,7,1] with dense rule, and the actual rack responded. Four open security alert lists were empty; one main branch, no open PRs or issues. All 66 controls are verified live; target76 remains planned, not completed. No reuse license, release or registry submission is asserted.
