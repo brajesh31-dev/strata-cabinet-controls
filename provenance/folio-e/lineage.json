@@ -1,0 +1,38 @@
+{
+  "source": "provenance/folio-e/atlas.png",
+  "sourceSha256": "43fe55584f7e17602de1db35611b453c3d7afeea24d41897b982cc24bb5432c1",
+  "fullyTransparentPixels": 510097,
+  "assets": [
+    {
+      "asset": "assets/strata-e-proof-text-budget.webp",
+      "box": [
+        520,
+        0,
+        1020,
+        507
+      ],
+      "sha256": "6aea5bb136f549cc23acf68eecb620b56a667b65ae09e1d80972b0932e56147f"
+    },
+    {
+      "asset": "assets/strata-e-type-sample-rail.webp",
+      "box": [
+        520,
+        520,
+        1020,
+        1024
+      ],
+      "sha256": "1b3d7e6c040eb3f65c02d1f8381d4a42b216381d9e873f28a65f1c43f491f507"
+    },
+    {
+      "asset": "assets/strata-e-specimen-pairing-dock.webp",
+      "box": [
+        1025,
+        520,
+        1536,
+        1010
+      ],
+      "sha256": "b6a4b5a4dacd747db2a11cebc42a63f0be85b7b44fca77a5ce76f2534989eceb"
+    }
+  ],
+  "status": "First reconstruction source atlas kept; three originally generated fixed-stage candidates superseded by new independent moving-layer atlas."
+}
