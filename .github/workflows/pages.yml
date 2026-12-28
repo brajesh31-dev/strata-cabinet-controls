@@ -68,7 +68,7 @@ jobs:
           persist-credentials: false
       - run: |
           mkdir _site
-          cp index.html gallery.css gallery.js catalog.js catalog-a.js catalog-b.js catalog-c.js catalog-d.js catalog-e.js catalog-f.js catalog-g.js catalog-h.js catalog-i.js catalog-j.js catalog-k.js catalog-l.js demo.js demo-b.js demo-c.js demo-d.js demo-e.js demo-f.js demo-g.js demo-h.js demo-i.js demo-j.js demo-k.js demo-l.js 404.html sitemap.xml robots.txt _site/
+          cp index.html gallery.css gallery.js catalog.js catalog-a.js catalog-b.js catalog-c.js catalog-d.js catalog-e.js catalog-f.js catalog-g.js catalog-h.js catalog-i.js catalog-j.js catalog-k.js catalog-l.js catalog-m.js demo.js demo-b.js demo-c.js demo-d.js demo-e.js demo-f.js demo-g.js demo-h.js demo-i.js demo-j.js demo-k.js demo-l.js demo-m.js 404.html sitemap.xml robots.txt _site/
           cp -R controls assets demos _site/
           touch _site/.nojekyll
       # A workflow run ID is unchanged across retries; each upload attempt gets
