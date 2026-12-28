@@ -1,0 +1,264 @@
+{
+  "sources": [
+    {
+      "source": "provenance/folio-k/atlas-a.png",
+      "sha256": "b28af26c1f0a9efa00d385d478e5e164a1fa1e66edcabee9f1c4a531077ec3b9",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 535972
+    },
+    {
+      "source": "provenance/folio-k/atlas-b-replacement.png",
+      "sha256": "7dec934ed24266a208a4ceb01eb511b22811d14a02dc9ffefe3594e577a855be",
+      "size": [
+        1536,
+        1024
+      ],
+      "fullyTransparentPixels": 966189
+    }
+  ],
+  "assets": [
+    {
+      "asset": "assets/strata-k-word-wrap-proof.webp",
+      "source": "provenance/folio-k/atlas-a.png",
+      "box": [
+        8,
+        5,
+        508,
+        490
+      ],
+      "size": [
+        500,
+        485
+      ],
+      "fullyTransparentPixels": 40433,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "529f663651c99b3a780df27f246274b36437eeff67332462be53b38fc045e117"
+    },
+    {
+      "asset": "assets/strata-k-page-break-composer.webp",
+      "source": "provenance/folio-k/atlas-a.png",
+      "box": [
+        515,
+        65,
+        1020,
+        458
+      ],
+      "size": [
+        505,
+        393
+      ],
+      "fullyTransparentPixels": 12167,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "036387ea09665b7343094e3c963536b9117e5a2e8c5c9bc4a561efaf30e309c0"
+    },
+    {
+      "asset": "assets/strata-k-case-proof-stamp.webp",
+      "source": "provenance/folio-k/atlas-a.png",
+      "box": [
+        1035,
+        83,
+        1525,
+        448
+      ],
+      "size": [
+        490,
+        365
+      ],
+      "fullyTransparentPixels": 15926,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "38b9d9a78a9fcf3dfb8993c7c21af4729ab4879775a2d169386bc46f92517c97"
+    },
+    {
+      "asset": "assets/strata-k-scale-curve-dial.webp",
+      "source": "provenance/folio-k/atlas-a.png",
+      "box": [
+        7,
+        654,
+        512,
+        864
+      ],
+      "size": [
+        505,
+        210
+      ],
+      "fullyTransparentPixels": 34496,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "af574f50d4adaa5b338987156893b077170c9eb895a5b83c036fa82d453d72a1"
+    },
+    {
+      "asset": "assets/strata-k-stencil-kernel-tray.webp",
+      "source": "provenance/folio-k/atlas-a.png",
+      "box": [
+        532,
+        520,
+        1005,
+        978
+      ],
+      "size": [
+        473,
+        458
+      ],
+      "fullyTransparentPixels": 20155,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "c869ffdb3f246e3dad766793c3aae041cc09174a6a9b6b6895eaa5c77503f5a9"
+    },
+    {
+      "asset": "assets/strata-k-rank-tie-rack.webp",
+      "source": "provenance/folio-k/atlas-a.png",
+      "box": [
+        1035,
+        493,
+        1520,
+        993
+      ],
+      "size": [
+        485,
+        500
+      ],
+      "fullyTransparentPixels": 34705,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "09bec559dc53d21f6b7f032ddcc881a9696dee86174fc5f8d47d33227e696326"
+    },
+    {
+      "asset": "assets/strata-k-wrap-jaw.webp",
+      "source": "provenance/folio-k/atlas-b-replacement.png",
+      "box": [
+        135,
+        4,
+        343,
+        515
+      ],
+      "size": [
+        208,
+        511
+      ],
+      "fullyTransparentPixels": 50880,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "12401281052f480f4aae303749fec2e6c1fb19d62514cffe9e673f03f861c6dd"
+    },
+    {
+      "asset": "assets/strata-k-page-tab.webp",
+      "source": "provenance/folio-k/atlas-b-replacement.png",
+      "box": [
+        542,
+        43,
+        986,
+        488
+      ],
+      "size": [
+        444,
+        445
+      ],
+      "fullyTransparentPixels": 73330,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "a2b2017cf07224d0d3aa3202e17251fb9c88e4fde856bd3c631775c9441d1ed9"
+    },
+    {
+      "asset": "assets/strata-k-case-stamp.webp",
+      "source": "provenance/folio-k/atlas-b-replacement.png",
+      "box": [
+        1125,
+        0,
+        1428,
+        520
+      ],
+      "size": [
+        303,
+        520
+      ],
+      "fullyTransparentPixels": 64292,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "49d5befbda165c191365c63238b529004666519e1aa5a0a1edc81d56420ddaa0"
+    },
+    {
+      "asset": "assets/strata-k-curve-jaw.webp",
+      "source": "provenance/folio-k/atlas-b-replacement.png",
+      "box": [
+        24,
+        600,
+        485,
+        923
+      ],
+      "size": [
+        461,
+        323
+      ],
+      "fullyTransparentPixels": 61165,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "4e033ef0fc61c5352207f21d308f0487f0e4d249a69f215621954934e252dcdb"
+    },
+    {
+      "asset": "assets/strata-k-kernel-tile.webp",
+      "source": "provenance/folio-k/atlas-b-replacement.png",
+      "box": [
+        538,
+        545,
+        992,
+        1000
+      ],
+      "size": [
+        454,
+        455
+      ],
+      "fullyTransparentPixels": 85474,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "150cce8542c81c6e53493b8abe36c99c8c1a94c7eb156b9d63f745a6f9368582"
+    },
+    {
+      "asset": "assets/strata-k-rank-pin.webp",
+      "source": "provenance/folio-k/atlas-b-replacement.png",
+      "box": [
+        1070,
+        570,
+        1488,
+        995
+      ],
+      "size": [
+        418,
+        425
+      ],
+      "fullyTransparentPixels": 54023,
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sha256": "75efa6d6656f78a772f57c41be76432ce3ee5aaac608fe515dbee938d6b4b0bc"
+    }
+  ]
+}
