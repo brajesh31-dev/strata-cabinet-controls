@@ -9,7 +9,7 @@ export interface StrataSpecimenLedgerUserEventMap {
 export interface StrataSpecimenLedgerElement extends HTMLElement {
   value: StrataLedgerState;
   records: StrataLedgerRecord[];
-  readonly matches: StrataLedgerRecord[];
+  readonly matchingRecords: StrataLedgerRecord[];
   addEventListener<K extends keyof StrataSpecimenLedgerUserEventMap>(type: K, listener: (this: StrataSpecimenLedgerElement, ev: StrataSpecimenLedgerUserEventMap[K]) => unknown, options?: boolean | AddEventListenerOptions): void;
   addEventListener<K extends keyof HTMLElementEventMap>(type: K, listener: (this: HTMLElement, ev: HTMLElementEventMap[K]) => unknown, options?: boolean | AddEventListenerOptions): void;
   addEventListener(type: string, listener: EventListenerOrEventListenerObject | null, options?: boolean | AddEventListenerOptions): void;
