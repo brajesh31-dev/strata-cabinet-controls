@@ -1,10 +1,11 @@
-// Six independent original folios; fixed target derives once, actual count from exact entries.
+// Seven independent original folios; fixed target derives once, actual count from exact entries.
 import {ITEMS as ITEMS_A,TARGET as TARGET_A} from './catalog-a.js';
 import {ITEMS_B,TARGET as TARGET_B} from './catalog-b.js';
 import {ITEMS_C,TARGET as TARGET_C} from './catalog-c.js';
 import {ITEMS_D,TARGET as TARGET_D} from './catalog-d.js';
 import {ITEMS_E,TARGET as TARGET_E} from "./catalog-e.js";
 import {ITEMS_F,TARGET as TARGET_F} from "./catalog-f.js";
-if(TARGET_A!==76||TARGET_B!==TARGET_A||TARGET_C!==TARGET_A||TARGET_D!==TARGET_A||TARGET_E!==TARGET_A||TARGET_F!==TARGET_A)throw new Error('Strata target mismatch');
+import {ITEMS_G,TARGET as TARGET_G} from "./catalog-g.js";
+if(TARGET_A!==76||TARGET_B!==TARGET_A||TARGET_C!==TARGET_A||TARGET_D!==TARGET_A||TARGET_E!==TARGET_A||TARGET_F!==TARGET_A||TARGET_G!==TARGET_A)throw new Error('Strata target mismatch');
 export const TARGET=TARGET_A;
-export const ITEMS=[...ITEMS_A,...ITEMS_B,...ITEMS_C,...ITEMS_D,...ITEMS_E,...ITEMS_F];
+export const ITEMS=[...ITEMS_A,...ITEMS_B,...ITEMS_C,...ITEMS_D,...ITEMS_E,...ITEMS_F,...ITEMS_G];
