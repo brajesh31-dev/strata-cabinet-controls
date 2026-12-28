@@ -1,0 +1,62 @@
+from pathlib import Path
+import json,subprocess
+ROOT=Path(__file__).resolve().parents[2]
+import os
+os.chdir(ROOT)
+subprocess.run(['python','provenance/folio-l/crop.py'],check=True);subprocess.run(['python','provenance/folio-l/build.py'],check=True)
+entries=json.loads(Path('catalog-l.js').read_text().split('export const ITEMS_L=')[1].rstrip(';\n'))
+types=['{start:number;end:number}','{text:string}','{text:string;mode:"fold"|"literal"}','{entries:{id:number;priority:number}[];nextId:number;draft:number}','{mode:"flex-start"|"center"|"flex-end"|"space-between"|"space-around"|"space-evenly"}','{samples:number[]}']
+extra=['readonly prefixTotals:number[]; readonly rangeSum:number;','readonly proof:{valid:boolean;index:number|null;reason:"balanced"|"mismatch"|"unclosed";depth:number};','readonly frequencies:{token:string;count:number}[];','readonly ordered:{id:number;priority:number}[]; insert():boolean; extract():{id:number;priority:number}|null;','','readonly rows:number[][];']
+details=[
+('Fixed [3,1,4,1,5,9,2,6] fictional units. Both inclusive endpoints are integers0–7 and ordered; prefixTotals includes initial zero, nine totals, and rangeSum subtracts prefix[start] from prefix[end+1].','Two native range inputs maintain ordered endpoints, moving the partner when crossed. Separate brass marker images and selected token highlight follow exact state; reset1–4. Invalid programmatic reversed bounds ignored.'),
+('Bounded UTF-16 text100; parse only ASCII bracket pairs (),[],{} using a real stack. proof returns validity, first mismatched closing position or most recent unmatched opener, reason and current stack depth. Other characters ignored. Empty is balanced.','Native textarea and two worked examples update the exact paper. The marked code-unit and separate inspection pointer track actual offset; text is literal DOM, never markup. No parser for code execution.'),
+('Bounded local text160, whitespace-delimited tokens, punctuation retained. Fold uses ECMAScript lowercase; literal retains case. Counts sorted descending with stable first-occurrence tie order, top four visualized; frequencies defensive result includes all unique tokens.','Native textarea and select update actual counting bars relative to maximum count. Empty clears all bars; no real documents, records, external analysis or upload.'),
+('Up to six fictional local entries with unique positive integer IDs, priority0–9; nextId strictly exceeds all entries and bounded1000. Lower priority value first, ties by insertion ID. insert uses bounded draft; extract returns exact earliest minimum token or null. Value defensive snapshots; nextId monotonic between resets.','Use native number input, Insert token and Extract first. Actual detached raster tokens display ordered local values, first token rises. Full/empty/exhausted state disables action; form retains insertion array and nextId, not merely visual sorted view. No external task queue.'),
+('The mode is one of six actual CSS flexbox justify-content values. Three independent raster image elements each use 22% width and fixed 3px gap; the container actually computes remaining space. State is just the native selected mode, not fictitious coordinate values.','Native select changes real rendered x positions; flex-start/center/flex-end and space-between/around/evenly differ. Visual plates share one original raster asset but are physically separate DOM elements. Native reset center.'),
+('Exactly four independent integers −9..9; each successive row contains adjacent right-minus-left differences, lengths4,3,2,1. Third order difference derived exactly, no extrapolation. Defensive copied rows and samples.','Four native number inputs update actual displayed triangular staircase and separate pegs hidden only for zero values. All data fictional and local, no future prediction. Native reset [1,3,6,9].')
+]
+template=Path('demos/strata-scroll-folio/index.html').read_text();old=json.loads(Path('catalog-i.js').read_text().split('export const ITEMS_I=')[1].rstrip(';\n'))[0]
+pkg=json.loads(Path('package.json').read_text());fixtures=[];root='https://brajesh31-dev.github.io/strata-cabinet-controls/'
+for i,e in enumerate(entries):
+ slug=e['slug'];d=Path('controls')/slug;cname='Strata'+''.join(a.title() for a in slug[7:].split('-'))+'Element'
+ (d/'index.d.ts').write_text(f'// Exact native custom-element type-only contract; standalone JS registers this tag.\nexport interface {cname} extends HTMLElement {{ value:{types[i]}; {extra[i]} }}\ndeclare global {{interface HTMLElementTagNameMap {{"{slug}":{cname}}}}}\n')
+ (d/'README.md').write_text(f'# {e["title"]}\n\n{e["description"]}\n\n![Original {e["title"]} instrument](../../{e["asset"]})\n\n## Native state contract\n\n{details[i][0]}\n\n`value`: `{types[i]}`.'+(f' Derived/action API: `{extra[i]}`.' if extra[i] else '')+f' Programmatic valid state synchronizes actual form and visual geometry without synthetic user events. Genuine native actions emit composed bubbling input/change events as appropriate. No sensitive or outside data.\n\n## Interaction and physical layering\n\n{details[i][1]} Labeled native alternatives, focus states, disabled fieldset behavior and reduced motion are supported.\n\n## One-file integration\n\nImport [index.js](index.js) as a native ES module and use `<{slug} name="sample"></{slug}>` inside a form. See exact [types](index.d.ts), [actual standalone demo](../../demos/{slug}/index.html), and [native browser fixture](../../tests/browser-l.mjs). No public reuse license, distribution or package claim.\n\n## Verification and original provenance\n\n[Source-model gate](../../tests/model-l.mjs) independently checks actual class domain state with inert DOM only. Hosted evidence remains distinct in [Folio L](../../docs/FOLIO-L.md); [exact original RGBA crop ledger](../../provenance/folio-l/lineage.json) verifies each integral image.\n')
+ demo=template.replace(old['title'],e['title']).replace(old['description'],e['description']).replace(old['slug'],slug).replace(old['asset'],e['asset']).replace('demo-i.js','demo-l.js').replace('class="folio">'+old['category']+'<','class="folio">'+e['category']+'<')
+ p=Path('demos')/slug;p.mkdir();(p/'index.html').write_text(demo)
+ pkg['exports']['./'+slug]={'types':'./'+str(d/'index.d.ts'),'default':'./'+str(d/'index.js')}
+ fixtures.append(f'import type {{{cname}}} from "../{d}/index.js";\nconst e{i}:{cname}=document.createElement("{slug}");\ne{i}.matches("{slug}");')
+Path('tests/types-l.ts').write_text('\n'.join(fixtures)+"""
+e0.value={start:0,end:7};const total:number=e0.rangeSum;const prefix:number[]=e0.prefixTotals;
+e1.value={text:"([])"};const valid:boolean=e1.proof.valid;
+e2.value={text:"a A b",mode:"fold"};const freq:number=e2.frequencies[0].count;
+e3.value={entries:[{id:1,priority:2}],nextId:2,draft:0};e3.insert();const first=e3.extract();
+e4.value={mode:"space-evenly"};e5.value={samples:[1,2,3,4]};const rows:number[][]=e5.rows;
+// @ts-expect-error unsupported mode
+e4.value={mode:"grid"};
+// @ts-expect-error derived immutable property
+e0.rangeSum=42;
+// @ts-expect-error malformed queue entry
+e3.value={entries:[{id:1,priority:"two"}],nextId:2,draft:0};
+""")
+Path('tests/tsconfig-l.json').write_text(Path('tests/tsconfig-k.json').read_text().replace('types-k.ts','types-l.ts'))
+for k,val in [('check','node tests/check-l.mjs && node tests/model-l.mjs'),('test','node tests/browser-l.mjs'),('typecheck','tsc --noEmit -p tests/tsconfig-l.json')]:pkg['scripts'][k]+=' && '+val
+Path('package.json').write_text(json.dumps(pkg,indent=2)+'\n')
+p=Path('catalog.js');p.write_text(p.read_text().replace('Eleven independent','Twelve independent').replace('if(TARGET_A','import {ITEMS_L,TARGET as TARGET_L} from "./catalog-l.js";\nif(TARGET_A').replace('TARGET_K!==TARGET_A)','TARGET_K!==TARGET_A||TARGET_L!==TARGET_A)').replace('...ITEMS_K]','...ITEMS_K,...ITEMS_L]'))
+p=Path('demo-l.js');src=Path('demo-i.js').read_text().replace('ITEMS_I','ITEMS_L').replace('catalog-i','catalog-l');p.write_text(src)
+p=Path('sitemap.xml');p.write_text(p.read_text().replace('</urlset>',''.join(f'<url><loc>{root}demos/{e["slug"]}/</loc></url>\n' for e in entries)+'</urlset>'))
+p=Path('.github/workflows/pages.yml');s=p.read_text();assert 'pages_artifact:' in s and 'strata-pages-%s-%s' in s;s=s.replace('catalog-k.js demo.js','catalog-k.js catalog-l.js demo.js').replace('demo-k.js 404','demo-k.js demo-l.js 404');assert 'catalog-l.js' in s and 'demo-l.js' in s;p.write_text(s)
+for p in Path('tests').glob('check*.mjs'):
+ if p.name=='check-l.mjs':continue
+ s=p.read_text().replace('.length,66)', '.length,72)').replace('.size,66)', '.size,72)').replace('.size,67)', '.size,73)')
+ if p.name=='check-integrated.mjs':s=s.replace("const base=", "import {ITEMS_L as FOLIO_L} from '../catalog-l.js';\nconst base=").replace('...FOLIO_K]','...FOLIO_K,...FOLIO_L]').replace('assert.equal(FOLIO_K.length,6);','assert.equal(FOLIO_K.length,6);assert.equal(FOLIO_L.length,6);').replace('66 unique controls, 67 canonical','72 unique controls, 73 canonical').replace('all eleven native/type','all twelve native/type')
+ p.write_text(s)
+for p in Path('tests').glob('browser*.mjs'):
+ if p.name=='browser-l.mjs':continue
+ p.write_text(p.read_text().replace('66 / 66 controls','72 / 72 controls').replace('1 / 66 controls','1 / 72 controls'))
+p=Path('index.html');p.write_text(p.read_text().replace('sixty-six verified live native controls across eleven folios','seventy-two implemented native controls across twelve folios, sixty-six previously verified live').replace('Sixty-six verified live controls across eleven folios.','Seventy-two implemented controls across twelve folios; 66 previously verified live. Folio L awaits hosted verification.'))
+p=Path('README.md');s=p.read_text().replace('**Sixty-six instruments','**Seventy-two instruments').replace('66 implemented and verified live native ES-module controls across eleven original folios.','72 implemented native ES-module controls across twelve original folios; 66 previously verified live, six Folio L controls await hosted verification.').replace('All eleven folios retain original ImageGen artwork','All twelve folios retain original ImageGen artwork').replace('[folio K](provenance/folio-k/lineage.json). No third-party','[folio K](provenance/folio-k/lineage.json), [folio L](provenance/folio-l/lineage.json). No third-party')
+s=s.replace('## Contents','**Folio L candidate:** [six new original native contracts](docs/FOLIO-L.md), 72 implemented/66 previously verified live, hosted checks pending.\n\n## Contents',1)
+rows='\n'.join(f'| [{e["title"]}](controls/{e["slug"]}/README.md) | {e["description"]} | [Demo](demos/{e["slug"]}/index.html) | [JS](controls/{e["slug"]}/index.js) |' for e in entries)
+marker='\n\nThe [interactive gallery](index.html)';assert marker in s;s=s.replace(marker,'\n'+rows+marker,1)
+s=s.replace('imports all 66 standalone modules','imports all 72 standalone modules').replace('All eleven folios retain separate metadata and art provenance; all 66 controls are verified live.','All twelve folios retain separate metadata and art provenance; 66 previously verified live, six Folio L controls awaiting hosted checks.').replace('The eleven folios use distinct','The twelve folios use distinct').replace('The combined static checks verify 66 control paths, all eleven original folio atlas/crop ledgers','The combined static checks verify 72 control paths, all twelve original folio atlas/crop ledgers').replace('matching tags and 66 demos.','matching tags and 72 demos.');p.write_text(s)
+Path('docs/FOLIO-L.md').write_text('# Folio L — Six original instrument contracts\n\nSixty-six prior verified live controls remain exact; six independent new original native controls bring the local candidate to72 of fixed target76. Hosted checks pending.\n\n'+'\n\n'.join(f'## [{e["title"]}](../controls/{e["slug"]}/README.md)\n\n{details[i][0]}\n\n{details[i][1]}' for i,e in enumerate(entries))+'\n\n## Verification\n\n[Actual native browser fixtures](../tests/browser-l.mjs) check real layout/pointer/keyboard/touch, exact data/text/geometry and actual flex placement, queue and mathematical state, native form, independent instances and disabled/disconnected lifecycle. [Source model tests](../tests/model-l.mjs) independently test class domain behavior with inert DOM only. [Original generation record](../provenance/folio-l/GENERATION.md) retains separate art. No public license, release or registry claim.\n')
