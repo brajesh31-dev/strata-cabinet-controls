@@ -70,3 +70,9 @@ At the preceding Folio I checkpoint the verified live count was fifty-four.
 - All four open security alert lists empty, one main branch, no open PRs or issues at this checkpoint. No release, licence or registry submission.
 
 Fixed target: 76. Current verified live count: sixty.
+
+## Folio K integrated candidate (unreleased)
+
+- Six new distinct native contracts: Word Wrap Proof, Page Break Composer, Case Proof Stamp, Scale Curve Dial, Stencil Kernel Tray and Rank Tie Rack.
+- 66 implemented controls / 60 previously verified live, 67 intended canonical routes, fixed target76. All 470 protected A–J source/art/demos/docs paths exact. The repaired split artifact upload/deployment behavior remains unchanged, except adding the two Folio K entry files to the build copy.
+- Twelve original lossless RGBA crops and 1,238 actual isolated source-model combinations verified locally; strict type and native browser matrix prepared, not yet hosted. No release, package or license grant.
