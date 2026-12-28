@@ -1,0 +1,1631 @@
+{
+  "baselineCommit": "e87fa974d4ff670dca5ac9375c67f4f842ffc04c",
+  "files": [
+    {
+      "path": "assets/cabinet-index.webp",
+      "bytes": 267564,
+      "sha256": "50fa1806def67adc8a3264396a50bec33c3456c2a827f610b696aaa631a59c92",
+      "sha": "4f44bac30581ab75237d58847b509b98dd1774a5"
+    },
+    {
+      "path": "assets/cast-comparator.webp",
+      "bytes": 270866,
+      "sha256": "d4118704cc37ac86cfa806ae438e5ab3cfe7b5dac312acb0b5a18ef930527584",
+      "sha": "6faab30bf4d6c59a3113c06793ae4c5f535b03dc"
+    },
+    {
+      "path": "assets/cast-medal.webp",
+      "bytes": 61226,
+      "sha256": "e33a135853a023b9a21e9b2bb9718feac5061a0b416745fde57e26681b872b3b",
+      "sha": "af2a27dbe84724084017cf33d9deb1bf95715cb7"
+    },
+    {
+      "path": "assets/cast-slate.webp",
+      "bytes": 110856,
+      "sha256": "e09848aa442b1f058aff1a0f1e2bc3ab91881db970aa34ce97541a8a21a61f0b",
+      "sha": "4244bb69dc82fbcc29c0d103ee52a18c29315d04"
+    },
+    {
+      "path": "assets/cast-spiral.webp",
+      "bytes": 188022,
+      "sha256": "46d6cb6d8c2a5aa3ce26725acc42314e276354dc56690b240ad93587fa872116",
+      "sha": "a726320b28f1ad5d67c7a42a0318889564f5805e"
+    },
+    {
+      "path": "assets/drawer-front.webp",
+      "bytes": 44112,
+      "sha256": "c1edad97d773adf5d4eeb0972445c68fd6530c86be1163cd37bcfd635e25d97d",
+      "sha": "d8e84ec2652fed46bf20be9500079fd3e15054c0"
+    },
+    {
+      "path": "assets/inspection-loupe.webp",
+      "bytes": 306248,
+      "sha256": "065abcac2cd778fcc8cf7ed65f2577f701fb8755921c9fc42f3e0970dbc9b51e",
+      "sha": "4fae31116f22f6fe457f14fa25353d31f35f64c0"
+    },
+    {
+      "path": "assets/preservation-grade.webp",
+      "bytes": 272758,
+      "sha256": "fe2a66cd04821130046387618e8c39f51c0364a6dc7a184fa07160c91e7bfdce",
+      "sha": "72c0459ae3075c7e8aaa0aa77f448dbe07327b14"
+    },
+    {
+      "path": "assets/specimen-drawers.webp",
+      "bytes": 271620,
+      "sha256": "3b209622b47151a102ddc3656e7dfb68ccc695ede1d3c9e6792f25c73ec62fae",
+      "sha": "85bd90ec13d7c809b27accb8617d2d73881b3d75"
+    },
+    {
+      "path": "assets/strata-b-cast-rotation.webp",
+      "bytes": 327666,
+      "sha256": "65b651743f048bfb9a82da7ae791cef176f53ca12f7a27d6ec5e24285a964adc",
+      "sha": "f97d6668c3d48e695af1ef38af8d5ea68d7a1678"
+    },
+    {
+      "path": "assets/strata-b-folio-brass-leaf.webp",
+      "bytes": 41256,
+      "sha256": "22a49180d462ad1ae0e2245f13f3140c9b6798b3f372588d85ed83a3ea5f2a70",
+      "sha": "c224f2b8bc92a22af69cac6c40d5b7624f8d6307"
+    },
+    {
+      "path": "assets/strata-b-folio-sequence.webp",
+      "bytes": 363638,
+      "sha256": "f9bb3d8c9fd7970946a33456b4f00b2335d265bf1fb62bdc430ea1ec4bf3dc70",
+      "sha": "42ee052da454228d5be58d345eaa01ac08d0b466"
+    },
+    {
+      "path": "assets/strata-b-proof-compare.webp",
+      "bytes": 315468,
+      "sha256": "168d95a088c30e3c65d7829a0625d03bca17b2fad8f23e91829cb8efcc6c172b",
+      "sha": "4458b8e58ed9940b209c9c5e821d041cfdc40344"
+    },
+    {
+      "path": "assets/strata-b-proof-knob.webp",
+      "bytes": 9530,
+      "sha256": "f72ca3bb50b89d920b46f83d524c6fd75adcff17e1b9f6a0e44174ea40d2e3f1",
+      "sha": "b574b774c756ea1d3100899b0a608eda35c51e49"
+    },
+    {
+      "path": "assets/strata-b-register-stamp.webp",
+      "bytes": 335240,
+      "sha256": "283e3bb587f01a396b6276f9ac0a62f1d15803d22c12256efd7ae82fdcc1524c",
+      "sha": "1c279e650d2817b24394ecb375248244d2db69ea"
+    },
+    {
+      "path": "assets/strata-b-rotor.webp",
+      "bytes": 100044,
+      "sha256": "cfc1992fa6cf69d2c5f91a5172afabcb4bc305fa68c1ffe88e08d83af4030528",
+      "sha": "ab420efc1c0ac41abebe60b0f5b26b2fe12d90b5"
+    },
+    {
+      "path": "assets/strata-b-specimen-ledger.webp",
+      "bytes": 302622,
+      "sha256": "c20a9c964345ef39dfa052bdf89ea5fb860272d1ef388a2c1084c567243d3bed",
+      "sha": "7031bce8dab09eb5f813ee4d919d37ea85e1db45"
+    },
+    {
+      "path": "assets/strata-b-stamp-platen.webp",
+      "bytes": 39628,
+      "sha256": "eac7ea0e04866ea3b9d94d2073b72a61fcbadb84dfb9c322c8c5052a276ab4f2",
+      "sha": "5acee8850c558edb0d3348edd1c9c33bb0265518"
+    },
+    {
+      "path": "assets/strata-b-tray-allocation.webp",
+      "bytes": 273474,
+      "sha256": "e2f8d207c51985b7a100306ab15d589cce9f78b8bc95922e32cde25ddc03607b",
+      "sha": "3cfa715d80958e39bac42ae8b7daeb56cc090062"
+    },
+    {
+      "path": "assets/strata-c-clay-hue-dial.webp",
+      "bytes": 283322,
+      "sha256": "bf001e9ca800c2dca083b325ca33b2126f21c60687fe67c65c003039184b3d79",
+      "sha": "a2068acefd431e944064317c27a0f6175adbe6d4"
+    },
+    {
+      "path": "assets/strata-c-inspection-timer.webp",
+      "bytes": 211678,
+      "sha256": "308e086665d091665b1effa07ad66d9728c80aa1769f0cf366e0c9458b67900c",
+      "sha": "04470554db80597c430b65af19d1666a4b10769d"
+    },
+    {
+      "path": "assets/strata-c-paper-tag.webp",
+      "bytes": 22894,
+      "sha256": "d58bcdfb1e9e6a3cf6b9f0925b41aa3ba7b067a0cf983afae68b74830f78a3ab",
+      "sha": "c3ea7d88dd769f6ac94943c3eb049df92460f2ed"
+    },
+    {
+      "path": "assets/strata-c-pocket-matrix.webp",
+      "bytes": 285778,
+      "sha256": "feebee3263a7b6e6c9d08db89ea87653c551b63cb0f8d00022475cf4c5ecf529",
+      "sha": "2cd5f7011d73de89cd28a6a3c3e1cc568165d59e"
+    },
+    {
+      "path": "assets/strata-c-relief-dark.webp",
+      "bytes": 84694,
+      "sha256": "fc075463bab054ab26ecc98b4c0efe3d4ba142bd61c2f92f478fe95fa1bafbf7",
+      "sha": "dfa7f371926a070ccf8bd2b161ca9a30e75ca233"
+    },
+    {
+      "path": "assets/strata-c-relief-divider.webp",
+      "bytes": 22340,
+      "sha256": "150d63f4e85500f285f0ef726747171c04e238ae9784b66629b4cd5de620db26",
+      "sha": "c41aeb4ebf28af4c49b6d2fd68d3b0a412e491ff"
+    },
+    {
+      "path": "assets/strata-c-relief-light.webp",
+      "bytes": 89922,
+      "sha256": "56127210b20146396451948138ed9d3c9b45e3a5b66086cb9fa4b805365b4a61",
+      "sha": "f9944044fa21a3255b8a11d430ee57f1cf4a0d0c"
+    },
+    {
+      "path": "assets/strata-c-relief-wipe.webp",
+      "bytes": 401920,
+      "sha256": "bbf612ae1356b71b456f592ae56438881bc4ad68d38490da07928c314075bff6",
+      "sha": "37ee4f196f14ca0d513c7c93abba9626083fee7b"
+    },
+    {
+      "path": "assets/strata-c-set-tray.webp",
+      "bytes": 283322,
+      "sha256": "65930e6e59f0944a0610f1484b481bb4b436e7149ebc88c9c2a928b9ccde68da",
+      "sha": "83bd264b5d9ee79f6d5a508fa36dee461823d417"
+    },
+    {
+      "path": "assets/strata-c-tag-rack.webp",
+      "bytes": 304580,
+      "sha256": "4c1746912700f930434e42b9f219a0c9b4133551a9db949fb8f58401a2ccc255",
+      "sha": "e01499c553b9056ac599cb87d8cac341041b8d7d"
+    },
+    {
+      "path": "assets/strata-d-balance-arm.webp",
+      "bytes": 24208,
+      "sha256": "688b2016910d5d7a7b54ff11b953f0cb9934dc12889b6723485e2cb77b5efecb",
+      "sha": "1bbd62b412c7aad4dc4bfecf51deede54313e14d"
+    },
+    {
+      "path": "assets/strata-d-balance-beam.webp",
+      "bytes": 242488,
+      "sha256": "3a6c1704a9294614d5928179923d4c4b56a747a199cce57074c884f8524da146",
+      "sha": "4f53ccd8830dfbc9e6ad673eeddbc93f5b4fd010"
+    },
+    {
+      "path": "assets/strata-d-balance-pan-left.webp",
+      "bytes": 36172,
+      "sha256": "dfd27590cfa69257659de75f247bd38e079e376f92beda32d20a3c1c86ade9de",
+      "sha": "64833c17299e2a16437102c7e8b2a12ce799e0b1"
+    },
+    {
+      "path": "assets/strata-d-balance-pan-right.webp",
+      "bytes": 35696,
+      "sha256": "345d10851f894f804a8f478d490a028064ddf402fdb10eb95cd293904eb97f6f",
+      "sha": "88e5a6b62af1223cd1a88af30903c592a5debead"
+    },
+    {
+      "path": "assets/strata-d-balance-plinth.webp",
+      "bytes": 78614,
+      "sha256": "bf18200f8d31921fb3dfac5801e1fb311e822a1d5ea8d1de9b75a75be375d2d2",
+      "sha": "3d40cec124115192b6a93f5232578460bc744c10"
+    },
+    {
+      "path": "assets/strata-d-balance-stem.webp",
+      "bytes": 29110,
+      "sha256": "70ac0b7204ec5233129e37827be7644d51b265906ddaa1990e46c6a77101888b",
+      "sha": "1dc551af4c4ef641b773753486b6c0da6c38eb9b"
+    },
+    {
+      "path": "assets/strata-d-calendar-wheel.webp",
+      "bytes": 267586,
+      "sha256": "18eec8afb9c312a90abbf0757ebba4cfac149341352daa8858b2b30f5c3a8d32",
+      "sha": "b785c67c2ff43386973cc3884b502000e8866905"
+    },
+    {
+      "path": "assets/strata-d-fraction-drum-left.webp",
+      "bytes": 32154,
+      "sha256": "0ef4462d2e6f2b7e25045b3b3832e9e148ab692650b1bcc2a5fc9e70898a7e55",
+      "sha": "6b2c780324644347719bf0f102b3bbc9087d6de9"
+    },
+    {
+      "path": "assets/strata-d-fraction-drum-right.webp",
+      "bytes": 32374,
+      "sha256": "dde21bb557a3357f5a3201e6b6e562aad396c2af73c90572e247031b4b0f05da",
+      "sha": "c1099613710e2f6534306c315d4fd75d6c0b37df"
+    },
+    {
+      "path": "assets/strata-d-fraction-lathe.webp",
+      "bytes": 312302,
+      "sha256": "85145295605bae9b7aa0bd9a6ef71c60d174a7e5df967c934df264c14abd812b",
+      "sha": "f8d5663f8d3296ea77b16745f000ab99eebb5934"
+    },
+    {
+      "path": "assets/strata-d-label-divider.webp",
+      "bytes": 14284,
+      "sha256": "461c0543cd604c65d524dbc4258ca14436b5cebbcc32daccbde3258aa5db9854",
+      "sha": "b4d7c0f8687f76209607dee211c6960639853152"
+    },
+    {
+      "path": "assets/strata-d-label-grid.webp",
+      "bytes": 315042,
+      "sha256": "36740f7a33a19da78aea51319b42cb6e8e32f488913235092a426775e4ecc27c",
+      "sha": "348688c54930677b6e42a42e43bb1b872fa36402"
+    },
+    {
+      "path": "assets/strata-d-proof-rewind.webp",
+      "bytes": 270284,
+      "sha256": "669d861bd4e0a0db9a76352d3229406c490b5b12d3e31c4594abd252118b1158",
+      "sha": "4a912a17fa8cc445076e9740b41bb8a6bb39887c"
+    },
+    {
+      "path": "assets/strata-d-rewind-left-crank.webp",
+      "bytes": 7716,
+      "sha256": "d5fbef6bd80608a704014bcf43e45cc016aa0c9178ed40203dc19f33cce65550",
+      "sha": "0840cc42fc19e6f12b90e374bbfb6774a0ec0363"
+    },
+    {
+      "path": "assets/strata-d-rewind-right-crank.webp",
+      "bytes": 5692,
+      "sha256": "894b577ac51be454c5fdb8c6e6770b7296e082dd0869df89000981bb2c164520",
+      "sha": "464c6fd0c4d8c1ac8570db8fff03c1bb385857fe"
+    },
+    {
+      "path": "assets/strata-d-sample-histogram.webp",
+      "bytes": 325176,
+      "sha256": "23da69dd5438c903b9c5653f8700c46d516e1c2e2bca839809d82b6a00d37ca7",
+      "sha": "433966299022306a8a9d2cc4e8a10b50a982a293"
+    },
+    {
+      "path": "assets/strata-e-fold-left-leaf.webp",
+      "bytes": 189430,
+      "sha256": "5584e07a27465997fff058c4b3c5cd3f916b7a8a1eecb959e81f16463fca2e2b",
+      "sha": "d0966bdba4967bf7d3684f5e4a94be8cf1cebb41"
+    },
+    {
+      "path": "assets/strata-e-fold-right-leaf.webp",
+      "bytes": 190806,
+      "sha256": "d34effd0bab7d7ef97ad90f3b44a428509a10d3ef320befd0a600ba4fb524c31",
+      "sha": "ec6542a10d5fbe5c6a179fadbb1e62868d95de87"
+    },
+    {
+      "path": "assets/strata-e-inlay-unit-rail.webp",
+      "bytes": 82756,
+      "sha256": "b19bbe50ab4f9c12da590f0b3090e0d0d3f3ba99242ea229c9ca822e5cb5a558",
+      "sha": "daac9de0eea0ed55f9267199f116d2690cff204e"
+    },
+    {
+      "path": "assets/strata-e-layered-fold.webp",
+      "bytes": 206920,
+      "sha256": "fbd559f798f0de3580c14cc197afd089d65f14b83ca0ecee86828e8207eab13f",
+      "sha": "6fddfee8712a27eb155d41d983ea14f78f76eae0"
+    },
+    {
+      "path": "assets/strata-e-literal-replace-press.webp",
+      "bytes": 191952,
+      "sha256": "096e3f0f27816ff31e62215d2230f1b9532a9350f807b4b46933e0550be3827a",
+      "sha": "abcd970730837ca591344278ab3921ee69288b89"
+    },
+    {
+      "path": "assets/strata-e-press-head.webp",
+      "bytes": 106898,
+      "sha256": "fbcf122d78adb8b36ad9bf0bca55af2148f69f89ebb406e52aff4f64dd094478",
+      "sha": "b9f4927615b7a7597e154f9d27f7c009ed6255c6"
+    },
+    {
+      "path": "assets/strata-e-proof-text-budget.webp",
+      "bytes": 348792,
+      "sha256": "6aea5bb136f549cc23acf68eecb620b56a667b65ae09e1d80972b0932e56147f",
+      "sha": "08c5833a552b00a6e29ac859f2f2bdf2434ed55e"
+    },
+    {
+      "path": "assets/strata-e-rail-jaw.webp",
+      "bytes": 91992,
+      "sha256": "173c2f03a010d73079cff95067713f8c80fba87f4434e1203b560f06540750ce",
+      "sha": "c2d46b2d6e1a9f0bfb5b36aa6518cdc5f4c0f920"
+    },
+    {
+      "path": "assets/strata-e-specimen-pairing-dock.webp",
+      "bytes": 359634,
+      "sha256": "b6a4b5a4dacd747db2a11cebc42a63f0be85b7b44fca77a5ce76f2534989eceb",
+      "sha": "12e13da8bb718e651e3da64402c1c4451173e598"
+    },
+    {
+      "path": "assets/strata-e-type-sample-rail.webp",
+      "bytes": 348456,
+      "sha256": "1b3d7e6c040eb3f65c02d1f8381d4a42b216381d9e873f28a65f1c43f491f507",
+      "sha": "738bd2386129c6b2c30af06ac028fc26030f741c"
+    },
+    {
+      "path": "assets/strata-e-undo-head.webp",
+      "bytes": 103632,
+      "sha256": "97f9d8cc75fe4b33d235fad5961c5d9226aea1b9670bcd224f4b45908824f155",
+      "sha": "2cb93a84076a8882b13209a82fc66e56a611f75f"
+    },
+    {
+      "path": "assets/strata-f-contrast-plaque.webp",
+      "bytes": 198900,
+      "sha256": "ea717cc8200888b6f72362a0b3c9ad54f77a54f63c49ee2fa87ff6304e4f5017",
+      "sha": "236d0cbf4d908bd378d19407f2008d2b0bb12f3e"
+    },
+    {
+      "path": "assets/strata-f-decimal-rounding-wheel.webp",
+      "bytes": 378258,
+      "sha256": "7754a9164c12d30e39992e9999613265dbbab23a921ccfb8ba38fd84b7a5b3f1",
+      "sha": "b8d0023e4616138f3fbe33a4563005eafbb55eb8"
+    },
+    {
+      "path": "assets/strata-f-interval-merge-rack.webp",
+      "bytes": 142348,
+      "sha256": "35e9b2ec3d294369ca9b01a3be826fb78aeed6871d65140f8e5aa5e95330ea17",
+      "sha": "51f4bfb47b6c68161dcbcdc3f6ff1aa32dd52767"
+    },
+    {
+      "path": "assets/strata-f-interval-tab.webp",
+      "bytes": 65150,
+      "sha256": "8ce8b80b75b1315d2565416bdd460088ab6903dafa1b9c34b4320dcd648774e8",
+      "sha": "e449cc66cb0b69d9a0d9eb34cea7e478bb69effe"
+    },
+    {
+      "path": "assets/strata-f-radix-cylinder.webp",
+      "bytes": 146422,
+      "sha256": "a3e6f7741abd72ef5d6f6cdbbb0ad272bfac0d93959227392e7de1a69e10dc3f",
+      "sha": "aede06b1ebda7abb8de5ec362d4ee724deacdea6"
+    },
+    {
+      "path": "assets/strata-f-radix-drum.webp",
+      "bytes": 198796,
+      "sha256": "c6ca29aa04fe63e8fa492c95f2769d1f7b43b7620e7b5e8340ec3ec24f8c6b1a",
+      "sha": "dbe5990226d2cf8811a5bf2a5f8bbd0681a6447a"
+    },
+    {
+      "path": "assets/strata-f-registration-plate.webp",
+      "bytes": 227832,
+      "sha256": "01dd097b5cb05e4bf6f9f4a3620dae62d4ba7b800d59caba7c3fd1a89fa78f6d",
+      "sha": "923e1abf91c4f9b559a762eb8d85c63fe13e164a"
+    },
+    {
+      "path": "assets/strata-f-registration-ring.webp",
+      "bytes": 103020,
+      "sha256": "aab20abd2b66e6f44fbac6a6da96fa9031721e8093ad4f4fb6ac210d28fff8ac",
+      "sha": "e99c78ba48d06c122e24e76bc7196c7c42c29d4e"
+    },
+    {
+      "path": "assets/strata-f-rounding-dial.webp",
+      "bytes": 311670,
+      "sha256": "562a1442dd59f16fd155183b79f53be2e9656513133e297951c14bc915c2594e",
+      "sha": "d8fef30e32184a2f016f62bec4f0fcd79d698fc4"
+    },
+    {
+      "path": "assets/strata-f-rule-comb.webp",
+      "bytes": 630038,
+      "sha256": "61ad69f0a46834e139176dddfdeea1c6acb0660440e60bb6e83b7b9c521101ca",
+      "sha": "32e0f1f41fa87bfdc2e07699b321d9f2dcf5ac6d"
+    },
+    {
+      "path": "assets/strata-f-rule-lever.webp",
+      "bytes": 106770,
+      "sha256": "757d32dde80c71f79ae4631d9f9fd4485ae9bce5956b8ed1e1795fcd1c23aacb",
+      "sha": "7a0f9942d337fbe87fa5d1e53b2587703ae5b9fc"
+    },
+    {
+      "path": "assets/strata-span.webp",
+      "bytes": 322918,
+      "sha256": "af97e73aaeff9ea7ee173ed1635d2015546a79eb434199961235d13c4ca9aaf6",
+      "sha": "abc8e047ccf160c875c6d5e467696e7ee8d4e74e"
+    },
+    {
+      "path": "catalog-a.js",
+      "bytes": 2191,
+      "sha256": "4090f5b150846da04000b3afebc99d8a5a6e98ef728922ffcb4d0cf25ffd8428",
+      "sha": "640c5eafbeb60ac9446bd677280a336bb5377f8f"
+    },
+    {
+      "path": "catalog-b.js",
+      "bytes": 2429,
+      "sha256": "a8d7befbc753faf9eddd465cf649d7896a964256459709710c4db23c5eb17f8d",
+      "sha": "906076ea0dbf793e841d6502ad22dd1e1ca31114"
+    },
+    {
+      "path": "catalog-c.js",
+      "bytes": 2303,
+      "sha256": "ee28d19d37116679431cba2252086f128533dd16758f55b48e5f7a33082fb496",
+      "sha": "8b0294dd75d9bea2e572111722714453bdb63bc7"
+    },
+    {
+      "path": "catalog-d.js",
+      "bytes": 2708,
+      "sha256": "bce693aa09b38c968c56940f2c43b8b0d2d9bbee16b6c78bfe7b324843c7229f",
+      "sha": "a553d8b698445e8ce87328a105a5a5e7c941fd67"
+    },
+    {
+      "path": "catalog-e.js",
+      "bytes": 2398,
+      "sha256": "6fe97428e936ca1a23e11afc1d3b3bb4427ae78e829e9622d10cff2f768a1f3d",
+      "sha": "73f1e15aac2004ffe709bd4c5908b356efa65146"
+    },
+    {
+      "path": "catalog-f.js",
+      "bytes": 2447,
+      "sha256": "04194a1325782bc3785ea42217ee2ecc31edbbd5a59c9389af0232efec483a87",
+      "sha": "fab88e70f28155d254b8b1146828f33599adc106"
+    },
+    {
+      "path": "controls/strata-balance-beam/README.md",
+      "bytes": 1921,
+      "sha256": "5daa9c52f660662751efc14b6291ca6f1f73c04b3bb8c1e79c6e1e74a6fbfe85",
+      "sha": "16ca6f254e9b5dc7bcdadaead3ea74c841f06244"
+    },
+    {
+      "path": "controls/strata-balance-beam/index.d.ts",
+      "bytes": 1573,
+      "sha256": "ea7952c889a5580edfccb93d5e9ac50507a6c3e09a75a544e80e5f82c5498bcc",
+      "sha": "36b4eee879f5578a6279a8ee21189a5286325582"
+    },
+    {
+      "path": "controls/strata-balance-beam/index.js",
+      "bytes": 278187,
+      "sha256": "616ac3e11a5a4d95c417597110414c23fd3800e40a461e35c28f6535062f330c",
+      "sha": "168c1f3078e8b755b7a5022072de05f2bc079556"
+    },
+    {
+      "path": "controls/strata-cabinet-index/README.md",
+      "bytes": 1680,
+      "sha256": "fa8e2cdbf54b5a494a0ecc6693323513d5d386b0ed142320f414903679f94ec3",
+      "sha": "98b2b329e78251f0c7f4e51f460aa41d606756e0"
+    },
+    {
+      "path": "controls/strata-cabinet-index/index.d.ts",
+      "bytes": 1513,
+      "sha256": "9b5a04807647c0980f950ac2f3976b1331dd943cfc9fe070edfaee6af5618f36",
+      "sha": "01422164d09570ccb94acbc637c13cac87738a6e"
+    },
+    {
+      "path": "controls/strata-cabinet-index/index.js",
+      "bytes": 420759,
+      "sha256": "967b6cfb23f37e5e7b11926ca7fff6c10b38a71538bc6105000c40e33df0f087",
+      "sha": "a99b8d1d7afb2ddfb035174f294fef93e9c2aba3"
+    },
+    {
+      "path": "controls/strata-calendar-wheel/README.md",
+      "bytes": 1765,
+      "sha256": "4088d2a70c429ca295e8990a55994b9a4164b80d5897e5824b1fbfdcba2df2b9",
+      "sha": "25dbc99c2e19775a850e8702a8c5c4137e68cf71"
+    },
+    {
+      "path": "controls/strata-calendar-wheel/index.d.ts",
+      "bytes": 1490,
+      "sha256": "2b9425d1d0b72127665c2d373cfcd89d6449250b77c2e179f3395969ca3a2789",
+      "sha": "33ce4f3d2a4c9268f8d57708c369ea4075f2ce84"
+    },
+    {
+      "path": "controls/strata-calendar-wheel/index.js",
+      "bytes": 361938,
+      "sha256": "c485ad36d5c2d7f4df8c883887685f4f38ea4cb614a900c7ef91e9d0f68b3cc3",
+      "sha": "0da1623ab80132863e5053535675e191911be047"
+    },
+    {
+      "path": "controls/strata-cast-comparator/README.md",
+      "bytes": 1708,
+      "sha256": "5fc670e1c6654a94f5f2691dc9b23e0fccb9f309b8cde9174df780b8fdc50f3d",
+      "sha": "83f71210e805f105d3d276dca24417fb21e8e878"
+    },
+    {
+      "path": "controls/strata-cast-comparator/index.d.ts",
+      "bytes": 1610,
+      "sha256": "6264691fbd989d2dd1e86bd39a08e3b0bc01d7073a8ff578f8042b053c5d6b60",
+      "sha": "2d1fc768d21281629562e9f103e0565dc0166b8a"
+    },
+    {
+      "path": "controls/strata-cast-comparator/index.js",
+      "bytes": 765201,
+      "sha256": "5e683796fc921a87a858475b3668040d763a3d68098f4b77e76e839492770944",
+      "sha": "82ec4e12815067c8ecf18d8fd8a91380f2549a80"
+    },
+    {
+      "path": "controls/strata-cast-rotation/README.md",
+      "bytes": 1588,
+      "sha256": "5997026a67021f039c012375cd2393d5c5df3581d611f5ef73c1b31fe1dca7fe",
+      "sha": "f27448be806e8630ccb88559c0c84a2fabd601e4"
+    },
+    {
+      "path": "controls/strata-cast-rotation/index.d.ts",
+      "bytes": 1548,
+      "sha256": "868a3c97894035226ab81f3de954844a5cd733e68d2eba4d4ebd0fd14344229b",
+      "sha": "4a241024074931b44dcdd61090e7529fe532a609"
+    },
+    {
+      "path": "controls/strata-cast-rotation/index.js",
+      "bytes": 574827,
+      "sha256": "a03ca30d70d7e2bcfb5b27cf4da7837299231f0f3717301467dd0453e1d9e36f",
+      "sha": "8cbaf24e6bacb1c48df99e9637499d46eaee779d"
+    },
+    {
+      "path": "controls/strata-clay-hue-dial/README.md",
+      "bytes": 1660,
+      "sha256": "aecea53a69516635665f95e1bb6c4a0e8b4d76110ec44de1c3775fa49317d593",
+      "sha": "bb91a499b44089aaacd65117f409788ea43665e3"
+    },
+    {
+      "path": "controls/strata-clay-hue-dial/index.d.ts",
+      "bytes": 1546,
+      "sha256": "4d5aaa01cb44cb3b39f66961d107ebfdf31f269e89f2f4045bd9b532670e19a7",
+      "sha": "588b67c8e665124c072219d1ea0d91a206b8df1a"
+    },
+    {
+      "path": "controls/strata-clay-hue-dial/index.js",
+      "bytes": 383910,
+      "sha256": "2953cecdab3f9b0e7d9fd3f17e8639a737808992306856e573614eaab0817501",
+      "sha": "a34b0913533e841354a9f8224c15a3cf3a906045"
+    },
+    {
+      "path": "controls/strata-contrast-plaque/README.md",
+      "bytes": 2107,
+      "sha256": "8a5b6374eb5a7e82ae2baf2969391b4ab812ca635772f0882ac313ba264acd33",
+      "sha": "928cb29b1ea401d6f5f3f418ef0f99fafac24579"
+    },
+    {
+      "path": "controls/strata-contrast-plaque/index.d.ts",
+      "bytes": 290,
+      "sha256": "ccce40835c4b926b193762753c9fd7a19f5e6351771d6a23d2c2dade85dbc8c1",
+      "sha": "3e949fd2ec5d934c42d6ff65338c35f19149f1ab"
+    },
+    {
+      "path": "controls/strata-contrast-plaque/index.js",
+      "bytes": 270028,
+      "sha256": "0b124fcf14f2ccd241a349230b8137776a9f0a509b9cdb79ff21ad6e5850693d",
+      "sha": "9e5120c2d985067a36c0c88b549f1615654d89f5"
+    },
+    {
+      "path": "controls/strata-decimal-rounding-wheel/README.md",
+      "bytes": 2309,
+      "sha256": "9fe8ce3eab898d03f9b11c4e9e2719ea8cf90c68b5f10d568eef988d2a71c29d",
+      "sha": "ad90ead04bf4c78ad0801dbcc0a5eef4c6031b9b"
+    },
+    {
+      "path": "controls/strata-decimal-rounding-wheel/index.d.ts",
+      "bytes": 359,
+      "sha256": "f8704d053b159efc66f20f60e07d2a5abb8ce19e6d03669333a4bfc44f268fcb",
+      "sha": "04aba90ccdf65f2f26e90119afb5d80d6517a785"
+    },
+    {
+      "path": "controls/strata-decimal-rounding-wheel/index.js",
+      "bytes": 925846,
+      "sha256": "211c18509918572718dfc1b91a7eabf955a42c771a98532e30d28ae2e16f755a",
+      "sha": "d738f619abe38b88cbde8c0a423588d6c964c927"
+    },
+    {
+      "path": "controls/strata-folio-sequence/README.md",
+      "bytes": 1664,
+      "sha256": "a2b9ac564545dbaa714332622e2af672dbc6120be374fc9f4608eb00694e29e8",
+      "sha": "0549f992035d98bed5b3a20e1bb1d26f87ae5e97"
+    },
+    {
+      "path": "controls/strata-folio-sequence/index.d.ts",
+      "bytes": 1669,
+      "sha256": "505c1608160eaf19a854d926d305de31a2e6610cfad5488484491056a55840a1",
+      "sha": "44c6096d4dd6e80beb4fd28530ee8dcf1c320d26"
+    },
+    {
+      "path": "controls/strata-folio-sequence/index.js",
+      "bytes": 544797,
+      "sha256": "639e15735ca5f27dd3602b3a6b0d26b7bbaa9e396e963473280f8c5fd9074353",
+      "sha": "59cb1881def43479f772d78fa5a96e2981d5fe49"
+    },
+    {
+      "path": "controls/strata-fraction-lathe/README.md",
+      "bytes": 1710,
+      "sha256": "c9cb16c00aba82c3487b8528ab633105577ab56a4cb4b63b52414e7eb66eb670",
+      "sha": "790c11acf28374255ede2a50499d0e6029248c5f"
+    },
+    {
+      "path": "controls/strata-fraction-lathe/index.d.ts",
+      "bytes": 1541,
+      "sha256": "3da7eac25bad5aa60ff4b0e8aa8c0c39ee9efbf5923beacb226710f8e97fefbf",
+      "sha": "65289d6e7a8333896526c8e1131bd26180d7c18e"
+    },
+    {
+      "path": "controls/strata-fraction-lathe/index.js",
+      "bytes": 507444,
+      "sha256": "14c0d435926b334d39a53a17c476668b78f21ad8be8fba9aba5d8b8177ce2d19",
+      "sha": "f045a7522d2db2716c4810532df967fac5cdcf8a"
+    },
+    {
+      "path": "controls/strata-inlay-unit-rail/README.md",
+      "bytes": 1546,
+      "sha256": "e787b9c0c291fd196582e24970209a493d1e8cce0df1f117757c072790e9d3a3",
+      "sha": "653c6790692df8540d9a6fac506aab88e39be4b3"
+    },
+    {
+      "path": "controls/strata-inlay-unit-rail/index.d.ts",
+      "bytes": 240,
+      "sha256": "b9e7a31e616852c1763f10eba719d61be87527c4658875eb1c2b8cde362dc967",
+      "sha": "10ebaf65b68c55ee90d8e3b44069c3ca46e9309b"
+    },
+    {
+      "path": "controls/strata-inlay-unit-rail/index.js",
+      "bytes": 237880,
+      "sha256": "bd88c35b87443a8426cce6a058ee3666a94cece87e6f1ec140487ada6b73fb94",
+      "sha": "c01444342f43fbdd51d818170fe1578c336f9358"
+    },
+    {
+      "path": "controls/strata-inspection-loupe/README.md",
+      "bytes": 1767,
+      "sha256": "8e024db532586bcd9ea309f6dd4595f4ee7aa94c99f0b47906e818a22a6833b4",
+      "sha": "ffc30b8ea849bf48c84dc5368ac53cd7b53b5bc7"
+    },
+    {
+      "path": "controls/strata-inspection-loupe/index.d.ts",
+      "bytes": 1576,
+      "sha256": "5f0afcdf60a839083ecb7068e6ca938ff1fcf161fd42b82a98f50df50778ec16",
+      "sha": "0b6511330ab1fbdca3f6d3845b6d2c08b7cb5391"
+    },
+    {
+      "path": "controls/strata-inspection-loupe/index.js",
+      "bytes": 414281,
+      "sha256": "a959e506ef793da79b131e75ba402d80847cb78e6ead3b283be787143e3efe91",
+      "sha": "8b031a7dc4a26b886840c537dda0f3dbbb484b7e"
+    },
+    {
+      "path": "controls/strata-inspection-timer/README.md",
+      "bytes": 1864,
+      "sha256": "02b3cf02ce2a4814989d29bc2e4a3df641b3b3086f3cafaa86b0a7f38b85354d",
+      "sha": "cd4e899801944bfd0c374371cb8421be3e07acec"
+    },
+    {
+      "path": "controls/strata-inspection-timer/index.d.ts",
+      "bytes": 1631,
+      "sha256": "272b7251268039e405398bf9a88f7f0bc6c6e81f7f2984460588299bce227cc0",
+      "sha": "438e03e9858b267f65de97b5535c12f33828b1cf"
+    },
+    {
+      "path": "controls/strata-inspection-timer/index.js",
+      "bytes": 288819,
+      "sha256": "059a00700c4736828f9b96069b9a0800f4537e58bf3bc1f38871f6d64fe5f81c",
+      "sha": "2c34cf50274f7ecf787f56237fe87a466ab9587d"
+    },
+    {
+      "path": "controls/strata-interval-merge-rack/README.md",
+      "bytes": 2304,
+      "sha256": "74ff6bd00c809f44c05347e21d913fe2d6fb6b6691015c01f2440ed6919114d7",
+      "sha": "13895eea0d8d4707cb7b3f8342195c5ba05ed124"
+    },
+    {
+      "path": "controls/strata-interval-merge-rack/index.d.ts",
+      "bytes": 341,
+      "sha256": "3b0d8a76541cd9bafbb382077f7bbfa4f7b7cc12b3f32f8a47fd24c901c67b46",
+      "sha": "d65d256b1b41e30d3ee13a65f6c246c07a8aea5f"
+    },
+    {
+      "path": "controls/strata-interval-merge-rack/index.js",
+      "bytes": 282887,
+      "sha256": "c954f76aef0035215aab45c684307dde5a7d6896975dc20c9eca363ad4bd7658",
+      "sha": "7d3ae3796546650b876e28ee47b261667b50fdd6"
+    },
+    {
+      "path": "controls/strata-label-grid/README.md",
+      "bytes": 1743,
+      "sha256": "3e957add88ebae31eab82af843878bf04d1b80ce0871636760c7a69facc6acfc",
+      "sha": "0ba29fe522d54ee01d3e301dab8005174185f26d"
+    },
+    {
+      "path": "controls/strata-label-grid/index.d.ts",
+      "bytes": 1527,
+      "sha256": "b02e5ac5fe0dd5d16b19fef3e86a4d9c91807a96e5147a32b221dbb4ca18db46",
+      "sha": "051fb8925b6b712295440099539403c817a3f6a8"
+    },
+    {
+      "path": "controls/strata-label-grid/index.js",
+      "bytes": 444907,
+      "sha256": "fdd2a14b6448394760b84eba714e40d968d00a1c0f6d69d60e48b9608b42ac12",
+      "sha": "180e516d30884d75b10b9878eb0a8844d69c6b04"
+    },
+    {
+      "path": "controls/strata-layered-fold/README.md",
+      "bytes": 2121,
+      "sha256": "be26780fa20e361807af15a4622cfa62667f882aafafda180fc72d64fa5814b2",
+      "sha": "be562e2322a99704b74ef0bb05baf58415244747"
+    },
+    {
+      "path": "controls/strata-layered-fold/index.d.ts",
+      "bytes": 190,
+      "sha256": "f107e377b8d2599fa03220544d3d5d63c665fbf33ddc3c26fdb380f23dc752ea",
+      "sha": "2e475dcfccc9720178e2787446b1084568a6e753"
+    },
+    {
+      "path": "controls/strata-layered-fold/index.js",
+      "bytes": 787955,
+      "sha256": "c693e8af57bb6e2198610622bd47f34d7ee1e7c7fda10f05cf885fc467fa57db",
+      "sha": "f47c4a5b01641afcd2049a1b303cf0e001d4896e"
+    },
+    {
+      "path": "controls/strata-literal-replace-press/README.md",
+      "bytes": 1586,
+      "sha256": "9ad0ddeaadac68cab83e5312cbce639cc4294db81838b106727fb0db02a99fe0",
+      "sha": "e4d2b21f5f7cbdbf92f730b4764a92538ad6c9f6"
+    },
+    {
+      "path": "controls/strata-literal-replace-press/index.d.ts",
+      "bytes": 333,
+      "sha256": "3c80822c549ae233a3153295931f31245124b3718fd4b329e6b3816fea974198",
+      "sha": "0da2733efc8ee8ff66eb8c4c3c642f39a105d8bd"
+    },
+    {
+      "path": "controls/strata-literal-replace-press/index.js",
+      "bytes": 542781,
+      "sha256": "ab674a8c5ce16f2d56a70fedfdfd6c0dad0a8310666f049ea1f02baac1392f99",
+      "sha": "836ecba9f563197ba3ab7433217ce2cec0d8b4d6"
+    },
+    {
+      "path": "controls/strata-pocket-matrix/README.md",
+      "bytes": 1643,
+      "sha256": "5478eaaac6c83244d3d196f995830dc65f8a1c2f98dceff18d7b006587c8b386",
+      "sha": "827fc76e04992c243dff9cad229dd4706c7c26d5"
+    },
+    {
+      "path": "controls/strata-pocket-matrix/index.d.ts",
+      "bytes": 1497,
+      "sha256": "9d2450eb8cbd7caf74cd058db968e55af317ab477e14b0e8fe5c9aa127f6599a",
+      "sha": "2ea41d57b3a4be3de6d6e0a86cfd46c687c31675"
+    },
+    {
+      "path": "controls/strata-pocket-matrix/index.js",
+      "bytes": 386636,
+      "sha256": "aa53920ecca23c5fe8630f2f4cdde009c2e13bd1b65442e79ef301f01007e8a0",
+      "sha": "472aa1c7f58f86d8751c5940947ea54701896a38"
+    },
+    {
+      "path": "controls/strata-preservation-grade/README.md",
+      "bytes": 1615,
+      "sha256": "adb652d6a2b0e3606d4ce491a2f4eea7d6ea45ce2b0a3c8c2c13e954de0b8bda",
+      "sha": "6048bd8d1e2254f21cd391019480f0c1b2f8a605"
+    },
+    {
+      "path": "controls/strata-preservation-grade/index.d.ts",
+      "bytes": 1586,
+      "sha256": "d71d83f05a56d541393ff354c49774b243e47a4934e2456143a11c01558ac6cc",
+      "sha": "332aee29d7ce8ce476dd484fd5e54bf7daabf68c"
+    },
+    {
+      "path": "controls/strata-preservation-grade/index.js",
+      "bytes": 368726,
+      "sha256": "0f992e5a965b7562fde6c9ea50ac60ed5cbbd3fc0edced730e0002ce9d242d97",
+      "sha": "a0798a5c0a45089884e45d4c7a477a4017c010c1"
+    },
+    {
+      "path": "controls/strata-proof-compare/README.md",
+      "bytes": 1725,
+      "sha256": "a516a1b1065a0ad8bb1525fecc4d73536a108850ae564e1aa13b68bfbb3270fb",
+      "sha": "60c141f0e33d56392df7eb461b7b466018d8472d"
+    },
+    {
+      "path": "controls/strata-proof-compare/index.d.ts",
+      "bytes": 1644,
+      "sha256": "0fe03119a361c98232b8974eda7cf96ee9b52af17b60ad7a27708cbbfc6136e4",
+      "sha": "ba6da1fd2c8f8a2733a924b08320374f2aaf938c"
+    },
+    {
+      "path": "controls/strata-proof-compare/index.js",
+      "bytes": 439096,
+      "sha256": "94923f4eb51249d634e4d2e36774d1edd9fc9db91ab68d0ee88614309e935a0d",
+      "sha": "f2275b34446b6fd3d81fd177ab1bf70bae807486"
+    },
+    {
+      "path": "controls/strata-proof-rewind/README.md",
+      "bytes": 1945,
+      "sha256": "22b0d0cbf3197ecc413542ff17dfdfa192496f9cf5c0900c3fafc75052f778b6",
+      "sha": "8d1f44eee893500fe5e688b3be50162cc897653e"
+    },
+    {
+      "path": "controls/strata-proof-rewind/index.d.ts",
+      "bytes": 1695,
+      "sha256": "0226a77515bb445acde73fc3eea98a6dade7b6ce5edb1773836fe7587636315b",
+      "sha": "a1c35a00dc6d627d4ff40f41afe0a96206e3ed82"
+    },
+    {
+      "path": "controls/strata-proof-rewind/index.js",
+      "bytes": 384448,
+      "sha256": "ae05ccb278d22d02ffb87ad0bd31679b9150a95453c68a0433670d0062e436aa",
+      "sha": "e7936ed8a2886fd1c2812251b9343c74df7ff873"
+    },
+    {
+      "path": "controls/strata-proof-text-budget/README.md",
+      "bytes": 1163,
+      "sha256": "5933f60137710460b253d569c682de738426d39104b5a6e3b82165f2005c0346",
+      "sha": "2d922dd334328a407aad8e6f5e33d6fbdea4f43b"
+    },
+    {
+      "path": "controls/strata-proof-text-budget/index.d.ts",
+      "bytes": 273,
+      "sha256": "bc6907cb8840b40908f297b3273a743b836eaaed997d03883eff2ee6187acc4b",
+      "sha": "b1ae2971cec9ffb81616736dacdb72c83bb5f0d8"
+    },
+    {
+      "path": "controls/strata-proof-text-budget/index.js",
+      "bytes": 470111,
+      "sha256": "c4ca9834734a87f5942342c9d3d10f7665c948237a19eff0dc9ef42309db4c9f",
+      "sha": "b1c5932cc2289cf8694d23b3f82df0a7b78e88e8"
+    },
+    {
+      "path": "controls/strata-radix-drum/README.md",
+      "bytes": 2053,
+      "sha256": "c5fe26f3082f745fec240336c9690a5c23899ad91076eabd025da23b1d50777c",
+      "sha": "c561e1520b7710fa18f4ad6b28ff35ceb03a3e9c"
+    },
+    {
+      "path": "controls/strata-radix-drum/index.d.ts",
+      "bytes": 296,
+      "sha256": "dc348b7bd208a3e691d0957171d47233c27dd41a1c1e74433b861d6ae2844c81",
+      "sha": "169375b7e1bcc8121a568a6cc4f517c6af65f58f"
+    },
+    {
+      "path": "controls/strata-radix-drum/index.js",
+      "bytes": 465375,
+      "sha256": "0c2be662a93705db46314ff7ebc35387337fc2c5f80e6e0337f0c49704924025",
+      "sha": "2e8967941870b530ba38bd9f094622216f63c78c"
+    },
+    {
+      "path": "controls/strata-register-stamp/README.md",
+      "bytes": 1722,
+      "sha256": "acdb301797d1f8a2655dd43cc027c29f06617bbb2b8375e11b56dba1cabbbe3c",
+      "sha": "50608065757f7e16934deb7fbf14ccecce7c2732"
+    },
+    {
+      "path": "controls/strata-register-stamp/index.d.ts",
+      "bytes": 1550,
+      "sha256": "369e744dcc1f0a960d8b3166194821b566e93f0456c1580ec14a8276e8ca5574",
+      "sha": "ee293a598de25ead6c69234e9f24d5f196de0e3a"
+    },
+    {
+      "path": "controls/strata-register-stamp/index.js",
+      "bytes": 505330,
+      "sha256": "f30d8fd8f15b9d1978f8194fa3a58633b48338b5fe70a306334082941a959c07",
+      "sha": "635f5da046153ef5499390babdaf9bc58262b9fe"
+    },
+    {
+      "path": "controls/strata-registration-plate/README.md",
+      "bytes": 2280,
+      "sha256": "50207a4781a3f799df54188f42c5af6e3537d36ac87cf33ca0fcb33b9a0ac557",
+      "sha": "215ba636f9c2626a3276ef8d18ac180feb5b7d3a"
+    },
+    {
+      "path": "controls/strata-registration-plate/index.d.ts",
+      "bytes": 299,
+      "sha256": "5eb9ddf3e6dd975f7c40465e44cf54720bd19d645687517eccfa2fc8ae2dea77",
+      "sha": "0ce1bb5b16c2f3cea131991688e06db3cd4c4290"
+    },
+    {
+      "path": "controls/strata-registration-plate/index.js",
+      "bytes": 447364,
+      "sha256": "861384aa31dc1639ec60a6dfdf24f259f7f7c9f1ae9dde9b1c3b2f561659609b",
+      "sha": "7ec4895d956e64b82b4e6c73de0522ce60ce83a5"
+    },
+    {
+      "path": "controls/strata-relief-wipe/README.md",
+      "bytes": 1568,
+      "sha256": "979b5588f50e0e9ed2ebed32ea90f819fe2451d2c6084ec677a3c53131b53687",
+      "sha": "1e3351e6838f8b3cfd70357dd2f73f55c3aa3fc8"
+    },
+    {
+      "path": "controls/strata-relief-wipe/index.d.ts",
+      "bytes": 1480,
+      "sha256": "136d484a577e12b15954c67d29ec33b0813b7118a7e9cbaecf1dd3553c61828b",
+      "sha": "df9e7498f24afda185a6e1676c981f46e986f382"
+    },
+    {
+      "path": "controls/strata-relief-wipe/index.js",
+      "bytes": 803329,
+      "sha256": "2a7eb1d3f0bdfa1d39d514183ba27527bed0253f854e583edd31601ad8b437b2",
+      "sha": "a3b2c3b8c62e3fac969084feafc4c4f17f8219ed"
+    },
+    {
+      "path": "controls/strata-rule-comb/README.md",
+      "bytes": 2153,
+      "sha256": "5fa1b32b2556484bb10b54c2ed7740f41ed945158b0edb3f8458c75210269cef",
+      "sha": "fa7cb1d225ce4428aba70ba4c9a8411d263cc154"
+    },
+    {
+      "path": "controls/strata-rule-comb/index.d.ts",
+      "bytes": 310,
+      "sha256": "7fa04139768f97ed8c1a3318581efec53509cc0d9847a446275132298e3da309",
+      "sha": "60eaf2ddf489c6e1d51b9f1301efc7f5401f3ada"
+    },
+    {
+      "path": "controls/strata-rule-comb/index.js",
+      "bytes": 988399,
+      "sha256": "9cbacb9a04acebaaef93f1ce0d8e567a1b19d76183eb07691572d199340a959f",
+      "sha": "e7ef72a11c4008847cb769992c7f6eded485e626"
+    },
+    {
+      "path": "controls/strata-sample-histogram/README.md",
+      "bytes": 1817,
+      "sha256": "d8ac1749d36afd1a51de3c7b3ce96c03720b325a17c19aa1568f7e0719c3dd3b",
+      "sha": "15fdccb66aff2006122fad0f951f90d85e304b4c"
+    },
+    {
+      "path": "controls/strata-sample-histogram/index.d.ts",
+      "bytes": 1557,
+      "sha256": "8f2b1723cfae95447f9606bad18bc1fc3abd4b8d0c6671dff49b07b676a301e5",
+      "sha": "96f90e2d2cc75eaf558193a7c64ef7a77a289183"
+    },
+    {
+      "path": "controls/strata-sample-histogram/index.js",
+      "bytes": 439499,
+      "sha256": "6ad1115c2345e2d9f921a2a075dd3acba72d604233307b77b955075baf78f0cf",
+      "sha": "37d39cd1149c6a0cdb4a77ebff6d6f30555e85b9"
+    },
+    {
+      "path": "controls/strata-set-tray/README.md",
+      "bytes": 1869,
+      "sha256": "4ab6f2a1d0717f1348ded145cefd4ebf22f703ccf6f9ab158b5940c98455dba9",
+      "sha": "3e5980db935e8a09a6a6d0fa8ee8706a6a64cf7d"
+    },
+    {
+      "path": "controls/strata-set-tray/index.d.ts",
+      "bytes": 1609,
+      "sha256": "2ed20ef94ebb5f6561334a81aa84954f631ad189ff73528381a4221af5593fc8",
+      "sha": "2f39e0e6145038209b8a93127f3830e7573a73c5"
+    },
+    {
+      "path": "controls/strata-set-tray/index.js",
+      "bytes": 384745,
+      "sha256": "a07e4b79445b1c6f254eb419d081bcada7b3b3e21abc4c2fa83059188e5845ae",
+      "sha": "12d44f5718e1818dff326b74d055e614879085b6"
+    },
+    {
+      "path": "controls/strata-span/README.md",
+      "bytes": 1773,
+      "sha256": "c12c230416463dec32e145f3368cc8175e719f6d190b03a8765c0b5975007ec6",
+      "sha": "e30f93139ebd43337593359fef18ea1b2ebc293c"
+    },
+    {
+      "path": "controls/strata-span/index.d.ts",
+      "bytes": 1454,
+      "sha256": "272cb0d212183b73c0c6378f6cc2d14c4f2f81439e773ca633b0c1d6ea7223bf",
+      "sha": "8f49b95358d72636ea3ca7b12957b19fa0b6b8b7"
+    },
+    {
+      "path": "controls/strata-span/index.js",
+      "bytes": 435825,
+      "sha256": "da8b0535e685aff56b037125b40a9d2e230bd2127abf3c53d44f6588158639c1",
+      "sha": "6337f6361d8b8376d1fcfeb4ec302b99682dc679"
+    },
+    {
+      "path": "controls/strata-specimen-drawers/README.md",
+      "bytes": 1766,
+      "sha256": "60a25d6aa471d3372c999b593d9a972c9264514931f38793c852bcf757566de0",
+      "sha": "eed3d08b2d1b474d67f15c00e3d07e263612280b"
+    },
+    {
+      "path": "controls/strata-specimen-drawers/index.d.ts",
+      "bytes": 1634,
+      "sha256": "bb89df32762ecc57bd0caedcaae0b5fad9f1dde26fc89d119f995276515190d0",
+      "sha": "ce9615f01fad6e4de6b78d11a874a4c67cc4c923"
+    },
+    {
+      "path": "controls/strata-specimen-drawers/index.js",
+      "bytes": 848157,
+      "sha256": "1ae9e7e290fc46dc6fe1067099f61201f4e99baf3ed2112153fbdf9808ac68d9",
+      "sha": "09536ca5fc9aa22c963a687df002dd5080aba316"
+    },
+    {
+      "path": "controls/strata-specimen-ledger/README.md",
+      "bytes": 1886,
+      "sha256": "0a50208dfac7f7c11322f544c9a106937278b30ef187398d02e4e732414a7c9d",
+      "sha": "9cf9b5bef549fb879f882628ebdf580c2a0b879a"
+    },
+    {
+      "path": "controls/strata-specimen-ledger/index.d.ts",
+      "bytes": 1808,
+      "sha256": "50cf09a02b5087b012125906ca34e0b2e4dffce0ac2fbee73c5e99196a395b73",
+      "sha": "61dbc65bfaba73639a727fa5f4e3f4b92e02c594"
+    },
+    {
+      "path": "controls/strata-specimen-ledger/index.js",
+      "bytes": 409729,
+      "sha256": "87e2c6047b480a447b2fc7a825d4aab2c95294ddcf1c20d8f843ce9067a79c4e",
+      "sha": "04afc9d176ab6788fec76f35d95f3041540fd048"
+    },
+    {
+      "path": "controls/strata-specimen-pairing-dock/README.md",
+      "bytes": 1174,
+      "sha256": "cad075616e6954a1c58c569cf0d944f460d047ed8d7ef4539a21444a42ec4d75",
+      "sha": "e266e144290006ff2acf446e1818f57df8bda85c"
+    },
+    {
+      "path": "controls/strata-specimen-pairing-dock/index.d.ts",
+      "bytes": 361,
+      "sha256": "a1d4b9f2965f0d723a76b6008d989895465216b725f2c2546e7485003e1d5422",
+      "sha": "0ce640e9383e672e384a61449acf6747b081a9d4"
+    },
+    {
+      "path": "controls/strata-specimen-pairing-dock/index.js",
+      "bytes": 485886,
+      "sha256": "2e04a1c321a70f7934cef472f497e6a30e414325af0d62c99df4e56c684761b4",
+      "sha": "5e9b38ba05f0f5ec8daa73aeed67ba5c12e51daa"
+    },
+    {
+      "path": "controls/strata-tag-rack/README.md",
+      "bytes": 1705,
+      "sha256": "5ab0446a49a034928dd22ad129e0291c6ac91786b40fdd8a78662a4cf2366299",
+      "sha": "c988cd41a23c5af673377e35a0c43ffd3e41bd82"
+    },
+    {
+      "path": "controls/strata-tag-rack/index.d.ts",
+      "bytes": 1461,
+      "sha256": "39e8811c3339e9fd4f643694ad19128649a47bda880d0c1048d6e57fa05c1cca",
+      "sha": "978f217e49341fca115b128f28af41785ba0270f"
+    },
+    {
+      "path": "controls/strata-tag-rack/index.js",
+      "bytes": 442809,
+      "sha256": "8ec3b77b04a9da726d6a339fc1bc561cdc8111bd56bd49dcebc751699509d11a",
+      "sha": "09326a66df3245bd8e490cde6e08f4ca532e4735"
+    },
+    {
+      "path": "controls/strata-tray-allocation/README.md",
+      "bytes": 1623,
+      "sha256": "e467bef9457a28df105ddd68a4b935d321d270d0e451eda63354e4f901ce6ac7",
+      "sha": "45cbd7e420bba604161f51b126195ef47b5d7b3b"
+    },
+    {
+      "path": "controls/strata-tray-allocation/index.d.ts",
+      "bytes": 1538,
+      "sha256": "ab6f78cf5a8f967ca1fba4b59fdb25f17ed7c3da95dd9b15fac170e656169938",
+      "sha": "f35d12c6b253ea08bfab4a7d45a63e91aae2a5ef"
+    },
+    {
+      "path": "controls/strata-tray-allocation/index.js",
+      "bytes": 370319,
+      "sha256": "da0ddcc0b0d6b51d97607b5dc6656fe9073b36c433a1bc65a457090bfba5d56f",
+      "sha": "0ea6cd9fa80b4d1b1c34e6c07f396d879e736879"
+    },
+    {
+      "path": "controls/strata-type-sample-rail/README.md",
+      "bytes": 1146,
+      "sha256": "d03f0be51c2faa6c966a936a64630c459073ebb2037dad5f968b4f756ddfc2e7",
+      "sha": "0fbb8720446542bb73494916b93d69853c8b4502"
+    },
+    {
+      "path": "controls/strata-type-sample-rail/index.d.ts",
+      "bytes": 241,
+      "sha256": "c42689011b700c24eba218e96253ff9bc58643c9abab6c74887d2b02f7a5da86",
+      "sha": "ce77af257b0af3acd277f827ac0138ac33c24ae3"
+    },
+    {
+      "path": "controls/strata-type-sample-rail/index.js",
+      "bytes": 469608,
+      "sha256": "1e42f681bdf2ffdc933c8c9a48010ff8b888d12f0dcf31081b9f326bb2fc7588",
+      "sha": "646130b219e1cb5475c2796d6c3c5ed2612844e6"
+    },
+    {
+      "path": "demos/strata-balance-beam/index.html",
+      "bytes": 2385,
+      "sha256": "4e10073537f6146e31484a9c0b80e7ff0309ee18cdf8b58d5cad1f8bfb2b24da",
+      "sha": "d1887443770ed1a9179aa77fa777c84681d9104f"
+    },
+    {
+      "path": "demos/strata-cabinet-index/index.html",
+      "bytes": 2116,
+      "sha256": "ce968074d5ddafd03f73a414a1abe91603e533275849a6b3c39778ff091ff3c4",
+      "sha": "556f8cacc9daba133d73237bf0be3758b8a54f57"
+    },
+    {
+      "path": "demos/strata-calendar-wheel/index.html",
+      "bytes": 2158,
+      "sha256": "6f3d7b2ab40ee939455c6ab2c21be5467ba6a44f28c386e924f9871c37c03cf5",
+      "sha": "0025b4c3395952c874a0dfd79db2a4f17a5dcedb"
+    },
+    {
+      "path": "demos/strata-cast-comparator/index.html",
+      "bytes": 1982,
+      "sha256": "55ec5bdbe0d5e54ce49a12e7c8a9d2a2a35ae3a685350600de8cb1994e33d33a",
+      "sha": "8e1ccce6356571beabba88dafefd969e6c4fe4e2"
+    },
+    {
+      "path": "demos/strata-cast-rotation/index.html",
+      "bytes": 2247,
+      "sha256": "8840cf4e7b17da6b1d2c58408745f1d64e3a4fc41c016f8d3781ba12ca78a695",
+      "sha": "33ffa15d7cd2766d127e681ce90d5d11b27d6a67"
+    },
+    {
+      "path": "demos/strata-clay-hue-dial/index.html",
+      "bytes": 2117,
+      "sha256": "881737152af085abc85939c5b4d588ad8d63009e58c0a06f74fc0fc62cda71c6",
+      "sha": "aad482b00e2442c4e0323be29c68703135e410b6"
+    },
+    {
+      "path": "demos/strata-contrast-plaque/index.html",
+      "bytes": 2029,
+      "sha256": "d415d675fc088d41a4dc6ba106af465e06b344b2f00dd5019e1a847d9bab0f74",
+      "sha": "58a304a2d0ca877fb4f8310b2230656098a2834d"
+    },
+    {
+      "path": "demos/strata-decimal-rounding-wheel/index.html",
+      "bytes": 2236,
+      "sha256": "9aae8932ac685ab7dcdb169edfeb3cc15d4e3f2165d7501e6ac3564916ce202b",
+      "sha": "d61e9ae0f49ca895ad4fb38d2cf0c4434c897361"
+    },
+    {
+      "path": "demos/strata-folio-sequence/index.html",
+      "bytes": 2154,
+      "sha256": "6cf53fc645a9cc368143c54668ee587d133749cb82710c39bebe7d045e6a6e04",
+      "sha": "48305ebe69b376e0bb897ce82f000e2061042941"
+    },
+    {
+      "path": "demos/strata-fraction-lathe/index.html",
+      "bytes": 2200,
+      "sha256": "f6a96d59c7eb7801542976246343b436f8c2d2de30c372b895e3ae1d9bd22a55",
+      "sha": "8b8fa18da5ff180bd81175d8fd226c109870aba1"
+    },
+    {
+      "path": "demos/strata-inlay-unit-rail/index.html",
+      "bytes": 2127,
+      "sha256": "03fe7687e6c957a91114155970b551bdeb18bcf798a28c593b28accc6d9808fa",
+      "sha": "04db64c8b86ccf08eea85d8faa72caf464f63127"
+    },
+    {
+      "path": "demos/strata-inspection-loupe/index.html",
+      "bytes": 2067,
+      "sha256": "2e98ee5ad1e78c02fe65dfe38321c46e5fdac18c0e584ec5b03af336be4ddeb9",
+      "sha": "27bc720619f84233dda3b21bc0f702aa81dee1ca"
+    },
+    {
+      "path": "demos/strata-inspection-timer/index.html",
+      "bytes": 2152,
+      "sha256": "76fc269fcdd81143eb693a6da8b7e3368cc3b27cbffcef3dd26c0edcf8b1d044",
+      "sha": "ffe6d535483461b59813b3a876171c26e12cd7ab"
+    },
+    {
+      "path": "demos/strata-interval-merge-rack/index.html",
+      "bytes": 2189,
+      "sha256": "cd481dafa690ca54b80e91b3a399a8940a27a335d642f985411b2539aa2c073c",
+      "sha": "253b8267a4a6d3e94cda7169d67363714dfb7867"
+    },
+    {
+      "path": "demos/strata-label-grid/index.html",
+      "bytes": 2128,
+      "sha256": "04d3096b2f5754008c347321cb3b825eab6378d28e0c714215e2ee260ab95369",
+      "sha": "c8a75221e16d4cb2a938154a3661d3191acb52fb"
+    },
+    {
+      "path": "demos/strata-layered-fold/index.html",
+      "bytes": 2072,
+      "sha256": "5517e3932644872e403d8aac1b7191f395c9e3f153c8265576009bff5f812772",
+      "sha": "14b54e5d8351a5fe3b8398ae1542583a52613227"
+    },
+    {
+      "path": "demos/strata-literal-replace-press/index.html",
+      "bytes": 2148,
+      "sha256": "bb1494b9c391d1e61dc0cbaded489e73518f0630a6346787132ecffc23fc3190",
+      "sha": "66423fb24feb526addfa84ba11dd9b145148f1bf"
+    },
+    {
+      "path": "demos/strata-pocket-matrix/index.html",
+      "bytes": 2093,
+      "sha256": "976469723c4228673f9b8c909a91f4523682999149b508c721ea20b00fa1905d",
+      "sha": "f6fd7e1a94541a64e1a70234e6c70dd50babd7fe"
+    },
+    {
+      "path": "demos/strata-preservation-grade/index.html",
+      "bytes": 2155,
+      "sha256": "bcb93dd59a0945c0703c0defe49a367b7e670ea58bef653f6e18a753b0d0cbbe",
+      "sha": "5d88663437f74fb386c25a6d4c3edfe57833a4d6"
+    },
+    {
+      "path": "demos/strata-proof-compare/index.html",
+      "bytes": 2234,
+      "sha256": "50a57a49b0f210b80da1c1ab6cac2e855c294575ea27457c22a9e3c03e5750a6",
+      "sha": "b186aabc5fec533f292c510bed08c66342d5c04b"
+    },
+    {
+      "path": "demos/strata-proof-rewind/index.html",
+      "bytes": 2137,
+      "sha256": "e7fcdcc04ea363774e23fe66b31cbc28a3be22e96a30cabc826f738ab716981d",
+      "sha": "23cd9acc993d5e2e9e03c856bafe23349b15dd56"
+    },
+    {
+      "path": "demos/strata-proof-text-budget/index.html",
+      "bytes": 2160,
+      "sha256": "7483a911612b4afd9d736a1354a3399aba4e0d8069bfa3694610d7efc43b9c4d",
+      "sha": "7f23ec37582e8c2a75628b55ccb7f859255aeb37"
+    },
+    {
+      "path": "demos/strata-radix-drum/index.html",
+      "bytes": 2136,
+      "sha256": "0b8ba8d74a7881b3c1d2bcfc4fa4201c706b8626c133e08e2ce1575f710f4194",
+      "sha": "ae2d3a028cfb8c05742d1ed8a9a18ff3f3385733"
+    },
+    {
+      "path": "demos/strata-register-stamp/index.html",
+      "bytes": 2114,
+      "sha256": "daba8b323bf64c33cea88539a78bc31d8305002da4cd786c17c2736fd7a84e91",
+      "sha": "263bdf9b8f7072b3fb9c8341bc161d9a9d29bd9f"
+    },
+    {
+      "path": "demos/strata-registration-plate/index.html",
+      "bytes": 2302,
+      "sha256": "9cca59d3dd4a1b5679f9f33812f7d558d52176f6dee566f026b817eb1625e660",
+      "sha": "22f00b99459ff9a9a76f057daf40652454d97dd5"
+    },
+    {
+      "path": "demos/strata-relief-wipe/index.html",
+      "bytes": 2126,
+      "sha256": "947bb6d65adc1e4b44cb920105952ea722933f7757b2cd479209676d9148830b",
+      "sha": "6623115ef2080ea86d73155667d11b67374e33d4"
+    },
+    {
+      "path": "demos/strata-rule-comb/index.html",
+      "bytes": 2061,
+      "sha256": "4f39a628bd5f3fac25a233f86dd8cf82ef17001c3cad211582060f51a22500dd",
+      "sha": "aec8f6300a66af858343bb54f6f51550f2898ae3"
+    },
+    {
+      "path": "demos/strata-sample-histogram/index.html",
+      "bytes": 2242,
+      "sha256": "4d777eaabf5022b0f7cde53bbd8c3a3b337071a1f0dad1250b28830b9a1e03af",
+      "sha": "d464b826bbc571c0337935c6c00ff16048a3d083"
+    },
+    {
+      "path": "demos/strata-set-tray/index.html",
+      "bytes": 2188,
+      "sha256": "a78523fba5654a90fd0cdd4dd574fcc2432e3c42365daab8e1a63dcb746b9d4b",
+      "sha": "11197093043439a280637f688c7639b9290a36be"
+    },
+    {
+      "path": "demos/strata-span/index.html",
+      "bytes": 1987,
+      "sha256": "5ce34550f01463d45e5402b47b4ec970d9f3dbc68d7ad010b17d601a170374e6",
+      "sha": "ebe61289bb1d9ee9b5fc357db2c0c4909cdea946"
+    },
+    {
+      "path": "demos/strata-specimen-drawers/index.html",
+      "bytes": 2116,
+      "sha256": "7232ba1a8fa73addf888bd47ed3adff99ace5594ba0796fb82d98f5f7809345d",
+      "sha": "9efeb5d65d8b7f1f29ebea07d218fafb169d137c"
+    },
+    {
+      "path": "demos/strata-specimen-ledger/index.html",
+      "bytes": 2183,
+      "sha256": "ec569af75ff81840b70de1f3eb6ee244862f84a394c365997d6490608d48fdd8",
+      "sha": "ff7424eed0e5a2edf98a654e2457c60516bbb49f"
+    },
+    {
+      "path": "demos/strata-specimen-pairing-dock/index.html",
+      "bytes": 2129,
+      "sha256": "358de9546016d67c2c92b2aa8d97a5b3b71a2cf7faca77c1995964a444c0ecee",
+      "sha": "7fcd4b9c1e6da7a521f6213ae2b69dd3f9cc40f2"
+    },
+    {
+      "path": "demos/strata-tag-rack/index.html",
+      "bytes": 2025,
+      "sha256": "9232102be3afffa28c61a9b1e3458a1a4155322e82dadd4ef22f48f118fc956a",
+      "sha": "dc45659b6c09539eb1028eba53ef593443ad7457"
+    },
+    {
+      "path": "demos/strata-tray-allocation/index.html",
+      "bytes": 2222,
+      "sha256": "0e57bf31a00564df426ef9752116d2e818e5d5d6a80987eadf1295c69b34f2f0",
+      "sha": "ce393a60930753f6ae261d44e49154e9ff39463c"
+    },
+    {
+      "path": "demos/strata-type-sample-rail/index.html",
+      "bytes": 2104,
+      "sha256": "546783fe821d5a6cb921022805800b338016937dfba17b9773cb0b275ce07226",
+      "sha": "cd6011fbc2524f5aeec6f94f84fb5c17b0efd4ef"
+    },
+    {
+      "path": "docs/FOLIO-B-TESTING.md",
+      "bytes": 2751,
+      "sha256": "136ef9e9fb59080b69f1223fc36ae4670e57f3cb0aa68981d6dd4a6b97a62a7c",
+      "sha": "cd053ee413e059c114ae0c84f1704934b8c51059"
+    },
+    {
+      "path": "docs/FOLIO-B.md",
+      "bytes": 3119,
+      "sha256": "75a544af64a9baa71032fadf26560b024079065912bcef3e81162cd22b137bfa",
+      "sha": "a0e1b8040d6baf5de8d4376b50ea14e03b597e49"
+    },
+    {
+      "path": "docs/FOLIO-C-TESTING.md",
+      "bytes": 2930,
+      "sha256": "03608eb6315e91262a357070016b0777e91997a64c9eae348370d8d6b2fe6f21",
+      "sha": "7b1e699f625d3d7b8da0d03302e0c00780aff61c"
+    },
+    {
+      "path": "docs/FOLIO-C.md",
+      "bytes": 3152,
+      "sha256": "dad6b9d0e00cd6bfb5316b726e2f192e9a83604b9e0787ccea2a350a6e8a9396",
+      "sha": "acf56c477fe2dd465109606bbe663198a36c7ac8"
+    },
+    {
+      "path": "docs/FOLIO-D-TESTING.md",
+      "bytes": 2611,
+      "sha256": "928f63ccf14f6a8007d76153148f4b276531b8035812d1e73d8dc5c8a56ac753",
+      "sha": "ca4295feed7cb4a4fbaba0f4c6f88be52224bc93"
+    },
+    {
+      "path": "docs/FOLIO-D.md",
+      "bytes": 3633,
+      "sha256": "6c85c749c6ebc8569b51ccf9846dcfe18e13c89665fa0678ddc34aab1ecf5574",
+      "sha": "2fb42eafae9047a6608aa93b735670e78ddccff9"
+    },
+    {
+      "path": "docs/FOLIO-E.md",
+      "bytes": 3261,
+      "sha256": "879c8904e59956340b8c2025ece45a6f47ce5f40d3a89c6e5eb96066aac46107",
+      "sha": "23b3442ae4a8e36ecb0b7b085888ce00d4cc986a"
+    },
+    {
+      "path": "docs/FOLIO-F.md",
+      "bytes": 5390,
+      "sha256": "37211ec90208251bd06320c6ef04eaa4bc597df3bf26c3907dbdf3de4d2a883a",
+      "sha": "d37d77498370043beab0ffcf4e7c9c71864e2185"
+    },
+    {
+      "path": "provenance/GENERATION.md",
+      "bytes": 3009,
+      "sha256": "1a34055c58aa007fe66080ff535edf1cac3e6e7bb56d526986497cb7dc820a3e",
+      "sha": "23f22a145afb9007dd4287515d9a07cc0f259d91"
+    },
+    {
+      "path": "provenance/art-lineage.json",
+      "bytes": 4028,
+      "sha256": "3aa192827c31e178ad1a317c0fc3896c9df5f07879f9555f2f4398df5c5014ae",
+      "sha": "b30581ab1398b6639e15e766e5223d1776705cc9"
+    },
+    {
+      "path": "provenance/base-atlas.png",
+      "bytes": 2581473,
+      "sha256": "51c9eb90e66847273a7dc07f3c5c475951af039ab1c06c1f5c7a64e343d0717c",
+      "sha": "d58577983098a4ef715ccea4957427c34897aff6"
+    },
+    {
+      "path": "provenance/build-controls.py",
+      "bytes": 21179,
+      "sha256": "19c51ffba73b2140ab38951020d38a1d2415e0419883333c802e0fd016252043",
+      "sha": "509c8c5dac159e78d91222533e1cee72c326fe3a"
+    },
+    {
+      "path": "provenance/folio-a-preservation.json",
+      "bytes": 9501,
+      "sha256": "3502cd9f95c77f23cc26c33168a76365c7d21a5c6883f3ae1f278c30d8ae34f2",
+      "sha": "65da87b38d632290bb5087586ae18fb86a228ca6"
+    },
+    {
+      "path": "provenance/folio-ab-preservation.json",
+      "bytes": 19451,
+      "sha256": "9b0693938d51122fbe1265c10af5103724de104a3472c2d966d16e3f4cab51df",
+      "sha": "0e8c3be76c87cdc64fe2a4ad7136c7e16ccc520e"
+    },
+    {
+      "path": "provenance/folio-abc-preservation.json",
+      "bytes": 29392,
+      "sha256": "c7bdade2e20faddf4aa971ab77bf15a70e2ce3d7d20abc4f5ba9a42dd63d21a7",
+      "sha": "26e3a114b0d90b23002bd2847bf461e4a7e54eb2"
+    },
+    {
+      "path": "provenance/folio-abcde-preservation.json",
+      "bytes": 50912,
+      "sha256": "216cceae83398eb703079733b5adc439d6c39eb700c1cc27eefbf9d36334506d",
+      "sha": "738398394a77aa28d3ce7316bf17b848f1d5448a"
+    },
+    {
+      "path": "provenance/folio-b/GENERATION.md",
+      "bytes": 2506,
+      "sha256": "3b2ba4f8e3d3f91ea12191afc498bbe42a5959631bf5bd76860324cf9ac62902",
+      "sha": "02f04398d166ecaef0d418eb995c7733168823aa"
+    },
+    {
+      "path": "provenance/folio-b/atlas.png",
+      "bytes": 2829891,
+      "sha256": "73e83602d9c13f3930fa0a0225f41061b6fa5c090292a0748775b82e826f7ab3",
+      "sha": "cfd9c6d652a407b4bd60b43adb6b459f63516c2e"
+    },
+    {
+      "path": "provenance/folio-b/build.py",
+      "bytes": 21080,
+      "sha256": "69ad18e70e701a5f71adc8c72dc12d528fb958e23cd00212319c139489cc75a3",
+      "sha": "eab1ed83bb102f755f3e9512875577454b010533"
+    },
+    {
+      "path": "provenance/folio-b/check-crops.py",
+      "bytes": 898,
+      "sha256": "aedc705da948619a729a9dfc91233c037d1bee5ad1bcc5e9cfb07bc44b3cb664",
+      "sha": "9191ea05ab136d7c0aa27265435642b475ff7c82"
+    },
+    {
+      "path": "provenance/folio-b/lineage.json",
+      "bytes": 4332,
+      "sha256": "a0f36b8d7c86cd8b80b94e9b12affaaac6cf8cb360b79eeb7c8adeedb04aaac7",
+      "sha": "b1f4523b9abb3d1a3d33d68c13929c2ed6eb0581"
+    },
+    {
+      "path": "provenance/folio-c/GENERATION.md",
+      "bytes": 2982,
+      "sha256": "5e688f7fc1f83825b27ac34725771e9e279063d5fe27a99fe3388dc7a3d1695b",
+      "sha": "625562efd427278487cb8659f2e7f0ed56b4ec7e"
+    },
+    {
+      "path": "provenance/folio-c/atlas.png",
+      "bytes": 2791597,
+      "sha256": "f145597551b3a34418257dfa21dfea955a4673e2433b02a1b2d5b18b4ae6ee03",
+      "sha": "61418bebfda2397a7c2c147e89de8949947355f3"
+    },
+    {
+      "path": "provenance/folio-c/build.py",
+      "bytes": 24423,
+      "sha256": "960d66113d734fd3f5154be9495eaff7198322485fb2e91d3a71f842475d1a70",
+      "sha": "31ddc19d45ccefa46e70612a2ea70bcaf525cbd9"
+    },
+    {
+      "path": "provenance/folio-c/check-crops.py",
+      "bytes": 869,
+      "sha256": "b44bcdfe2f6603b50c88502b38ecd4702a27ba1a751b9653ad32f9f12bcc6f84",
+      "sha": "1f27b4ec5f8ae75ce8cd29464ef3dcaa239dd80d"
+    },
+    {
+      "path": "provenance/folio-c/lineage.json",
+      "bytes": 4241,
+      "sha256": "10e03cefdf857f14057b749544cd35bb89bc92bb3980506a537e0198a622b7b0",
+      "sha": "2382550d41c5d215c48d9882269ebeec48619a69"
+    },
+    {
+      "path": "provenance/folio-d/GENERATION.md",
+      "bytes": 2992,
+      "sha256": "298a1e10a2694c875a9425129025fe0c3a778009bfce9850433c780cba6c9595",
+      "sha": "a8180e0cd9559cdcca45ec67f1890e42cfd68f62"
+    },
+    {
+      "path": "provenance/folio-d/atlas.png",
+      "bytes": 2624123,
+      "sha256": "ef342033be9bf24ec6df345b257e5da3814b96df1aaa23af8950285ee4b2bcd4",
+      "sha": "4c3172b0870c6469d5b116b6cfcb0b2c8e66a7df"
+    },
+    {
+      "path": "provenance/folio-d/build.py",
+      "bytes": 22863,
+      "sha256": "363e8db9766fef1b3747528434a401c162e7f693f079f1d9ae0e2588c0ffc6a6",
+      "sha": "612a0379485081b4387f74035005a11a85fd7f5b"
+    },
+    {
+      "path": "provenance/folio-d/check-crops.py",
+      "bytes": 873,
+      "sha256": "e76c00005d804601ce32e858eeccd3a4e28324915e950ece7fa75790f8dec2a6",
+      "sha": "c028dd349944c769a0b65b5b1befa4ae67690610"
+    },
+    {
+      "path": "provenance/folio-d/lineage.json",
+      "bytes": 6591,
+      "sha256": "9985461369db3ce0651c21e99daf9a4f5fa75790ed608186c00e716401bc4da9",
+      "sha": "492341a16662abbfd03fa498923266d25f641289"
+    },
+    {
+      "path": "provenance/folio-e/GENERATION.md",
+      "bytes": 3894,
+      "sha256": "32a8a01a5dafa4b72412c898367e7b6be61a819b2c84c2d9ff45bbba8a123965",
+      "sha": "e2a8ab98ad6200588f3027e6f25941c45b72883f"
+    },
+    {
+      "path": "provenance/folio-e/LAYER-PROMPT.txt",
+      "bytes": 1452,
+      "sha256": "e34d52e82cc7bc4463e68e7df506cb791a1db75a5390696c938f04c229af610d",
+      "sha": "e87d6b43ffd0263babe606da77a505a6b0c4f8b6"
+    },
+    {
+      "path": "provenance/folio-e/atlas.png",
+      "bytes": 2844295,
+      "sha256": "43fe55584f7e17602de1db35611b453c3d7afeea24d41897b982cc24bb5432c1",
+      "sha": "96eaa712489dd9d8faaee07c5530b2d7a48a477d"
+    },
+    {
+      "path": "provenance/folio-e/build.py",
+      "bytes": 19978,
+      "sha256": "35811c86857345942c1077f61bcdb4319297500d9e73caff1c7733f0c2b189fe",
+      "sha": "55e8de675064dae92d929ddc59e677cdaea9d79b"
+    },
+    {
+      "path": "provenance/folio-e/check-crops.py",
+      "bytes": 765,
+      "sha256": "139411401cf203cf416fc45c0c891b25c6fd057b2a9a4a021f344ca7c859167f",
+      "sha": "8bee1e0ae77fdbd6c6215c73706b83f4e03c6534"
+    },
+    {
+      "path": "provenance/folio-e/crop-layer-atlas.py",
+      "bytes": 2086,
+      "sha256": "de9d71d63bdc728974f6424a22ca5c080fd4c36d6659708bc627ac27ef45af3a",
+      "sha": "939d565e4e3961653c58a18359a3bc016883d9ff"
+    },
+    {
+      "path": "provenance/folio-e/integrate.py",
+      "bytes": 7440,
+      "sha256": "f89a0eebe68d95df78cd741ed1622f3a5621ca4cb002a225802ab0e14fb22a5a",
+      "sha": "3387444dd3a2e26f88912be4fb07a4dfa8b7eee8"
+    },
+    {
+      "path": "provenance/folio-e/layer-atlas.png",
+      "bytes": 1822677,
+      "sha256": "6b34bbd6e292a1ae511b03eef5b70e9da4aaddfd4a72bb9fd478ec6349b0980a",
+      "sha": "d3c0e9d7002e71430d57483ff64242822f218ebf"
+    },
+    {
+      "path": "provenance/folio-e/layer-lineage.json",
+      "bytes": 3180,
+      "sha256": "1b57815ad48ee88a099367291619524e2f995962d4744c47a5fcffbf87b74f36",
+      "sha": "876900ee4b3fe963ae21781d8c655ff9fc811c88"
+    },
+    {
+      "path": "provenance/folio-e/layer-revision.py",
+      "bytes": 3499,
+      "sha256": "33f9b2a08c48e9393266e22f52256ca70ccd63cc651bb171de28339c8965c4d9",
+      "sha": "1c550b418f1d659f345b69e61b4dcdc8c431a1ed"
+    },
+    {
+      "path": "provenance/folio-e/lineage.json",
+      "bytes": 1033,
+      "sha256": "20b966ee8c31a3a3f00f55ce3c7d6eceb85edf4eb3b1e91927824db39aa9d6b1",
+      "sha": "3d72faac0e54757335f9a878e60f699c02cb87a9"
+    },
+    {
+      "path": "provenance/folio-f/GENERATION.md",
+      "bytes": 1767,
+      "sha256": "dcc7ec916f3fcdd348c41a005c3a7e849305895edde2d98880528375134ca4d9",
+      "sha": "2a8d565578dbe88910ed0538fd730117f8bb9a5d"
+    },
+    {
+      "path": "provenance/folio-f/PROMPT-A.txt",
+      "bytes": 1507,
+      "sha256": "b8bd19a8f987783a36ab4e4047396db57e4672039ab108644a3572b138c82a13",
+      "sha": "5f13d3e83401c2aa3478d0ccb3fe6125d4ee82c4"
+    },
+    {
+      "path": "provenance/folio-f/PROMPT-B.txt",
+      "bytes": 1228,
+      "sha256": "1b816cc31c338bfb297480c30571193b1ddcdbf0c88a1cd2c1030942af4c78bd",
+      "sha": "ede334a1ffc15acfe1a2c57c38796c4de63fbea8"
+    },
+    {
+      "path": "provenance/folio-f/atlas-a.png",
+      "bytes": 1777316,
+      "sha256": "aebe44e5c41ba344bb0e57f115bcb88e7f81b749f073169e38a07040f54ed580",
+      "sha": "6186a00f440934d1aeb8ddb744e756c3190f4ca7"
+    },
+    {
+      "path": "provenance/folio-f/atlas-b.png",
+      "bytes": 2626921,
+      "sha256": "c5bfaa8027e5eaeb503a64dd7e185c2ab3c80b3561ea7556092b6a9709596eb6",
+      "sha": "ddb0487c3e7b38c39929f3d786e67e46a561ea83"
+    },
+    {
+      "path": "provenance/folio-f/build.py",
+      "bytes": 21658,
+      "sha256": "a77ab8630a730f3e46d52c8e4c293a921849445d0a40a223d412794eb77f7eed",
+      "sha": "bd983f1f0f462d97302b1befebcea6b221803b67"
+    },
+    {
+      "path": "provenance/folio-f/check-crops.py",
+      "bytes": 768,
+      "sha256": "0fd362f6bef323cc36465bc2d1655b272fc4a3fdda63364b456681541fea9f4f",
+      "sha": "1598f73c663f11e4dbcced1de7f921406d46521c"
+    },
+    {
+      "path": "provenance/folio-f/crop.py",
+      "bytes": 2080,
+      "sha256": "c753ded2b50644f25219ff2bc11e7e086f80c25857c5b529e10bf096bac66bfb",
+      "sha": "5441a98b2d6da317916adf541d56cb1e2bd6634c"
+    },
+    {
+      "path": "provenance/folio-f/integrate.py",
+      "bytes": 11819,
+      "sha256": "1c24506535d35324d46c9e635bd0a30c01dbe9bea0a0100f8229b69256b87588",
+      "sha": "b12c99b4d3113ad609584ca550e797440625bc0c"
+    },
+    {
+      "path": "provenance/folio-f/lineage.json",
+      "bytes": 5141,
+      "sha256": "4456a982b22b28b7ec4fd201374515d6c57eff96f8fb0ee7c59c64f14529f888",
+      "sha": "51afc5ce6322599e9dee34d8b3491e88eae20038"
+    },
+    {
+      "path": "provenance/runtime-preservation.json",
+      "bytes": 1708,
+      "sha256": "ad1d4125fce36119b61aefe03efa99d7064b6621d88286960b6df2bbf475e8ae",
+      "sha": "efaa897237fe0a92580c097dba423a54badc46fe"
+    }
+  ]
+}
