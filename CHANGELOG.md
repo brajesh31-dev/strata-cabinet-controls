@@ -31,4 +31,10 @@
 - Original material layers and true state-driven movement. Corrected the fold hinge angle so open leaves no longer cover the assigned slot text; native form value and accessibility remain independent.
 - Hosted strict TypeScript, browser matrix, CodeQL and Pages passed on the corrected source; live fold text and rail motion reviewed. No release, license grant or registry submission.
 
-Fixed target: 76. Current verified live count: thirty.
+## Folio F verified source preview (unreleased)
+
+- Six original real controls: Registration Plate, Interval Merge Rack, Contrast Plaque, Radix Drum, Decimal Rounding Wheel and Rule Comb. Eleven original art crops.
+- Actual hosted normal and reduced-motion, strict TypeScript, CodeQL, 76 exact public responses and physical live review passed. Real swatch transition and settled paint regression corrects the earlier asynchronous assertion.
+- No release, licence or registry submission.
+
+Fixed target: 76. Current verified live count: thirty-six.
