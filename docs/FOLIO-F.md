@@ -1,6 +1,6 @@
 # Folio F — Six original instrument contracts
 
-Thirty verified live controls are preserved; six new modules bring the implemented candidate to 36 of fixed target76. No hosted pass or new public package is asserted.
+Thirty previously verified controls are preserved; six new modules bring the verified live source preview to 36 of fixed target76. [Hosted native/browser/Pages](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52272174381) and [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52272174416) passed at source commit `a2da47bba9d80bd416b2ce7e70decf2de9721c1b`. The source byte direct checks and visual registration/radix/contrast interactions succeeded. No public package or release is asserted.
 
 ## [Registration Plate](../controls/strata-registration-plate/README.md)
 
