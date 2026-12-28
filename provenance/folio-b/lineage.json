@@ -1,0 +1,207 @@
+{
+  "tool": "built-in ImageGen",
+  "source": "provenance/folio-b/atlas.png",
+  "sourceSha256": "73e83602d9c13f3930fa0a0225f41061b6fa5c090292a0748775b82e826f7ab3",
+  "sourceSize": [
+    1536,
+    1024
+  ],
+  "actualAlphaExtrema": [
+    0,
+    254
+  ],
+  "fullyTransparentPixels": 549630,
+  "processing": "Exact rectangular crops, lossless WebP, alpha preserved. Tool preview exposed brown hidden RGB, decoded alpha independently checked. No background reconstruction or removal. Two prior alternatives not transferred or used.",
+  "assets": [
+    {
+      "asset": "assets/strata-b-register-stamp.webp",
+      "source_crop": [
+        0,
+        0,
+        532,
+        512
+      ],
+      "size": [
+        532,
+        512
+      ],
+      "sha256": "283e3bb587f01a396b6276f9ac0a62f1d15803d22c12256efd7ae82fdcc1524c",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 96566
+    },
+    {
+      "asset": "assets/strata-b-cast-rotation.webp",
+      "source_crop": [
+        532,
+        0,
+        1008,
+        512
+      ],
+      "size": [
+        476,
+        512
+      ],
+      "sha256": "65b651743f048bfb9a82da7ae791cef176f53ca12f7a27d6ec5e24285a964adc",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 71315
+    },
+    {
+      "asset": "assets/strata-b-tray-allocation.webp",
+      "source_crop": [
+        1008,
+        0,
+        1536,
+        512
+      ],
+      "size": [
+        528,
+        512
+      ],
+      "sha256": "e2f8d207c51985b7a100306ab15d589cce9f78b8bc95922e32cde25ddc03607b",
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "fully_transparent_pixels": 147991
+    },
+    {
+      "asset": "assets/strata-b-specimen-ledger.webp",
+      "source_crop": [
+        0,
+        512,
+        485,
+        1024
+      ],
+      "size": [
+        485,
+        512
+      ],
+      "sha256": "c20a9c964345ef39dfa052bdf89ea5fb860272d1ef388a2c1084c567243d3bed",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 60901
+    },
+    {
+      "asset": "assets/strata-b-folio-sequence.webp",
+      "source_crop": [
+        485,
+        512,
+        1048,
+        1024
+      ],
+      "size": [
+        563,
+        512
+      ],
+      "sha256": "f9bb3d8c9fd7970946a33456b4f00b2335d265bf1fb62bdc430ea1ec4bf3dc70",
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "fully_transparent_pixels": 94763
+    },
+    {
+      "asset": "assets/strata-b-proof-compare.webp",
+      "source_crop": [
+        1048,
+        512,
+        1536,
+        1024
+      ],
+      "size": [
+        488,
+        512
+      ],
+      "sha256": "168d95a088c30e3c65d7829a0625d03bca17b2fad8f23e91829cb8efcc6c172b",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 78094
+    },
+    {
+      "asset": "assets/strata-b-rotor.webp",
+      "source_crop": [
+        624,
+        78,
+        870,
+        324
+      ],
+      "size": [
+        246,
+        246
+      ],
+      "sha256": "cfc1992fa6cf69d2c5f91a5172afabcb4bc305fa68c1ffe88e08d83af4030528",
+      "alpha_extrema": [
+        1,
+        254
+      ],
+      "fully_transparent_pixels": 0
+    },
+    {
+      "asset": "assets/strata-b-stamp-platen.webp",
+      "source_crop": [
+        132,
+        285,
+        413,
+        374
+      ],
+      "size": [
+        281,
+        89
+      ],
+      "sha256": "eac7ea0e04866ea3b9d94d2073b72a61fcbadb84dfb9c322c8c5052a276ab4f2",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 66
+    },
+    {
+      "asset": "assets/strata-b-folio-brass-leaf.webp",
+      "source_crop": [
+        524,
+        666,
+        632,
+        900
+      ],
+      "size": [
+        108,
+        234
+      ],
+      "sha256": "22a49180d462ad1ae0e2245f13f3140c9b6798b3f372588d85ed83a3ea5f2a70",
+      "alpha_extrema": [
+        251,
+        253
+      ],
+      "fully_transparent_pixels": 0
+    },
+    {
+      "asset": "assets/strata-b-proof-knob.webp",
+      "source_crop": [
+        1238,
+        524,
+        1317,
+        600
+      ],
+      "size": [
+        79,
+        76
+      ],
+      "sha256": "f72ca3bb50b89d920b46f83d524c6fd75adcff17e1b9f6a0e44174ea40d2e3f1",
+      "alpha_extrema": [
+        0,
+        253
+      ],
+      "fully_transparent_pixels": 1596
+    }
+  ]
+}
