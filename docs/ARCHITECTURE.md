@@ -6,12 +6,14 @@ assets/          exact original lossless embedded-art layers
 provenance/      original PNG, crop ledger and source generator
 catalog-a.js     exact historical six entries
 catalog-b.js     six additional independent entries
-catalog.js       combined 12 actual entries; TARGET=76
+catalog-c.js     six additional independent entries
+catalog.js       combined 18 actual entries; TARGET=76
 index.html       local interactive gallery
 gallery.js/css   known-slug imports, search and filtering
-demos/           twelve standalone form hosts
+demos/           eighteen standalone form hosts
 demo.js          unchanged folio A local demo host
 demo-b.js        folio B local validity-aware demo host
+demo-c.js        folio C local validity-aware demo host
 tests/           byte/syntax gate and browser interactions
 ```
 
@@ -34,3 +36,5 @@ Inputs are bounded local models except the finite fixed enum choices. Specimen u
 ## Original folio boundaries
 
 Folio A generator and original atlas remain exact, with its original catalogue preserved as catalog-a.js. Run the original A generator only in a separate scratch copy because it emits the original six-entry catalog.js. Folio B retains its own generator under provenance/folio-b and catalog-b.js. The integrated root combines both catalogues without rewriting the A generator. The original 40 protected source/asset/demo paths are recorded in [preservation manifest](../provenance/folio-a-preservation.json).
+
+Folio C retains its own original generator, atlas and crop ledger under provenance/folio-c, with exact catalog-c.js. Integrated metadata combines all three. The two earlier generators/atlases are unchanged; run prior generator in a separate scratch copy if it writes the original catalogue. All 83 protected earlier paths are recorded in [A/B preservation](../provenance/folio-ab-preservation.json).
