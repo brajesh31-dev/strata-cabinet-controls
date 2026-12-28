@@ -1,0 +1,18 @@
+import type {StrataInlayUnitRailElement} from "../controls/strata-inlay-unit-rail/index.js";
+const e0:StrataInlayUnitRailElement=document.createElement("strata-inlay-unit-rail");
+e0.matches("strata-inlay-unit-rail");
+import type {StrataProofTextBudgetElement} from "../controls/strata-proof-text-budget/index.js";
+const e1:StrataProofTextBudgetElement=document.createElement("strata-proof-text-budget");
+e1.matches("strata-proof-text-budget");
+import type {StrataLayeredFoldElement} from "../controls/strata-layered-fold/index.js";
+const e2:StrataLayeredFoldElement=document.createElement("strata-layered-fold");
+e2.matches("strata-layered-fold");
+import type {StrataLiteralReplacePressElement} from "../controls/strata-literal-replace-press/index.js";
+const e3:StrataLiteralReplacePressElement=document.createElement("strata-literal-replace-press");
+e3.matches("strata-literal-replace-press");
+import type {StrataTypeSampleRailElement} from "../controls/strata-type-sample-rail/index.js";
+const e4:StrataTypeSampleRailElement=document.createElement("strata-type-sample-rail");
+e4.matches("strata-type-sample-rail");
+import type {StrataSpecimenPairingDockElement} from "../controls/strata-specimen-pairing-dock/index.js";
+const e5:StrataSpecimenPairingDockElement=document.createElement("strata-specimen-pairing-dock");
+e5.matches("strata-specimen-pairing-dock");
