@@ -1,4 +1,4 @@
-# Native APIs
+# Native APIs — folio A
 
 Each source defines one neutral custom element, with Shadow DOM and ElementInternals form association. Assign public values after module registration. Programmatic property assignments do not pretend to be user input; listen for user-originated events and rerender caller views after programmatic changes or native reset.
 
@@ -22,3 +22,7 @@ Native ranges dispatch composed bubbling input and change via their component. C
 Set `el.value=[40,70]` on Cast Comparator, then read `el.difference` (−30). A host form serializes exact widths and delta, rather than deriving state from artwork. Replacing the two numbers never triggers a network operation. This is fictional sample geometry only.
 
 See [fixtures](../tests/browser.mjs), [standalone demos](../README.md), and [accessibility](ACCESSIBILITY.md).
+
+## Second folio
+
+The additional six implemented contracts are documented separately in [Folio B API](FOLIO-B.md). Both folios have precise typed local exports and separate browser fixtures.
