@@ -16,3 +16,7 @@ Keep native controls accessible despite photographic layers: never place an invi
 ## Material references
 
 The [original atlas](provenance/base-atlas.png) depicts six distinct generated objects. The [exact lineage](provenance/art-lineage.json) identifies each lossless crop. The six base layers have verified RGBA alpha, and derived regions remain exactly from that atlas. No unrelated external visual source or rejected opaque atlas is part of the candidate. Exact appearance and physical fit still require actual normal and reduced-motion browser visual QA.
+
+## Second folio
+
+The new original platen, rotor, leaf and knob move with actual state, complemented by physical count-bearing wells and paginated file slips. Their distinct models and visual intent are documented in [Folio B design](docs/FOLIO-B.md). The original first-folio visuals are preserved exactly. Actual integrated material fit needs fresh visual review.
