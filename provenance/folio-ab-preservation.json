@@ -1,0 +1,504 @@
+{
+  "baselineCommit": "94257ea0e0c42c2723ccc14c6416b4577406a54c",
+  "files": [
+    {
+      "path": "assets/cabinet-index.webp",
+      "sha256": "50fa1806def67adc8a3264396a50bec33c3456c2a827f610b696aaa631a59c92",
+      "gitBlob": "4f44bac30581ab75237d58847b509b98dd1774a5",
+      "bytes": 267564
+    },
+    {
+      "path": "assets/cast-comparator.webp",
+      "sha256": "d4118704cc37ac86cfa806ae438e5ab3cfe7b5dac312acb0b5a18ef930527584",
+      "gitBlob": "6faab30bf4d6c59a3113c06793ae4c5f535b03dc",
+      "bytes": 270866
+    },
+    {
+      "path": "assets/cast-medal.webp",
+      "sha256": "e33a135853a023b9a21e9b2bb9718feac5061a0b416745fde57e26681b872b3b",
+      "gitBlob": "af2a27dbe84724084017cf33d9deb1bf95715cb7",
+      "bytes": 61226
+    },
+    {
+      "path": "assets/cast-slate.webp",
+      "sha256": "e09848aa442b1f058aff1a0f1e2bc3ab91881db970aa34ce97541a8a21a61f0b",
+      "gitBlob": "4244bb69dc82fbcc29c0d103ee52a18c29315d04",
+      "bytes": 110856
+    },
+    {
+      "path": "assets/cast-spiral.webp",
+      "sha256": "46d6cb6d8c2a5aa3ce26725acc42314e276354dc56690b240ad93587fa872116",
+      "gitBlob": "a726320b28f1ad5d67c7a42a0318889564f5805e",
+      "bytes": 188022
+    },
+    {
+      "path": "assets/drawer-front.webp",
+      "sha256": "c1edad97d773adf5d4eeb0972445c68fd6530c86be1163cd37bcfd635e25d97d",
+      "gitBlob": "d8e84ec2652fed46bf20be9500079fd3e15054c0",
+      "bytes": 44112
+    },
+    {
+      "path": "assets/inspection-loupe.webp",
+      "sha256": "065abcac2cd778fcc8cf7ed65f2577f701fb8755921c9fc42f3e0970dbc9b51e",
+      "gitBlob": "4fae31116f22f6fe457f14fa25353d31f35f64c0",
+      "bytes": 306248
+    },
+    {
+      "path": "assets/preservation-grade.webp",
+      "sha256": "fe2a66cd04821130046387618e8c39f51c0364a6dc7a184fa07160c91e7bfdce",
+      "gitBlob": "72c0459ae3075c7e8aaa0aa77f448dbe07327b14",
+      "bytes": 272758
+    },
+    {
+      "path": "assets/specimen-drawers.webp",
+      "sha256": "3b209622b47151a102ddc3656e7dfb68ccc695ede1d3c9e6792f25c73ec62fae",
+      "gitBlob": "85bd90ec13d7c809b27accb8617d2d73881b3d75",
+      "bytes": 271620
+    },
+    {
+      "path": "assets/strata-b-cast-rotation.webp",
+      "sha256": "65b651743f048bfb9a82da7ae791cef176f53ca12f7a27d6ec5e24285a964adc",
+      "gitBlob": "f97d6668c3d48e695af1ef38af8d5ea68d7a1678",
+      "bytes": 327666
+    },
+    {
+      "path": "assets/strata-b-folio-brass-leaf.webp",
+      "sha256": "22a49180d462ad1ae0e2245f13f3140c9b6798b3f372588d85ed83a3ea5f2a70",
+      "gitBlob": "c224f2b8bc92a22af69cac6c40d5b7624f8d6307",
+      "bytes": 41256
+    },
+    {
+      "path": "assets/strata-b-folio-sequence.webp",
+      "sha256": "f9bb3d8c9fd7970946a33456b4f00b2335d265bf1fb62bdc430ea1ec4bf3dc70",
+      "gitBlob": "42ee052da454228d5be58d345eaa01ac08d0b466",
+      "bytes": 363638
+    },
+    {
+      "path": "assets/strata-b-proof-compare.webp",
+      "sha256": "168d95a088c30e3c65d7829a0625d03bca17b2fad8f23e91829cb8efcc6c172b",
+      "gitBlob": "4458b8e58ed9940b209c9c5e821d041cfdc40344",
+      "bytes": 315468
+    },
+    {
+      "path": "assets/strata-b-proof-knob.webp",
+      "sha256": "f72ca3bb50b89d920b46f83d524c6fd75adcff17e1b9f6a0e44174ea40d2e3f1",
+      "gitBlob": "b574b774c756ea1d3100899b0a608eda35c51e49",
+      "bytes": 9530
+    },
+    {
+      "path": "assets/strata-b-register-stamp.webp",
+      "sha256": "283e3bb587f01a396b6276f9ac0a62f1d15803d22c12256efd7ae82fdcc1524c",
+      "gitBlob": "1c279e650d2817b24394ecb375248244d2db69ea",
+      "bytes": 335240
+    },
+    {
+      "path": "assets/strata-b-rotor.webp",
+      "sha256": "cfc1992fa6cf69d2c5f91a5172afabcb4bc305fa68c1ffe88e08d83af4030528",
+      "gitBlob": "ab420efc1c0ac41abebe60b0f5b26b2fe12d90b5",
+      "bytes": 100044
+    },
+    {
+      "path": "assets/strata-b-specimen-ledger.webp",
+      "sha256": "c20a9c964345ef39dfa052bdf89ea5fb860272d1ef388a2c1084c567243d3bed",
+      "gitBlob": "7031bce8dab09eb5f813ee4d919d37ea85e1db45",
+      "bytes": 302622
+    },
+    {
+      "path": "assets/strata-b-stamp-platen.webp",
+      "sha256": "eac7ea0e04866ea3b9d94d2073b72a61fcbadb84dfb9c322c8c5052a276ab4f2",
+      "gitBlob": "5acee8850c558edb0d3348edd1c9c33bb0265518",
+      "bytes": 39628
+    },
+    {
+      "path": "assets/strata-b-tray-allocation.webp",
+      "sha256": "e2f8d207c51985b7a100306ab15d589cce9f78b8bc95922e32cde25ddc03607b",
+      "gitBlob": "3cfa715d80958e39bac42ae8b7daeb56cc090062",
+      "bytes": 273474
+    },
+    {
+      "path": "assets/strata-span.webp",
+      "sha256": "af97e73aaeff9ea7ee173ed1635d2015546a79eb434199961235d13c4ca9aaf6",
+      "gitBlob": "abc8e047ccf160c875c6d5e467696e7ee8d4e74e",
+      "bytes": 322918
+    },
+    {
+      "path": "catalog-a.js",
+      "sha256": "4090f5b150846da04000b3afebc99d8a5a6e98ef728922ffcb4d0cf25ffd8428",
+      "gitBlob": "640c5eafbeb60ac9446bd677280a336bb5377f8f",
+      "bytes": 2191
+    },
+    {
+      "path": "catalog-b.js",
+      "sha256": "a8d7befbc753faf9eddd465cf649d7896a964256459709710c4db23c5eb17f8d",
+      "gitBlob": "906076ea0dbf793e841d6502ad22dd1e1ca31114",
+      "bytes": 2429
+    },
+    {
+      "path": "controls/strata-cabinet-index/README.md",
+      "sha256": "fa8e2cdbf54b5a494a0ecc6693323513d5d386b0ed142320f414903679f94ec3",
+      "gitBlob": "98b2b329e78251f0c7f4e51f460aa41d606756e0",
+      "bytes": 1680
+    },
+    {
+      "path": "controls/strata-cabinet-index/index.d.ts",
+      "sha256": "9b5a04807647c0980f950ac2f3976b1331dd943cfc9fe070edfaee6af5618f36",
+      "gitBlob": "01422164d09570ccb94acbc637c13cac87738a6e",
+      "bytes": 1513
+    },
+    {
+      "path": "controls/strata-cabinet-index/index.js",
+      "sha256": "967b6cfb23f37e5e7b11926ca7fff6c10b38a71538bc6105000c40e33df0f087",
+      "gitBlob": "a99b8d1d7afb2ddfb035174f294fef93e9c2aba3",
+      "bytes": 420759
+    },
+    {
+      "path": "controls/strata-cast-comparator/README.md",
+      "sha256": "5fc670e1c6654a94f5f2691dc9b23e0fccb9f309b8cde9174df780b8fdc50f3d",
+      "gitBlob": "83f71210e805f105d3d276dca24417fb21e8e878",
+      "bytes": 1708
+    },
+    {
+      "path": "controls/strata-cast-comparator/index.d.ts",
+      "sha256": "6264691fbd989d2dd1e86bd39a08e3b0bc01d7073a8ff578f8042b053c5d6b60",
+      "gitBlob": "2d1fc768d21281629562e9f103e0565dc0166b8a",
+      "bytes": 1610
+    },
+    {
+      "path": "controls/strata-cast-comparator/index.js",
+      "sha256": "5e683796fc921a87a858475b3668040d763a3d68098f4b77e76e839492770944",
+      "gitBlob": "82ec4e12815067c8ecf18d8fd8a91380f2549a80",
+      "bytes": 765201
+    },
+    {
+      "path": "controls/strata-cast-rotation/README.md",
+      "sha256": "5997026a67021f039c012375cd2393d5c5df3581d611f5ef73c1b31fe1dca7fe",
+      "gitBlob": "f27448be806e8630ccb88559c0c84a2fabd601e4",
+      "bytes": 1588
+    },
+    {
+      "path": "controls/strata-cast-rotation/index.d.ts",
+      "sha256": "868a3c97894035226ab81f3de954844a5cd733e68d2eba4d4ebd0fd14344229b",
+      "gitBlob": "4a241024074931b44dcdd61090e7529fe532a609",
+      "bytes": 1548
+    },
+    {
+      "path": "controls/strata-cast-rotation/index.js",
+      "sha256": "a03ca30d70d7e2bcfb5b27cf4da7837299231f0f3717301467dd0453e1d9e36f",
+      "gitBlob": "8cbaf24e6bacb1c48df99e9637499d46eaee779d",
+      "bytes": 574827
+    },
+    {
+      "path": "controls/strata-folio-sequence/README.md",
+      "sha256": "a2b9ac564545dbaa714332622e2af672dbc6120be374fc9f4608eb00694e29e8",
+      "gitBlob": "0549f992035d98bed5b3a20e1bb1d26f87ae5e97",
+      "bytes": 1664
+    },
+    {
+      "path": "controls/strata-folio-sequence/index.d.ts",
+      "sha256": "505c1608160eaf19a854d926d305de31a2e6610cfad5488484491056a55840a1",
+      "gitBlob": "44c6096d4dd6e80beb4fd28530ee8dcf1c320d26",
+      "bytes": 1669
+    },
+    {
+      "path": "controls/strata-folio-sequence/index.js",
+      "sha256": "639e15735ca5f27dd3602b3a6b0d26b7bbaa9e396e963473280f8c5fd9074353",
+      "gitBlob": "59cb1881def43479f772d78fa5a96e2981d5fe49",
+      "bytes": 544797
+    },
+    {
+      "path": "controls/strata-inspection-loupe/README.md",
+      "sha256": "8e024db532586bcd9ea309f6dd4595f4ee7aa94c99f0b47906e818a22a6833b4",
+      "gitBlob": "ffc30b8ea849bf48c84dc5368ac53cd7b53b5bc7",
+      "bytes": 1767
+    },
+    {
+      "path": "controls/strata-inspection-loupe/index.d.ts",
+      "sha256": "5f0afcdf60a839083ecb7068e6ca938ff1fcf161fd42b82a98f50df50778ec16",
+      "gitBlob": "0b6511330ab1fbdca3f6d3845b6d2c08b7cb5391",
+      "bytes": 1576
+    },
+    {
+      "path": "controls/strata-inspection-loupe/index.js",
+      "sha256": "a959e506ef793da79b131e75ba402d80847cb78e6ead3b283be787143e3efe91",
+      "gitBlob": "8b031a7dc4a26b886840c537dda0f3dbbb484b7e",
+      "bytes": 414281
+    },
+    {
+      "path": "controls/strata-preservation-grade/README.md",
+      "sha256": "adb652d6a2b0e3606d4ce491a2f4eea7d6ea45ce2b0a3c8c2c13e954de0b8bda",
+      "gitBlob": "6048bd8d1e2254f21cd391019480f0c1b2f8a605",
+      "bytes": 1615
+    },
+    {
+      "path": "controls/strata-preservation-grade/index.d.ts",
+      "sha256": "d71d83f05a56d541393ff354c49774b243e47a4934e2456143a11c01558ac6cc",
+      "gitBlob": "332aee29d7ce8ce476dd484fd5e54bf7daabf68c",
+      "bytes": 1586
+    },
+    {
+      "path": "controls/strata-preservation-grade/index.js",
+      "sha256": "0f992e5a965b7562fde6c9ea50ac60ed5cbbd3fc0edced730e0002ce9d242d97",
+      "gitBlob": "a0798a5c0a45089884e45d4c7a477a4017c010c1",
+      "bytes": 368726
+    },
+    {
+      "path": "controls/strata-proof-compare/README.md",
+      "sha256": "a516a1b1065a0ad8bb1525fecc4d73536a108850ae564e1aa13b68bfbb3270fb",
+      "gitBlob": "60c141f0e33d56392df7eb461b7b466018d8472d",
+      "bytes": 1725
+    },
+    {
+      "path": "controls/strata-proof-compare/index.d.ts",
+      "sha256": "0fe03119a361c98232b8974eda7cf96ee9b52af17b60ad7a27708cbbfc6136e4",
+      "gitBlob": "ba6da1fd2c8f8a2733a924b08320374f2aaf938c",
+      "bytes": 1644
+    },
+    {
+      "path": "controls/strata-proof-compare/index.js",
+      "sha256": "94923f4eb51249d634e4d2e36774d1edd9fc9db91ab68d0ee88614309e935a0d",
+      "gitBlob": "f2275b34446b6fd3d81fd177ab1bf70bae807486",
+      "bytes": 439096
+    },
+    {
+      "path": "controls/strata-register-stamp/README.md",
+      "sha256": "acdb301797d1f8a2655dd43cc027c29f06617bbb2b8375e11b56dba1cabbbe3c",
+      "gitBlob": "50608065757f7e16934deb7fbf14ccecce7c2732",
+      "bytes": 1722
+    },
+    {
+      "path": "controls/strata-register-stamp/index.d.ts",
+      "sha256": "369e744dcc1f0a960d8b3166194821b566e93f0456c1580ec14a8276e8ca5574",
+      "gitBlob": "ee293a598de25ead6c69234e9f24d5f196de0e3a",
+      "bytes": 1550
+    },
+    {
+      "path": "controls/strata-register-stamp/index.js",
+      "sha256": "f30d8fd8f15b9d1978f8194fa3a58633b48338b5fe70a306334082941a959c07",
+      "gitBlob": "635f5da046153ef5499390babdaf9bc58262b9fe",
+      "bytes": 505330
+    },
+    {
+      "path": "controls/strata-span/README.md",
+      "sha256": "c12c230416463dec32e145f3368cc8175e719f6d190b03a8765c0b5975007ec6",
+      "gitBlob": "e30f93139ebd43337593359fef18ea1b2ebc293c",
+      "bytes": 1773
+    },
+    {
+      "path": "controls/strata-span/index.d.ts",
+      "sha256": "272cb0d212183b73c0c6378f6cc2d14c4f2f81439e773ca633b0c1d6ea7223bf",
+      "gitBlob": "8f49b95358d72636ea3ca7b12957b19fa0b6b8b7",
+      "bytes": 1454
+    },
+    {
+      "path": "controls/strata-span/index.js",
+      "sha256": "da8b0535e685aff56b037125b40a9d2e230bd2127abf3c53d44f6588158639c1",
+      "gitBlob": "6337f6361d8b8376d1fcfeb4ec302b99682dc679",
+      "bytes": 435825
+    },
+    {
+      "path": "controls/strata-specimen-drawers/README.md",
+      "sha256": "60a25d6aa471d3372c999b593d9a972c9264514931f38793c852bcf757566de0",
+      "gitBlob": "eed3d08b2d1b474d67f15c00e3d07e263612280b",
+      "bytes": 1766
+    },
+    {
+      "path": "controls/strata-specimen-drawers/index.d.ts",
+      "sha256": "bb89df32762ecc57bd0caedcaae0b5fad9f1dde26fc89d119f995276515190d0",
+      "gitBlob": "ce9615f01fad6e4de6b78d11a874a4c67cc4c923",
+      "bytes": 1634
+    },
+    {
+      "path": "controls/strata-specimen-drawers/index.js",
+      "sha256": "1ae9e7e290fc46dc6fe1067099f61201f4e99baf3ed2112153fbdf9808ac68d9",
+      "gitBlob": "09536ca5fc9aa22c963a687df002dd5080aba316",
+      "bytes": 848157
+    },
+    {
+      "path": "controls/strata-specimen-ledger/README.md",
+      "sha256": "0a50208dfac7f7c11322f544c9a106937278b30ef187398d02e4e732414a7c9d",
+      "gitBlob": "9cf9b5bef549fb879f882628ebdf580c2a0b879a",
+      "bytes": 1886
+    },
+    {
+      "path": "controls/strata-specimen-ledger/index.d.ts",
+      "sha256": "50cf09a02b5087b012125906ca34e0b2e4dffce0ac2fbee73c5e99196a395b73",
+      "gitBlob": "61dbc65bfaba73639a727fa5f4e3f4b92e02c594",
+      "bytes": 1808
+    },
+    {
+      "path": "controls/strata-specimen-ledger/index.js",
+      "sha256": "87e2c6047b480a447b2fc7a825d4aab2c95294ddcf1c20d8f843ce9067a79c4e",
+      "gitBlob": "04afc9d176ab6788fec76f35d95f3041540fd048",
+      "bytes": 409729
+    },
+    {
+      "path": "controls/strata-tray-allocation/README.md",
+      "sha256": "e467bef9457a28df105ddd68a4b935d321d270d0e451eda63354e4f901ce6ac7",
+      "gitBlob": "45cbd7e420bba604161f51b126195ef47b5d7b3b",
+      "bytes": 1623
+    },
+    {
+      "path": "controls/strata-tray-allocation/index.d.ts",
+      "sha256": "ab6f78cf5a8f967ca1fba4b59fdb25f17ed7c3da95dd9b15fac170e656169938",
+      "gitBlob": "f35d12c6b253ea08bfab4a7d45a63e91aae2a5ef",
+      "bytes": 1538
+    },
+    {
+      "path": "controls/strata-tray-allocation/index.js",
+      "sha256": "da0ddcc0b0d6b51d97607b5dc6656fe9073b36c433a1bc65a457090bfba5d56f",
+      "gitBlob": "0ea6cd9fa80b4d1b1c34e6c07f396d879e736879",
+      "bytes": 370319
+    },
+    {
+      "path": "demos/strata-cabinet-index/index.html",
+      "sha256": "ce968074d5ddafd03f73a414a1abe91603e533275849a6b3c39778ff091ff3c4",
+      "gitBlob": "556f8cacc9daba133d73237bf0be3758b8a54f57",
+      "bytes": 2116
+    },
+    {
+      "path": "demos/strata-cast-comparator/index.html",
+      "sha256": "55ec5bdbe0d5e54ce49a12e7c8a9d2a2a35ae3a685350600de8cb1994e33d33a",
+      "gitBlob": "8e1ccce6356571beabba88dafefd969e6c4fe4e2",
+      "bytes": 1982
+    },
+    {
+      "path": "demos/strata-cast-rotation/index.html",
+      "sha256": "8840cf4e7b17da6b1d2c58408745f1d64e3a4fc41c016f8d3781ba12ca78a695",
+      "gitBlob": "33ffa15d7cd2766d127e681ce90d5d11b27d6a67",
+      "bytes": 2247
+    },
+    {
+      "path": "demos/strata-folio-sequence/index.html",
+      "sha256": "6cf53fc645a9cc368143c54668ee587d133749cb82710c39bebe7d045e6a6e04",
+      "gitBlob": "48305ebe69b376e0bb897ce82f000e2061042941",
+      "bytes": 2154
+    },
+    {
+      "path": "demos/strata-inspection-loupe/index.html",
+      "sha256": "2e98ee5ad1e78c02fe65dfe38321c46e5fdac18c0e584ec5b03af336be4ddeb9",
+      "gitBlob": "27bc720619f84233dda3b21bc0f702aa81dee1ca",
+      "bytes": 2067
+    },
+    {
+      "path": "demos/strata-preservation-grade/index.html",
+      "sha256": "bcb93dd59a0945c0703c0defe49a367b7e670ea58bef653f6e18a753b0d0cbbe",
+      "gitBlob": "5d88663437f74fb386c25a6d4c3edfe57833a4d6",
+      "bytes": 2155
+    },
+    {
+      "path": "demos/strata-proof-compare/index.html",
+      "sha256": "50a57a49b0f210b80da1c1ab6cac2e855c294575ea27457c22a9e3c03e5750a6",
+      "gitBlob": "b186aabc5fec533f292c510bed08c66342d5c04b",
+      "bytes": 2234
+    },
+    {
+      "path": "demos/strata-register-stamp/index.html",
+      "sha256": "daba8b323bf64c33cea88539a78bc31d8305002da4cd786c17c2736fd7a84e91",
+      "gitBlob": "263bdf9b8f7072b3fb9c8341bc161d9a9d29bd9f",
+      "bytes": 2114
+    },
+    {
+      "path": "demos/strata-span/index.html",
+      "sha256": "5ce34550f01463d45e5402b47b4ec970d9f3dbc68d7ad010b17d601a170374e6",
+      "gitBlob": "ebe61289bb1d9ee9b5fc357db2c0c4909cdea946",
+      "bytes": 1987
+    },
+    {
+      "path": "demos/strata-specimen-drawers/index.html",
+      "sha256": "7232ba1a8fa73addf888bd47ed3adff99ace5594ba0796fb82d98f5f7809345d",
+      "gitBlob": "9efeb5d65d8b7f1f29ebea07d218fafb169d137c",
+      "bytes": 2116
+    },
+    {
+      "path": "demos/strata-specimen-ledger/index.html",
+      "sha256": "ec569af75ff81840b70de1f3eb6ee244862f84a394c365997d6490608d48fdd8",
+      "gitBlob": "ff7424eed0e5a2edf98a654e2457c60516bbb49f",
+      "bytes": 2183
+    },
+    {
+      "path": "demos/strata-tray-allocation/index.html",
+      "sha256": "0e57bf31a00564df426ef9752116d2e818e5d5d6a80987eadf1295c69b34f2f0",
+      "gitBlob": "ce393a60930753f6ae261d44e49154e9ff39463c",
+      "bytes": 2222
+    },
+    {
+      "path": "docs/FOLIO-B-TESTING.md",
+      "sha256": "136ef9e9fb59080b69f1223fc36ae4670e57f3cb0aa68981d6dd4a6b97a62a7c",
+      "gitBlob": "cd053ee413e059c114ae0c84f1704934b8c51059",
+      "bytes": 2751
+    },
+    {
+      "path": "docs/FOLIO-B.md",
+      "sha256": "75a544af64a9baa71032fadf26560b024079065912bcef3e81162cd22b137bfa",
+      "gitBlob": "a0e1b8040d6baf5de8d4376b50ea14e03b597e49",
+      "bytes": 3119
+    },
+    {
+      "path": "provenance/GENERATION.md",
+      "sha256": "1a34055c58aa007fe66080ff535edf1cac3e6e7bb56d526986497cb7dc820a3e",
+      "gitBlob": "23f22a145afb9007dd4287515d9a07cc0f259d91",
+      "bytes": 3009
+    },
+    {
+      "path": "provenance/art-lineage.json",
+      "sha256": "3aa192827c31e178ad1a317c0fc3896c9df5f07879f9555f2f4398df5c5014ae",
+      "gitBlob": "b30581ab1398b6639e15e766e5223d1776705cc9",
+      "bytes": 4028
+    },
+    {
+      "path": "provenance/base-atlas.png",
+      "sha256": "51c9eb90e66847273a7dc07f3c5c475951af039ab1c06c1f5c7a64e343d0717c",
+      "gitBlob": "d58577983098a4ef715ccea4957427c34897aff6",
+      "bytes": 2581473
+    },
+    {
+      "path": "provenance/build-controls.py",
+      "sha256": "19c51ffba73b2140ab38951020d38a1d2415e0419883333c802e0fd016252043",
+      "gitBlob": "509c8c5dac159e78d91222533e1cee72c326fe3a",
+      "bytes": 21179
+    },
+    {
+      "path": "provenance/folio-a-preservation.json",
+      "sha256": "3502cd9f95c77f23cc26c33168a76365c7d21a5c6883f3ae1f278c30d8ae34f2",
+      "gitBlob": "65da87b38d632290bb5087586ae18fb86a228ca6",
+      "bytes": 9501
+    },
+    {
+      "path": "provenance/folio-b/GENERATION.md",
+      "sha256": "3b2ba4f8e3d3f91ea12191afc498bbe42a5959631bf5bd76860324cf9ac62902",
+      "gitBlob": "02f04398d166ecaef0d418eb995c7733168823aa",
+      "bytes": 2506
+    },
+    {
+      "path": "provenance/folio-b/atlas.png",
+      "sha256": "73e83602d9c13f3930fa0a0225f41061b6fa5c090292a0748775b82e826f7ab3",
+      "gitBlob": "cfd9c6d652a407b4bd60b43adb6b459f63516c2e",
+      "bytes": 2829891
+    },
+    {
+      "path": "provenance/folio-b/build.py",
+      "sha256": "69ad18e70e701a5f71adc8c72dc12d528fb958e23cd00212319c139489cc75a3",
+      "gitBlob": "eab1ed83bb102f755f3e9512875577454b010533",
+      "bytes": 21080
+    },
+    {
+      "path": "provenance/folio-b/check-crops.py",
+      "sha256": "aedc705da948619a729a9dfc91233c037d1bee5ad1bcc5e9cfb07bc44b3cb664",
+      "gitBlob": "9191ea05ab136d7c0aa27265435642b475ff7c82",
+      "bytes": 898
+    },
+    {
+      "path": "provenance/folio-b/lineage.json",
+      "sha256": "a0f36b8d7c86cd8b80b94e9b12affaaac6cf8cb360b79eeb7c8adeedb04aaac7",
+      "gitBlob": "b1f4523b9abb3d1a3d33d68c13929c2ed6eb0581",
+      "bytes": 4332
+    },
+    {
+      "path": "provenance/runtime-preservation.json",
+      "sha256": "ad1d4125fce36119b61aefe03efa99d7064b6621d88286960b6df2bbf475e8ae",
+      "gitBlob": "efaa897237fe0a92580c097dba423a54badc46fe",
+      "bytes": 1708
+    }
+  ],
+  "note": "All prior12 controls, types, individual guides, demos, original assets/atlases/generators and A/B catalogues + dedicated B guides preserved byte-for-byte."
+}
