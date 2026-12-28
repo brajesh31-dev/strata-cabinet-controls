@@ -11,3 +11,8 @@ The first fresh atlas included a fixed installed rail jaw, a closed slate illust
 The historical integration script is retained to explain the initial candidate only; never rerun it over the revised candidate because it would restore the rejected stage crops. For the revised hardware, run `python provenance/folio-e/crop-layer-atlas.py` and then `python provenance/folio-e/build.py`. The three retained first-atlas stage crops are independently verified by `python provenance/folio-e/check-crops.py`, alongside all eight new pieces. The current build script is the authoritative standalone source generator.
 
 A first independent layer atlas was visually attractive but rejected because its decoded alpha extrema were 121–252 with no fully transparent pixels. Its SHA256 was 0206e1a296920ed50cf0f8d34c1d892a60745c0768faca190f6cfc4c5f4d82d3. It is not part of this candidate. The replacement prompt is retained verbatim in [LAYER-PROMPT.txt](LAYER-PROMPT.txt).
+
+
+### Physical fold correction
+
+The underlying two original leaf image bytes and empty cabinet stage are unchanged. The runtime generator now turns each outward side-hinged leaf through 106° instead of 80°, so the projected lid no longer enters its parchment content well. The stage clips decorative excess only. Actual live inspection prompted this source-only correction; no artwork was edited.
