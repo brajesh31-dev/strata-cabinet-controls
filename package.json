@@ -53,12 +53,36 @@
     "./strata-proof-compare": {
       "types": "./controls/strata-proof-compare/index.d.ts",
       "default": "./controls/strata-proof-compare/index.js"
+    },
+    "./strata-relief-wipe": {
+      "types": "./controls/strata-relief-wipe/index.d.ts",
+      "default": "./controls/strata-relief-wipe/index.js"
+    },
+    "./strata-inspection-timer": {
+      "types": "./controls/strata-inspection-timer/index.d.ts",
+      "default": "./controls/strata-inspection-timer/index.js"
+    },
+    "./strata-pocket-matrix": {
+      "types": "./controls/strata-pocket-matrix/index.d.ts",
+      "default": "./controls/strata-pocket-matrix/index.js"
+    },
+    "./strata-tag-rack": {
+      "types": "./controls/strata-tag-rack/index.d.ts",
+      "default": "./controls/strata-tag-rack/index.js"
+    },
+    "./strata-set-tray": {
+      "types": "./controls/strata-set-tray/index.d.ts",
+      "default": "./controls/strata-set-tray/index.js"
+    },
+    "./strata-clay-hue-dial": {
+      "types": "./controls/strata-clay-hue-dial/index.d.ts",
+      "default": "./controls/strata-clay-hue-dial/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-integrated.mjs",
-    "test": "node tests/browser.mjs && node tests/browser-b.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json"
+    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-integrated.mjs",
+    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
