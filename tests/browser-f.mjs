@@ -43,8 +43,33 @@ try{
     const exhaustive=await e.evaluate(x=>{let checked=0;for(let a=0;a<=5;a++)for(let b=a;b<=5;b++)for(let c=0;c<=5;c++)for(let d=c;d<=5;d++){x.value=[[a,b],[c,d]];let covered=0;for(let n=0;n<5;n++)if((a<=n&&b>n)||(c<=n&&d>n))covered++;if(x.coveredLength!==covered)return {checked,wrong:[a,b,c,d]};const m=x.merged;if(m.some((p,i)=>p[0]>p[1]||(i&&m[i-1][1]>=p[0])))return {checked,wrong:m};checked++}return {checked}});assert.deepEqual(exhaustive,{checked:441});
     await set([[10,0]]);assert.equal((await val()).length,2);await e.locator('.clear').click();await expect([]);break}
    case 'strata-contrast-plaque':{
-    await e.locator('.a-color').fill('#ffffff');await e.locator('.b-color').fill('#000000');await expect({a:'#ffffff',b:'#000000'});assert.equal(await e.evaluate(x=>x.ratio),21);assert.equal(await e.locator('.swatch.a').evaluate(x=>getComputedStyle(x).backgroundColor),'rgb(255, 255, 255)');assert.equal(await e.locator('.swatch.b').evaluate(x=>getComputedStyle(x).backgroundColor),'rgb(0, 0, 0)');
-    await e.locator('.swap').click();await expect({a:'#000000',b:'#ffffff'});assert.equal(await e.evaluate(x=>x.ratio),21);await set({a:'#123456',b:'#123456'});assert.equal(await e.evaluate(x=>x.ratio),1);await set({a:'not-color',b:'#ffffff'});await expect({a:'#123456',b:'#123456'});break}
+    // Actual paint transitions are intentional. Canonical form state commits first;
+    // independently require the real computed paint to settle at both exact colors.
+    const painted=async(a,b)=>{
+      await page.waitForFunction(([a,b])=>{const root=document.querySelector('#primary-control').shadowRoot;return getComputedStyle(root.querySelector('.swatch.a')).backgroundColor===a&&getComputedStyle(root.querySelector('.swatch.b')).backgroundColor===b},[a,b],{timeout:5000});
+      assert.equal(await e.locator('.swatch.a').evaluate(x=>getComputedStyle(x).backgroundColor),a);
+      assert.equal(await e.locator('.swatch.b').evaluate(x=>getComputedStyle(x).backgroundColor),b);
+    };
+    await painted('rgb(241, 227, 199)','rgb(51, 45, 36)');
+    const durations=await e.locator('.swatch').evaluateAll(xs=>xs.map(x=>getComputedStyle(x).transitionDuration.split(',').map(parseFloat)));
+    assert.equal(durations.length,2);
+    assert.ok(durations.every(ds=>motion==='reduce'?ds.every(n=>n===0):ds.some(n=>n>0)));
+    await e.locator('.swatch').evaluateAll(xs=>xs.forEach(x=>{
+      x.dataset.paintRuns='0';x.dataset.paintEnds='0';
+      x.addEventListener('transitionrun',ev=>{if(ev.propertyName==='background-color'&&ev.target===x)x.dataset.paintRuns=String(Number(x.dataset.paintRuns)+1)});
+      x.addEventListener('transitionend',ev=>{if(ev.propertyName==='background-color'&&ev.target===x)x.dataset.paintEnds=String(Number(x.dataset.paintEnds)+1)});
+    }));
+    await e.locator('.a-color').fill('#ffffff');await e.locator('.b-color').fill('#000000');
+    await expect({a:'#ffffff',b:'#000000'});assert.equal(await e.evaluate(x=>x.ratio),21);
+    await painted('rgb(255, 255, 255)','rgb(0, 0, 0)');
+    if(motion!=='reduce'){
+      await page.waitForFunction(()=>[...document.querySelector('#primary-control').shadowRoot.querySelectorAll('.swatch')].every(x=>Number(x.dataset.paintRuns)>=1&&Number(x.dataset.paintEnds)>=1),null,{timeout:5000});
+      assert.ok(await e.locator('.swatch').evaluateAll(xs=>xs.every(x=>Number(x.dataset.paintRuns)>=1&&Number(x.dataset.paintEnds)>=1)));
+    }else assert.ok(await e.locator('.swatch').evaluateAll(xs=>xs.every(x=>x.dataset.paintRuns==='0'&&x.dataset.paintEnds==='0')));
+    await e.locator('.swap').click();await expect({a:'#000000',b:'#ffffff'});assert.equal(await e.evaluate(x=>x.ratio),21);
+    await painted('rgb(0, 0, 0)','rgb(255, 255, 255)');
+    await set({a:'#123456',b:'#123456'});assert.equal(await e.evaluate(x=>x.ratio),1);await painted('rgb(18, 52, 86)','rgb(18, 52, 86)');
+    await set({a:'not-color',b:'#ffffff'});await expect({a:'#123456',b:'#123456'});await painted('rgb(18, 52, 86)','rgb(18, 52, 86)');break}
    case 'strata-radix-drum':{
     await e.locator('.num').fill('255');assert.equal(await e.evaluate(x=>x.representation),'FF');const d=e.locator('.drum');assert.equal(await d.evaluate(x=>x.complete&&x.naturalWidth>0),true);
     await page.waitForTimeout(350);const rest=await d.evaluate(x=>getComputedStyle(x).transform);await e.locator('select').selectOption('2');assert.equal(await e.evaluate(x=>x.representation),'11111111');await page.waitForTimeout(350);assert.notEqual(await d.evaluate(x=>getComputedStyle(x).transform),rest);assert.equal(await e.locator('.digits').textContent(),'11111111');
