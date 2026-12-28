@@ -4,7 +4,7 @@
 
 ![Original layered cabinet illustration](assets/cabinet-index.webp)
 
-**Current state:** six local native ES-module controls; 76 is the fixed collection target, not an implemented count. No GitHub repository, deployed site, public npm package, release, or license has been granted by this candidate. The original ImageGen atlas and crop lineage are preserved under [provenance](provenance/art-lineage.json). No third-party art, music or sound.
+**Current state:** six verified live native ES-module controls; 76 is the fixed collection target, not an implemented count. The [live gallery](https://brajesh31-dev.github.io/strata-cabinet-controls/) is a source preview. No public npm package, release, or license grant is asserted. The original ImageGen atlas and crop lineage are preserved under [provenance](provenance/art-lineage.json). No third-party art, music or sound.
 
 ## Contents
 
@@ -29,7 +29,7 @@ The [interactive gallery](index.html) imports the exact six modules and supports
 
 ## Use a single component
 
-Copy the standalone control module into a local static application. Each module includes its original image data, registers one custom-element tag and does not depend on other modules, frameworks or network-loaded assets.
+For an authorized integration, the standalone control module can be used in a local static application. This example does not grant public reuse rights. Each module includes its original image data, registers one custom-element tag and does not depend on other modules, frameworks or network-loaded assets.
 
 ```html
 <form id="workbench">
@@ -77,8 +77,8 @@ Motion follows committed state. A pending source specimen selection is not an or
 
 The static checker verifies six control paths, exact decoded embedded WebP bytes against source assets, module syntax, private manifest, matching custom-element tags, and six standalone demos. The browser harness is prepared for 930, 390 and 320 CSS pixels, each with normal and reduced motion, including actual form data, negative inputs, rapid reversal, independent second instances and native keyboard/pointer behavior.
 
-The browser executable is not available locally; hosted verification is required before any visual or interaction pass is claimed. The prepared Pages workflow gates deployment on static and all six browser jobs. A separate CodeQL workflow is prepared, not run. Existing hosted Chrome is the intended browser executable (no browser installer), and a strict TypeScript declaration consumer gate is prepared. See [testing](docs/TESTING.md), [discoverability](docs/SEO.md) and [release](docs/RELEASE.md).
+The browser executable was unavailable locally; no browser installer was attempted. At source commit `aeb2c429e15f2a4f0caca0c738df5bb100103559`, [Pages and native verification](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52220554007) passed strict TypeScript consumer compilation, six actual viewport/motion Chrome jobs and deployment. [CodeQL](https://github.com/brajesh31-dev/strata-cabinet-controls/actions/runs/52220554088) passed JavaScript/TypeScript, Actions and Python. All seven canonical routes plus sitemap, robots and custom 404 returned exact expected bytes; an unknown route returned genuine HTTP 404. An independent live visual inspection verified the material gallery and a real comparator swap changed the signed difference from −20 to +20. All four security alert lists were empty. See [testing](docs/TESTING.md), [discoverability](docs/SEO.md) and [release](docs/RELEASE.md).
 
 ## Rights and release boundary
 
-This local candidate is private, not a public repository or registry release. Original generated art provenance is documented; no automatic licensing or distribution grant is inferred. No audio, external data, genuine scientific specimen claims, medical/safety guidance or real machinery control is included. [Notice](NOTICE.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Governance](GOVERNANCE.md).
+This repository is an original public source preview, not a registry release or reuse license. Original generated art provenance is documented; no automatic licensing or distribution grant is inferred. No audio, external data, genuine scientific specimen claims, medical/safety guidance or real machinery control is included. [Notice](NOTICE.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Governance](GOVERNANCE.md).
