@@ -8,7 +8,7 @@ assert.equal(TARGET,76);assert.equal(ITEMS_J.length,6);assert.equal(pkg.private,
 assert.equal(lineage.sources.length,2);assert.equal(lineage.assets.length,14);
 for(const s of lineage.sources){assert.equal(sha(readFileSync(s.source)),s.sha256);assert.ok(s.fullyTransparentPixels>10000)}
 for(const item of lineage.assets){const b=readFileSync(item.asset);assert.equal(sha(b),item.sha256);assert.ok(item.fullyTransparentPixels>0&&item.alphaExtrema[1]>200);assert.equal(b.subarray(0,4).toString(),'RIFF');assert.equal(b.subarray(8,12).toString(),'WEBP')}
-assert.equal(readdirSync('controls').length,60);assert.equal(Object.keys(pkg.exports).length,60);
+assert.equal(readdirSync('controls').length,66);assert.equal(Object.keys(pkg.exports).length,66);
 for(const item of ITEMS_J){
  const f='controls/'+item.slug+'/index.js',s=readFileSync(f,'utf8');execFileSync(process.execPath,['--check',f]);assert.deepEqual(pkg.exports['./'+item.slug],{types:'./controls/'+item.slug+'/index.d.ts',default:'./'+f});
  assert.ok(s.includes('customElements.define("'+item.slug+'"')&&s.includes('formAssociated=true')&&s.includes('attachInternals()')&&s.includes('prefers-reduced-motion'));
