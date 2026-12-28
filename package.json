@@ -77,12 +77,36 @@
     "./strata-clay-hue-dial": {
       "types": "./controls/strata-clay-hue-dial/index.d.ts",
       "default": "./controls/strata-clay-hue-dial/index.js"
+    },
+    "./strata-fraction-lathe": {
+      "types": "./controls/strata-fraction-lathe/index.d.ts",
+      "default": "./controls/strata-fraction-lathe/index.js"
+    },
+    "./strata-balance-beam": {
+      "types": "./controls/strata-balance-beam/index.d.ts",
+      "default": "./controls/strata-balance-beam/index.js"
+    },
+    "./strata-calendar-wheel": {
+      "types": "./controls/strata-calendar-wheel/index.d.ts",
+      "default": "./controls/strata-calendar-wheel/index.js"
+    },
+    "./strata-proof-rewind": {
+      "types": "./controls/strata-proof-rewind/index.d.ts",
+      "default": "./controls/strata-proof-rewind/index.js"
+    },
+    "./strata-label-grid": {
+      "types": "./controls/strata-label-grid/index.d.ts",
+      "default": "./controls/strata-label-grid/index.js"
+    },
+    "./strata-sample-histogram": {
+      "types": "./controls/strata-sample-histogram/index.d.ts",
+      "default": "./controls/strata-sample-histogram/index.js"
     }
   },
   "scripts": {
-    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-integrated.mjs",
-    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs",
-    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json"
+    "check": "node tests/check.mjs && node tests/check-b.mjs && node tests/check-c.mjs && node tests/check-d.mjs && node tests/check-integrated.mjs",
+    "test": "node tests/browser.mjs && node tests/browser-b.mjs && node tests/browser-c.mjs && node tests/browser-d.mjs",
+    "typecheck": "tsc --noEmit -p tests/tsconfig.json && tsc --noEmit -p tests/tsconfig-b.json && tsc --noEmit -p tests/tsconfig-c.json && tsc --noEmit -p tests/tsconfig-d.json"
   },
   "devDependencies": {
     "playwright": "1.62.1",
