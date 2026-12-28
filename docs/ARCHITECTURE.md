@@ -4,11 +4,14 @@
 controls/        one folder per control: index.js, index.d.ts and README.md
 assets/          exact original lossless embedded-art layers
 provenance/      original PNG, crop ledger and source generator
-catalog.js       six actual entries; TARGET=76
+catalog-a.js     exact historical six entries
+catalog-b.js     six additional independent entries
+catalog.js       combined 12 actual entries; TARGET=76
 index.html       local interactive gallery
 gallery.js/css   known-slug imports, search and filtering
-demos/           six independent form hosts
-demo.js          shared local demo host, not a control dependency
+demos/           twelve standalone form hosts
+demo.js          unchanged folio A local demo host
+demo-b.js        folio B local validity-aware demo host
 tests/           byte/syntax gate and browser interactions
 ```
 
@@ -27,3 +30,7 @@ sequenceDiagram
 ```
 
 Inputs are bounded local models except the finite fixed enum choices. Specimen undo stack is capped at 32 snapshots. The Loupe pointer capture is per instance and reset on cancellation/end/disconnect; no device access. Each control stores its own state and does not query other instances. Form data belongs to the host: the demo prevents normal submission.
+
+## Original folio boundaries
+
+Folio A generator and original atlas remain exact, with its original catalogue preserved as catalog-a.js. Run the original A generator only in a separate scratch copy because it emits the original six-entry catalog.js. Folio B retains its own generator under provenance/folio-b and catalog-b.js. The integrated root combines both catalogues without rewriting the A generator. The original 40 protected source/asset/demo paths are recorded in [preservation manifest](../provenance/folio-a-preservation.json).
