@@ -13,10 +13,10 @@
 - Combined 12-entry gallery, 13 canonical routes and both hosted interaction/typecheck suites prepared.
 - All 12 controls verified live; native DOM method collision corrected; strict typecheck and hosted integrated gates passed; no license or release grant.
 
-## Folio C integrated candidate (pending hosted verification)
+## Folio C verified source preview (unreleased)
 
 - Six distinct new controls: Relief Wipe, Inspection Timer, Pocket Matrix, Tag Rack, Set Tray and Clay Hue Dial; new original atlas and exact crops preserved.
 - Integrated 18-entry gallery and 19 canonical routes, three native browser suites and strict fixtures. All prior 12 runtime/type/guide/demo/art/provenance bytes retained.
-- Twelve previously verified live; six integrated source candidates pending fresh gates. No license or registry publication.
+- All eighteen verified live after strict TypeScript, six hosted browser jobs, CodeQL and Pages deployment. Forty exact public resources and live interaction review passed. No license or registry publication.
 
 Fixed target: 76. Current implemented candidate count: eighteen.
