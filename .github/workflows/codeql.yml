@@ -10,6 +10,10 @@ permissions:
 jobs:
   analyze:
     runs-on: ubuntu-24.04
+    # Authored standalone controls contain large embedded artwork literals.
+    # Include them in normal CodeQL analysis instead of the minified-file heuristic.
+    env:
+      CODEQL_EXTRACTOR_JAVASCRIPT_ALLOW_MINIFIED_FILES: 'true'
     permissions:
       contents: read
       actions: read
