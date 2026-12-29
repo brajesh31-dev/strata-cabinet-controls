@@ -1,12 +1,14 @@
 # Strata Cabinet Controls
 
-**Historical Folio E source preview:** 30 implemented and live controls. Six independent reconstructed controls passed hosted verification; previous E candidate bytes were lost. See [Folio E](docs/FOLIO-E.md).
+**76/76 controls implemented and verified live.** The fixed thirteen-folio target is complete; [view the final evidence](docs/FOLIO-M.md) or [open the gallery](https://brajesh31-dev.github.io/strata-cabinet-controls/).
 
 **Seventy-six instruments for an imagined cabinet.** Original worn slate, brass fittings and oak cabinetry form the interface: a flag brackets a specimen interval, a pair of samples measures difference, a drawer physically opens. The fictional collection is not scientific analysis or a real preservation system.
 
 ![Original layered cabinet illustration](assets/cabinet-index.webp)
 
 **Current state:** 76 implemented and verified live native ES-module controls across thirteen original folios. Four final Folio M controls passed hosted verification. Six original Folio L controls passed hosted verification. Six original Folio K controls passed hosted verification. Six original Folio J controls passed hosted verification. Six original Folio I controls passed hosted verification. Six original Folio H controls passed hosted verification. Six original Folio G controls passed hosted verification. Six original Folio F controls passed hosted verification. Folio E passed hosted browser, strict TypeScript, CodeQL and intact Pages verification; the moving jaw and both unobstructed open slate leaves were visually checked on the live site. The fixed target of 76 controls is complete and verified live. The [existing live gallery](https://brajesh31-dev.github.io/strata-cabinet-controls/) is a source preview. No public npm package, release, or license grant is asserted. All thirteen folios retain original ImageGen artwork and exact crop lineages: [folio A](provenance/art-lineage.json), [folio B](provenance/folio-b/lineage.json), [folio C](provenance/folio-c/lineage.json), [folio D](provenance/folio-d/lineage.json), [folio E](provenance/folio-e/lineage.json), [folio F](provenance/folio-f/lineage.json), [folio G](provenance/folio-g/lineage.json), [folio H](provenance/folio-h/lineage.json), [folio I](provenance/folio-i/lineage.json), [folio J](provenance/folio-j/lineage.json), [folio K](provenance/folio-k/lineage.json), [folio L](provenance/folio-l/lineage.json), [folio M](provenance/folio-m/lineage.json). No third-party art, music or sound.
+
+**Historical Folio E source preview:** 30 implemented and live controls. Six independent reconstructed controls passed hosted verification; previous E candidate bytes were lost. See [Folio E](docs/FOLIO-E.md).
 
 **Folio F verified source preview:** [six new control contracts and evidence](docs/FOLIO-F.md). The corrected native/browser and Pages gates passed; prior E evidence remains historical.
 
